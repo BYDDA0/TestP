@@ -1,0 +1,51 @@
+<UserControl x:Class="TestP.Controls.MarkdownEditor"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             MinHeight="110">
+    <Border Background="{DynamicResource PanelBackgroundKey}"
+            BorderBrush="{DynamicResource BorderKey}" BorderThickness="1" CornerRadius="6">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <Border Background="{DynamicResource ChipBackgroundKey}"
+                    BorderBrush="{DynamicResource BorderKey}" BorderThickness="0,0,0,1"
+                    Padding="4,3">
+                <StackPanel Orientation="Horizontal">
+                    <Button Content="↶" ToolTip="Отменить" Click="Undo_Click"
+                            Style="{StaticResource EditorToolButtonStyle}"/>
+                    <Button Content="↷" ToolTip="Вернуть" Click="Redo_Click"
+                            Style="{StaticResource EditorToolButtonStyle}"/>
+                    <Border Width="1" Height="16" Background="{DynamicResource BorderKey}" Margin="5,0"/>
+                    <Button Content="B" FontWeight="Bold" ToolTip="Жирный" Click="Bold_Click"
+                            Style="{StaticResource EditorToolButtonStyle}"/>
+                    <Button Content="I" FontStyle="Italic" ToolTip="Курсив" Click="Italic_Click"
+                            Style="{StaticResource EditorToolButtonStyle}"/>
+                    <Button Content="S" ToolTip="Зачёркнутый" Click="Strike_Click"
+                            Style="{StaticResource EditorToolButtonStyle}"/>
+                    <Button Content="H" ToolTip="Заголовок" Click="Heading_Click"
+                            Style="{StaticResource EditorToolButtonStyle}"/>
+                    <Border Width="1" Height="16" Background="{DynamicResource BorderKey}" Margin="5,0"/>
+                    <Button Content="•" ToolTip="Маркированный список" Click="Bullet_Click"
+                            Style="{StaticResource EditorToolButtonStyle}"/>
+                    <Button Content="1." ToolTip="Нумерованный список" Click="Number_Click"
+                            Style="{StaticResource EditorToolButtonStyle}"/>
+                    <Button Content="&lt;/&gt;" ToolTip="Код" Click="Code_Click"
+                            Style="{StaticResource EditorToolButtonStyle}"/>
+                    <Button Content="🔗" ToolTip="Ссылка" Click="Link_Click"
+                            Style="{StaticResource EditorToolButtonStyle}"/>
+                </StackPanel>
+            </Border>
+
+            <TextBox x:Name="EditorBox" Grid.Row="1"
+                     Background="Transparent" BorderThickness="0"
+                     Foreground="{DynamicResource PrimaryTextKey}"
+                     CaretBrush="{DynamicResource PrimaryTextKey}"
+                     AcceptsReturn="True" AcceptsTab="True" TextWrapping="Wrap"
+                     VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"
+                     Padding="10" FontSize="13"/>
+        </Grid>
+    </Border>
+</UserControl>

@@ -1,0 +1,305 @@
+<UserControl x:Class="TestP.Views.ProjectDetailView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d"
+             d:DesignHeight="700" d:DesignWidth="1050">
+
+    <Grid Margin="28,18,28,16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Шапка проекта -->
+        <Border Style="{StaticResource CardStyle}" Padding="20,16">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <Button Content="← Проекты" HorizontalAlignment="Left" Padding="2,0"
+                        Style="{StaticResource EditorToolButtonStyle}" FontSize="12"
+                        Foreground="{DynamicResource AccentKey}" Width="Auto"
+                        Command="{Binding BackCommand}" ToolTip="Вернуться к списку проектов"/>
+
+                <Grid Grid.Row="1" Margin="0,10,0,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Grid Width="56" Height="56">
+                        <Ellipse Fill="{DynamicResource AccentKey}"/>
+                        <TextBlock Text="{Binding Project.IconDisplay}" Foreground="White" FontSize="22"
+                                   FontWeight="SemiBold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        <Ellipse>
+                            <Ellipse.Fill>
+                                <ImageBrush ImageSource="{Binding Project.IconImage}" Stretch="UniformToFill"/>
+                            </Ellipse.Fill>
+                        </Ellipse>
+                    </Grid>
+
+                    <StackPanel Grid.Column="1" Margin="16,0,10,0" VerticalAlignment="Center">
+                        <TextBlock Text="{Binding Project.Name, FallbackValue='Проект'}" FontSize="24"
+                                   FontWeight="SemiBold" Foreground="{DynamicResource PrimaryTextKey}"
+                                   TextTrimming="CharacterEllipsis"/>
+                        <StackPanel Orientation="Horizontal" Margin="0,6,0,0">
+                            <Border CornerRadius="10" Padding="8,2"
+                                    Background="{DynamicResource ChipBackgroundKey}"
+                                    Visibility="{Binding Project.IsFavorite, Converter={StaticResource BoolToVisibility}}">
+                                <TextBlock Text="★ в избранном" FontSize="11"
+                                           Foreground="{DynamicResource PrimaryTextKey}"/>
+                            </Border>
+                            <Border CornerRadius="10" Padding="8,2" Margin="6,0,0,0"
+                                    Background="{DynamicResource ChipBackgroundKey}"
+                                    Visibility="{Binding Project.IsPrivate, Converter={StaticResource BoolToVisibility}}">
+                                <TextBlock Text="приватный" FontSize="11"
+                                           Foreground="{DynamicResource PrimaryTextKey}"/>
+                            </Border>
+                            <Border CornerRadius="10" Padding="8,2" Margin="6,0,0,0"
+                                    Background="{DynamicResource ChipBackgroundKey}"
+                                    Visibility="{Binding Project.IsArchived, Converter={StaticResource BoolToVisibility}}">
+                                <TextBlock Text="архив" FontSize="11"
+                                           Foreground="{DynamicResource PrimaryTextKey}"/>
+                            </Border>
+                        </StackPanel>
+                    </StackPanel>
+
+                    <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center">
+                        <Button ToolTip="В избранное" Command="{Binding ToggleFavoriteCommand}">
+                            <Button.Style>
+                                <Style TargetType="Button" BasedOn="{StaticResource EditorToolButtonStyle}">
+                                    <Setter Property="Content" Value="☆"/>
+                                    <Setter Property="FontSize" Value="20"/>
+                                    <Style.Triggers>
+                                        <DataTrigger Binding="{Binding Project.IsFavorite}" Value="True">
+                                            <Setter Property="Content" Value="★"/>
+                                            <Setter Property="Foreground" Value="#E2A03F"/>
+                                        </DataTrigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </Button.Style>
+                        </Button>
+                        <Button Content="РЕДАКТИРОВАТЬ" Style="{StaticResource SecondaryButtonStyle}"
+                                Padding="14,7" FontSize="12" Margin="8,0,0,0"
+                                Command="{Binding EditProjectCommand}"/>
+                        <Button Content="✕" ToolTip="Удалить проект"
+                                Style="{StaticResource EditorToolButtonStyle}" Foreground="#C0392B"
+                                Command="{Binding DeleteProjectCommand}"/>
+                    </StackPanel>
+                </Grid>
+
+                <UniformGrid Grid.Row="2" Columns="4" Margin="0,18,0,0">
+                    <StackPanel>
+                        <TextBlock Text="{Binding Project.SuiteCount}" FontSize="22" FontWeight="SemiBold"
+                                   Foreground="{DynamicResource PrimaryTextKey}"/>
+                        <TextBlock Text="Тестовые Наборы" Style="{StaticResource CaptionTextStyle}"/>
+                    </StackPanel>
+                    <StackPanel>
+                        <TextBlock Text="{Binding Project.CaseCount}" FontSize="22" FontWeight="SemiBold"
+                                   Foreground="{DynamicResource PrimaryTextKey}"/>
+                        <TextBlock Text="Тест Кейсы" Style="{StaticResource CaptionTextStyle}"/>
+                    </StackPanel>
+                    <StackPanel>
+                        <TextBlock Text="{Binding Project.PlanCount}" FontSize="22" FontWeight="SemiBold"
+                                   Foreground="{DynamicResource AccentKey}"/>
+                        <TextBlock Text="Тест Планы" Style="{StaticResource CaptionTextStyle}"/>
+                    </StackPanel>
+                    <StackPanel>
+                        <TextBlock Text="{Binding Project.TestCount}" FontSize="22" FontWeight="SemiBold"
+                                   Foreground="{DynamicResource PrimaryTextKey}"/>
+                        <TextBlock Text="Тесты" Style="{StaticResource CaptionTextStyle}"/>
+                    </StackPanel>
+                </UniformGrid>
+            </Grid>
+        </Border>
+
+        <!-- Вкладки проекта -->
+        <TabControl Grid.Row="1" Margin="0,16,0,0" SelectedIndex="{Binding SelectedTabIndex, Mode=TwoWay}"
+                    Style="{StaticResource EditorTabControlStyle}">
+            <TabItem Header="ОБЗОР" Style="{StaticResource EditorTabItemStyle}">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <Grid Margin="0,4,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="340"/>
+                        </Grid.ColumnDefinitions>
+
+                        <StackPanel>
+                            <Border Style="{StaticResource CardStyle}">
+                                <StackPanel>
+                                    <TextBlock Text="Описание" Style="{StaticResource SectionTitleStyle}"/>
+                                    <TextBlock Text="{Binding ProjectDescription}" Style="{StaticResource BodyTextStyle}"
+                                               Margin="0,10,0,0"/>
+                                </StackPanel>
+                            </Border>
+
+                            <Border Style="{StaticResource CardStyle}" Margin="0,16,0,0">
+                                <StackPanel>
+                                    <Grid>
+                                        <TextBlock Text="Последние тестовые наборы" Style="{StaticResource SectionTitleStyle}"
+                                                   VerticalAlignment="Center"/>
+                                        <Button Content="Все наборы →" HorizontalAlignment="Right"
+                                                Style="{StaticResource EditorToolButtonStyle}" Width="Auto"
+                                                FontSize="12" Foreground="{DynamicResource AccentKey}"
+                                                Command="{Binding ShowSuitesCommand}"/>
+                                    </Grid>
+
+                                    <TextBlock Text="Пока нет тестовых наборов." Margin="0,12,0,0">
+                                        <TextBlock.Style>
+                                            <Style TargetType="TextBlock" BasedOn="{StaticResource CaptionTextStyle}">
+                                                <Setter Property="Visibility" Value="Collapsed"/>
+                                                <Style.Triggers>
+                                                    <DataTrigger Binding="{Binding RecentSuites.Count}" Value="0">
+                                                        <Setter Property="Visibility" Value="Visible"/>
+                                                    </DataTrigger>
+                                                </Style.Triggers>
+                                            </Style>
+                                        </TextBlock.Style>
+                                    </TextBlock>
+
+                                    <ItemsControl ItemsSource="{Binding RecentSuites}" Margin="0,8,0,0">
+                                        <ItemsControl.ItemTemplate>
+                                            <DataTemplate>
+                                                <Border BorderBrush="{DynamicResource BorderKey}"
+                                                        BorderThickness="0,0,0,1" Padding="0,9">
+                                                    <Grid>
+                                                        <StackPanel>
+                                                            <TextBlock Text="{Binding Name}" FontSize="13"
+                                                                       FontWeight="SemiBold"
+                                                                       Foreground="{DynamicResource PrimaryTextKey}"/>
+                                                            <TextBlock Text="{Binding Description}"
+                                                                       Style="{StaticResource CaptionTextStyle}"
+                                                                       Margin="0,2,0,0" TextTrimming="CharacterEllipsis"/>
+                                                        </StackPanel>
+                                                        <TextBlock Text="{Binding CaseCount, StringFormat={}{0} кейсов}"
+                                                                   Style="{StaticResource CaptionTextStyle}"
+                                                                   HorizontalAlignment="Right" VerticalAlignment="Center"/>
+                                                    </Grid>
+                                                </Border>
+                                            </DataTemplate>
+                                        </ItemsControl.ItemTemplate>
+                                    </ItemsControl>
+                                </StackPanel>
+                            </Border>
+                        </StackPanel>
+
+                        <StackPanel Grid.Column="1" Margin="16,0,0,0">
+                            <Border Style="{StaticResource CardStyle}">
+                                <StackPanel>
+                                    <TextBlock Text="Сводка" Style="{StaticResource SectionTitleStyle}"/>
+                                    <Grid Margin="0,12,0,0">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*"/>
+                                            <ColumnDefinition Width="Auto"/>
+                                        </Grid.ColumnDefinitions>
+                                        <TextBlock Text="Создан" Style="{StaticResource CaptionTextStyle}"/>
+                                        <TextBlock Grid.Column="1" Text="{Binding Project.CreatedAt, StringFormat=dd.MM.yyyy}"
+                                                   Style="{StaticResource BodyTextStyle}"/>
+                                    </Grid>
+                                    <Grid Margin="0,8,0,0">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*"/>
+                                            <ColumnDefinition Width="Auto"/>
+                                        </Grid.ColumnDefinitions>
+                                        <TextBlock Text="Наборы" Style="{StaticResource CaptionTextStyle}"/>
+                                        <TextBlock Grid.Column="1" Text="{Binding Project.SuiteCount}"
+                                                   Style="{StaticResource BodyTextStyle}"/>
+                                    </Grid>
+                                    <Grid Margin="0,8,0,0">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*"/>
+                                            <ColumnDefinition Width="Auto"/>
+                                        </Grid.ColumnDefinitions>
+                                        <TextBlock Text="Кейсы" Style="{StaticResource CaptionTextStyle}"/>
+                                        <TextBlock Grid.Column="1" Text="{Binding Project.CaseCount}"
+                                                   Style="{StaticResource BodyTextStyle}"/>
+                                    </Grid>
+                                    <Grid Margin="0,8,0,0">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*"/>
+                                            <ColumnDefinition Width="Auto"/>
+                                        </Grid.ColumnDefinitions>
+                                        <TextBlock Text="Планы" Style="{StaticResource CaptionTextStyle}"/>
+                                        <TextBlock Grid.Column="1" Text="{Binding Project.PlanCount}"
+                                                   Style="{StaticResource BodyTextStyle}"/>
+                                    </Grid>
+                                </StackPanel>
+                            </Border>
+
+                            <Border Style="{StaticResource CardStyle}" Margin="0,16,0,0">
+                                <StackPanel>
+                                    <Grid>
+                                        <TextBlock Text="Последние планы" Style="{StaticResource SectionTitleStyle}"
+                                                   VerticalAlignment="Center"/>
+                                        <Button Content="Все планы →" HorizontalAlignment="Right"
+                                                Style="{StaticResource EditorToolButtonStyle}" Width="Auto"
+                                                FontSize="12" Foreground="{DynamicResource AccentKey}"
+                                                Command="{Binding ShowPlansCommand}"/>
+                                    </Grid>
+
+                                    <TextBlock Text="Пока нет тест-планов." Margin="0,12,0,0">
+                                        <TextBlock.Style>
+                                            <Style TargetType="TextBlock" BasedOn="{StaticResource CaptionTextStyle}">
+                                                <Setter Property="Visibility" Value="Collapsed"/>
+                                                <Style.Triggers>
+                                                    <DataTrigger Binding="{Binding RecentPlans.Count}" Value="0">
+                                                        <Setter Property="Visibility" Value="Visible"/>
+                                                    </DataTrigger>
+                                                </Style.Triggers>
+                                            </Style>
+                                        </TextBlock.Style>
+                                    </TextBlock>
+
+                                    <ItemsControl ItemsSource="{Binding RecentPlans}" Margin="0,8,0,0">
+                                        <ItemsControl.ItemTemplate>
+                                            <DataTemplate>
+                                                <Border BorderBrush="{DynamicResource BorderKey}"
+                                                        BorderThickness="0,0,0,1" Padding="0,9">
+                                                    <StackPanel>
+                                                        <TextBlock Text="{Binding Name}" FontSize="13"
+                                                                   FontWeight="SemiBold"
+                                                                   Foreground="{DynamicResource PrimaryTextKey}"/>
+                                                        <TextBlock Text="{Binding Period}"
+                                                                   Style="{StaticResource CaptionTextStyle}" Margin="0,2,0,0"/>
+                                                        <StackPanel Orientation="Horizontal" Margin="0,6,0,0">
+                                                            <ProgressBar Width="180" Height="7" Value="{Binding ProgressPercent}"
+                                                                         Maximum="100" Foreground="{DynamicResource AccentKey}"
+                                                                         Background="{DynamicResource ChipBackgroundKey}"
+                                                                         VerticalAlignment="Center"/>
+                                                            <TextBlock Text="{Binding ProgressPercent, StringFormat={}{0}%}"
+                                                                       Style="{StaticResource CaptionTextStyle}"
+                                                                       Margin="8,0,0,0" VerticalAlignment="Center"/>
+                                                        </StackPanel>
+                                                    </StackPanel>
+                                                </Border>
+                                            </DataTemplate>
+                                        </ItemsControl.ItemTemplate>
+                                    </ItemsControl>
+                                </StackPanel>
+                            </Border>
+
+                            <Border Style="{StaticResource CardStyle}" Margin="0,16,0,0" Padding="14">
+                                <TextBlock Text="{Binding StatusText}" Style="{StaticResource CaptionTextStyle}"
+                                           TextWrapping="Wrap"/>
+                            </Border>
+                        </StackPanel>
+                    </Grid>
+                </ScrollViewer>
+            </TabItem>
+
+            <TabItem Header="ТЕСТОВЫЕ НАБОРЫ" Style="{StaticResource EditorTabItemStyle}">
+                <ContentControl x:Name="SuitesHost"/>
+            </TabItem>
+
+            <TabItem Header="ТЕСТ ПЛАНЫ" Style="{StaticResource EditorTabItemStyle}">
+                <ContentControl x:Name="PlansHost"/>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</UserControl>

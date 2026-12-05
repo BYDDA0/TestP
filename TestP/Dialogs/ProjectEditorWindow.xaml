@@ -1,0 +1,89 @@
+<Window x:Class="TestP.Dialogs.ProjectEditorWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:controls="clr-namespace:TestP.Controls"
+        mc:Ignorable="d"
+        Title="Проект"
+        Height="720" Width="720" MinHeight="620" MinWidth="620"
+        WindowStartupLocation="CenterOwner"
+        Background="{DynamicResource WindowBackgroundKey}">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Background="{DynamicResource HeaderBackgroundKey}"
+                BorderBrush="{DynamicResource BorderKey}" BorderThickness="0,0,0,1"
+                Padding="26,18">
+            <Grid>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                    <Button Content="←" Style="{StaticResource EditorToolButtonStyle}" FontSize="18"
+                            Width="32" Height="32" Click="Back_Click" ToolTip="Назад"/>
+                    <TextBlock x:Name="TitleText" Text="Создать Проект" FontSize="22" FontWeight="SemiBold"
+                               Foreground="{DynamicResource PrimaryTextKey}" Margin="8,0,0,0"
+                               VerticalAlignment="Center"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+                    <Button Content="ЗАКРЫТЬ" Style="{StaticResource SecondaryButtonStyle}"
+                            Padding="18,8" Click="Cancel_Click"/>
+                    <Button x:Name="SaveButton" Content="СОЗДАТЬ" Style="{StaticResource PrimaryButtonStyle}"
+                            Margin="10,0,0,0" Padding="20,8" IsEnabled="False" Click="Save_Click"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Padding="26,18,26,24">
+            <StackPanel>
+                <TextBlock Text="Иконка" Style="{StaticResource FieldLabelStyle}"/>
+                <StackPanel Orientation="Horizontal" Margin="0,2,0,0">
+                    <Grid Width="56" Height="56">
+                        <Ellipse Fill="{DynamicResource AccentKey}"/>
+                        <TextBlock x:Name="IconPreview" Text="П" Foreground="White" FontSize="22"
+                                   FontWeight="SemiBold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        <Ellipse>
+                            <Ellipse.Fill>
+                                <ImageBrush x:Name="IconPreviewBrush" Stretch="UniformToFill"/>
+                            </Ellipse.Fill>
+                        </Ellipse>
+                    </Grid>
+                    <Button Content="ЗАГРУЗИТЬ ИКОНКУ" Style="{StaticResource SecondaryButtonStyle}"
+                            Margin="14,0,0,0" Padding="16,8" VerticalAlignment="Center"
+                            Click="UploadIcon_Click"
+                            ToolTip="Выбрать изображение PNG, JPEG, BMP, GIF, TIFF или ICO"/>
+                    <Button x:Name="RemoveIconButton" Content="УДАЛИТЬ" Style="{StaticResource SecondaryButtonStyle}"
+                            Margin="8,0,0,0" Padding="16,8" VerticalAlignment="Center"
+                            Visibility="Collapsed" Click="RemoveIcon_Click"
+                            ToolTip="Убрать иконку проекта"/>
+                </StackPanel>
+                <TextBlock Text="Необязательно. Без иконки показывается первая буква имени проекта."
+                           Style="{StaticResource CaptionTextStyle}" Margin="0,6,0,0"/>
+
+                <TextBlock Style="{StaticResource FieldLabelStyle}" Margin="0,20,0,6">
+                    <Run Text="*" Foreground="#E05252"/><Run Text=" Имя"/>
+                </TextBlock>
+                <TextBox x:Name="NameBox" Style="{StaticResource EditorTextBoxStyle}"
+                         Height="38" MaxLength="200" TextChanged="Name_Changed"/>
+
+                <TextBlock Text="Описание" Style="{StaticResource FieldLabelStyle}" Margin="0,18,0,6"/>
+                <controls:MarkdownEditor x:Name="DescriptionEditor" Height="220"/>
+
+                <Border Background="{DynamicResource ChipBackgroundKey}"
+                        BorderBrush="{DynamicResource BorderKey}" BorderThickness="1"
+                        CornerRadius="8" Padding="16" Margin="0,20,0,0">
+                    <StackPanel>
+                        <CheckBox x:Name="PrivateToggle" Content="Приватный"
+                                  Style="{StaticResource ToggleSwitchStyle}"/>
+                        <TextBlock Text="Приватный проект видят только приглашённые участники."
+                                   Style="{StaticResource CaptionTextStyle}" Margin="50,4,0,0"/>
+                        <CheckBox x:Name="FavoriteToggle" Content="Добавить в избранный"
+                                  Style="{StaticResource ToggleSwitchStyle}" Margin="0,16,0,0"/>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Window>

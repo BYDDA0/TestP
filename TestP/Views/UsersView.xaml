@@ -1,0 +1,91 @@
+<UserControl x:Class="TestP.Views.UsersView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d"
+             d:DesignHeight="620" d:DesignWidth="1000">
+
+    <Grid Margin="28,24,28,16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Grid>
+            <StackPanel>
+                <TextBlock Text="Пользователи" Style="{StaticResource PageTitleStyle}"/>
+                <TextBlock Text="Администрирование · пользователи и роли в системе" Style="{StaticResource PageSubtitleStyle}"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+                <TextBox Width="260" Style="{StaticResource SearchBoxStyle}"
+                         Text="{Binding SearchText, UpdateSourceTrigger=PropertyChanged}"
+                         ToolTip="Поиск пользователя"/>
+                <Button x:Name="NewUserButton" Content="+ Создать пользователя" Style="{StaticResource PrimaryButtonStyle}"
+                        Margin="12,0,0,0" Command="{Binding NewUserCommand}"/>
+            </StackPanel>
+        </Grid>
+
+        <Border Grid.Row="1" Style="{StaticResource CardStyle}" Margin="0,18,0,0" Padding="14">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <Grid>
+                    <TextBlock Text="{Binding StatusText}" Style="{StaticResource CaptionTextStyle}" Margin="4,0,0,10"/>
+                    <TextBlock Text="Только просмотр — управление доступно администратору."
+                               Style="{StaticResource CaptionTextStyle}"
+                               HorizontalAlignment="Right" Margin="0,0,4,10"
+                               Visibility="{Binding CanManageUsers, Converter={StaticResource InvertBoolToVisibility}}"/>
+                </Grid>
+                <DataGrid Grid.Row="1" x:Name="UsersGrid" ItemsSource="{Binding Users}"
+                          Style="{StaticResource GridStyle}" MouseDoubleClick="UsersGrid_MouseDoubleClick">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Имя пользователя" Binding="{Binding UserName}" Width="170"/>
+                        <DataGridTextColumn Header="Имя" Binding="{Binding FirstName}" Width="130"/>
+                        <DataGridTextColumn Header="Фамилия" Binding="{Binding LastName}" Width="150"/>
+                        <DataGridTextColumn Header="Почта" Binding="{Binding Email}" Width="*"/>
+                        <DataGridTextColumn Header="Роль" Binding="{Binding RoleDisplay}" Width="130"/>
+                        <DataGridTemplateColumn Header="Активен" Width="90">
+                            <DataGridTemplateColumn.CellTemplate>
+                                <DataTemplate>
+                                    <TextBlock FontSize="13" Foreground="{DynamicResource PrimaryTextKey}">
+                                        <TextBlock.Style>
+                                            <Style TargetType="TextBlock">
+                                                <Setter Property="Text" Value="нет"/>
+                                                <Style.Triggers>
+                                                    <DataTrigger Binding="{Binding IsActive}" Value="True">
+                                                        <Setter Property="Text" Value="да"/>
+                                                    </DataTrigger>
+                                                </Style.Triggers>
+                                            </Style>
+                                        </TextBlock.Style>
+                                    </TextBlock>
+                                </DataTemplate>
+                            </DataGridTemplateColumn.CellTemplate>
+                        </DataGridTemplateColumn>
+                        <DataGridTextColumn Header="Создан" Binding="{Binding CreatedAt, StringFormat=dd.MM.yyyy}" Width="110"/>
+                        <DataGridTemplateColumn x:Name="ActionsColumn" Header="Действия" Width="90">
+                            <DataGridTemplateColumn.CellTemplate>
+                                <DataTemplate>
+                                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                                        <Button Content="✎" ToolTip="Редактировать"
+                                                Style="{StaticResource EditorToolButtonStyle}"
+                                                Command="{Binding DataContext.EditUserCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                CommandParameter="{Binding}"/>
+                                        <Button Content="✕" ToolTip="Удалить"
+                                                Style="{StaticResource EditorToolButtonStyle}"
+                                                Foreground="#C0392B"
+                                                Command="{Binding DataContext.DeleteUserCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                CommandParameter="{Binding}"/>
+                                    </StackPanel>
+                                </DataTemplate>
+                            </DataGridTemplateColumn.CellTemplate>
+                        </DataGridTemplateColumn>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

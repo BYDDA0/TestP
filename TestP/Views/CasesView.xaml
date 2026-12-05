@@ -1,0 +1,122 @@
+<UserControl x:Class="TestP.Views.CasesView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d"
+             d:DesignHeight="620" d:DesignWidth="1000">
+
+    <Grid Margin="28,24,28,16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Grid>
+            <StackPanel>
+                <TextBlock Text="Тест Кейсы" Style="{StaticResource PageTitleStyle}"/>
+                <TextBlock Text="Все кейсы выбранного проекта с деталями сценария" Style="{StaticResource PageSubtitleStyle}"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+                <Button Content="+ ТЕСТ КЕЙС" Style="{StaticResource PrimaryButtonStyle}"
+                        Padding="16,8" Command="{Binding NewCaseCommand}"/>
+                <TextBox Width="220" Margin="10,0,0,0" Style="{StaticResource SearchBoxStyle}"
+                         Text="{Binding SearchText, UpdateSourceTrigger=PropertyChanged}"
+                         ToolTip="Поиск по названию или набору"/>
+                <ComboBox Width="120" Margin="10,0,0,0" Style="{StaticResource FilterComboBoxStyle}"
+                          ItemsSource="{Binding PriorityOptions}" SelectedItem="{Binding PriorityFilter}"
+                          ToolTip="Приоритет"/>
+            </StackPanel>
+        </Grid>
+
+        <Border Grid.Row="1" Style="{StaticResource CardStyle}" Margin="0,18,0,0" Padding="14">
+            <DataGrid x:Name="CasesGrid" ItemsSource="{Binding Cases}" SelectedItem="{Binding SelectedCase, Mode=TwoWay}"
+                      Style="{StaticResource GridStyle}" MouseDoubleClick="CasesGrid_MouseDoubleClick">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="50"/>
+                    <DataGridTextColumn Header="Тест-кейс" Binding="{Binding Title}" Width="*"/>
+                    <DataGridTextColumn Header="Набор" Binding="{Binding SuiteName}" Width="190"/>
+                    <DataGridTextColumn Header="Приоритет" Binding="{Binding Priority}" Width="95"/>
+                    <DataGridTemplateColumn Header="Статус" Width="130">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <Border CornerRadius="10" Padding="8,3" HorizontalAlignment="Left"
+                                        Background="{Binding LastStatusColor, Converter={StaticResource ColorToBrush}}">
+                                    <TextBlock Text="{Binding LastStatus}" FontSize="11" Foreground="White"
+                                               FontWeight="SemiBold"/>
+                                </Border>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+                    <DataGridTextColumn Header="Лейблы" Binding="{Binding Labels}" Width="170"/>
+                    <DataGridTextColumn Header="Создан" Binding="{Binding CreatedAt, StringFormat=dd.MM.yyyy}" Width="105"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </Border>
+
+        <Border Grid.Row="2" Style="{StaticResource CardStyle}" Margin="0,14,0,0" MinHeight="160">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="280"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel>
+                    <Grid>
+                        <TextBlock Text="{Binding SelectedCase.Title, FallbackValue='Выберите тест-кейс'}"
+                                   Style="{StaticResource SectionTitleStyle}" VerticalAlignment="Center"
+                                   Margin="0,0,140,0" TextTrimming="CharacterEllipsis"/>
+                        <Button Content="РЕДАКТИРОВАТЬ" Style="{StaticResource SecondaryButtonStyle}"
+                                HorizontalAlignment="Right" Padding="14,6" FontSize="12"
+                                Command="{Binding EditCaseCommand}"
+                                CommandParameter="{Binding SelectedCase}"/>
+                    </Grid>
+                    <Grid Margin="0,12,20,0">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="130"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock Text="Предусловия" Style="{StaticResource CaptionTextStyle}"/>
+                        <TextBlock Grid.Column="1" Text="{Binding SelectedCase.Preconditions}"
+                                   Style="{StaticResource BodyTextStyle}"/>
+
+                        <TextBlock Grid.Row="1" Text="Шаги" Style="{StaticResource CaptionTextStyle}" Margin="0,8,0,0"/>
+                        <TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding SelectedCase.Steps}"
+                                   Style="{StaticResource BodyTextStyle}" Margin="0,8,0,0"/>
+
+                        <TextBlock Grid.Row="2" Text="Ожидаемый результат" Style="{StaticResource CaptionTextStyle}" Margin="0,8,0,0"/>
+                        <TextBlock Grid.Row="2" Grid.Column="1" Text="{Binding SelectedCase.ExpectedResult}"
+                                   Style="{StaticResource BodyTextStyle}" Margin="0,8,0,0"/>
+                    </Grid>
+                </StackPanel>
+
+                <StackPanel Grid.Column="1" Margin="20,0,0,0">
+                    <TextBlock Text="Информация" Style="{StaticResource SectionTitleStyle}"/>
+                    <StackPanel Orientation="Horizontal" Margin="0,12,0,0">
+                        <TextBlock Text="Набор: " Style="{StaticResource CaptionTextStyle}"/>
+                        <TextBlock Text="{Binding SelectedCase.SuiteName}" Style="{StaticResource BodyTextStyle}"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="0,6,0,0">
+                        <TextBlock Text="Приоритет: " Style="{StaticResource CaptionTextStyle}"/>
+                        <TextBlock Text="{Binding SelectedCase.Priority}" Style="{StaticResource BodyTextStyle}"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="0,6,0,0">
+                        <TextBlock Text="Лейблы: " Style="{StaticResource CaptionTextStyle}"/>
+                        <TextBlock Text="{Binding SelectedCase.Labels}" Style="{StaticResource BodyTextStyle}"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="0,6,0,0">
+                        <TextBlock Text="Статус: " Style="{StaticResource CaptionTextStyle}"/>
+                        <TextBlock Text="{Binding SelectedCase.LastStatus}" Style="{StaticResource BodyTextStyle}"/>
+                    </StackPanel>
+                </StackPanel>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

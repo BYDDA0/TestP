@@ -1,0 +1,136 @@
+<Window x:Class="TestP.Dialogs.PlanResultsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Результаты тестов"
+        Height="720" Width="1080" MinHeight="560" MinWidth="860"
+        WindowStartupLocation="CenterOwner"
+        Background="{DynamicResource WindowBackgroundKey}">
+
+    <Window.Resources>
+        <Style x:Key="TrimmedCellText" TargetType="TextBlock">
+            <Setter Property="TextTrimming" Value="CharacterEllipsis"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Background="{DynamicResource HeaderBackgroundKey}"
+                BorderBrush="{DynamicResource BorderKey}" BorderThickness="0,0,0,1"
+                Padding="24,16">
+            <Grid>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                    <Button Content="←" Style="{StaticResource EditorToolButtonStyle}" FontSize="18"
+                            Width="32" Height="32" Click="Close_Click" ToolTip="Назад"/>
+                    <StackPanel Margin="8,0,0,0">
+                        <TextBlock x:Name="PlanTitleText" Text="Результаты тестов" FontSize="21"
+                                   FontWeight="SemiBold" Foreground="{DynamicResource PrimaryTextKey}"/>
+                        <TextBlock x:Name="PlanSubtitleText" Style="{StaticResource CaptionTextStyle}"
+                                   Margin="0,2,0,0"/>
+                    </StackPanel>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+                    <Button Content="ОБНОВИТЬ" Style="{StaticResource SecondaryButtonStyle}"
+                            Padding="16,8" Click="Refresh_Click"/>
+                    <Button Content="ЗАКРЫТЬ" Style="{StaticResource SecondaryButtonStyle}"
+                            Margin="8,0,0,0" Padding="16,8" Click="Close_Click"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <Border Grid.Row="1" Style="{StaticResource CardStyle}" Margin="24,16,24,0" Padding="18,14">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="240"/>
+                </Grid.ColumnDefinitions>
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock Text="Прогресс плана" Style="{StaticResource CaptionTextStyle}"/>
+                    <TextBlock x:Name="CountsText" Text="Тестов: 0" Style="{StaticResource SectionTitleStyle}"
+                               Margin="0,4,0,0"/>
+                </StackPanel>
+                <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                    <TextBlock x:Name="ProgressText" Text="0%" HorizontalAlignment="Right"
+                               FontSize="18" FontWeight="SemiBold"
+                               Foreground="{DynamicResource PrimaryTextKey}"/>
+                    <ProgressBar x:Name="ProgressBar" Height="8" Maximum="100" Margin="0,6,0,0"
+                                 Foreground="{DynamicResource AccentKey}"
+                                 Background="{DynamicResource ChipBackgroundKey}"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <Grid Grid.Row="2" Margin="24,14,24,20">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <Grid Margin="2,0,2,10">
+                <TextBlock Text="Двойной щелчок по строке открывает окно результата."
+                           Style="{StaticResource CaptionTextStyle}" VerticalAlignment="Center"/>
+                <Button Content="ОТКРЫТЬ РЕЗУЛЬТАТ" Style="{StaticResource PrimaryButtonStyle}"
+                        HorizontalAlignment="Right" Padding="16,7" FontSize="12"
+                        Click="OpenSelected_Click"/>
+            </Grid>
+
+            <Grid Grid.Row="1">
+                <Border Style="{StaticResource CardStyle}" Padding="10">
+                    <DataGrid x:Name="TestsGrid" Style="{StaticResource GridStyle}"
+                              MouseDoubleClick="TestsGrid_MouseDoubleClick">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Тест-кейс" Binding="{Binding CaseTitle}"
+                                                Width="*" MinWidth="220"
+                                                ElementStyle="{StaticResource TrimmedCellText}"/>
+                            <DataGridTextColumn Header="Прогон" Binding="{Binding RunName}" Width="120"
+                                                ElementStyle="{StaticResource TrimmedCellText}"/>
+                            <DataGridTemplateColumn Header="Статус" Width="126">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <Border CornerRadius="10" Padding="9,3" HorizontalAlignment="Left"
+                                                VerticalAlignment="Center"
+                                                Background="{Binding StatusColor, Converter={StaticResource ColorToBrush}}">
+                                            <TextBlock Text="{Binding StatusName}" Foreground="White"
+                                                       FontSize="11" FontWeight="SemiBold"/>
+                                        </Border>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                            <DataGridTextColumn Header="Обновлён"
+                                                Binding="{Binding UpdatedAt, StringFormat={}{0:dd.MM.yyyy HH:mm}}"
+                                                Width="140" ElementStyle="{StaticResource TrimmedCellText}"/>
+                            <DataGridTextColumn Header="Комментарий" Binding="{Binding Comment}" Width="180"
+                                                ElementStyle="{StaticResource TrimmedCellText}"/>
+                            <DataGridTemplateColumn Header="" Width="58">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <Button Content="▶" ToolTip="Открыть результат"
+                                                Style="{StaticResource EditorToolButtonStyle}"
+                                                Click="OpenRow_Click"/>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Border>
+
+                <StackPanel x:Name="EmptyState" Visibility="Collapsed"
+                            HorizontalAlignment="Center" VerticalAlignment="Center">
+                    <TextBlock Text="В плане пока нет тестов" Style="{StaticResource SectionTitleStyle}"
+                               HorizontalAlignment="Center"/>
+                    <TextBlock Text="Добавьте тест-кейсы в план через кнопку «РЕДАКТИРОВАТЬ»."
+                               Style="{StaticResource CaptionTextStyle}" Margin="0,6,0,0"
+                               HorizontalAlignment="Center"/>
+                </StackPanel>
+            </Grid>
+        </Grid>
+    </Grid>
+</Window>

@@ -1,0 +1,181 @@
+<UserControl x:Class="TestP.Views.SuitesView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="clr-namespace:TestP.ViewModels"
+             mc:Ignorable="d"
+             d:DesignHeight="620" d:DesignWidth="1000">
+
+    <UserControl.Resources>
+        <Style x:Key="TrimmedCellText" TargetType="TextBlock">
+            <Setter Property="TextTrimming" Value="CharacterEllipsis"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+    </UserControl.Resources>
+
+    <Grid x:Name="RootGrid" Margin="28,24,28,16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Grid x:Name="PageHeader">
+            <StackPanel>
+                <TextBlock Text="Наборы и кейсы" Style="{StaticResource PageTitleStyle}"/>
+                <TextBlock Text="Иерархия тестовых наборов и связанные с ними тест-кейсы"
+                           Style="{StaticResource PageSubtitleStyle}"/>
+            </StackPanel>
+            <TextBlock Text="{Binding StatusText}" Style="{StaticResource CaptionTextStyle}"
+                       HorizontalAlignment="Right" VerticalAlignment="Center"/>
+        </Grid>
+
+        <Grid Grid.Row="1" Margin="0,18,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="370"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Дерево наборов -->
+            <Border Style="{StaticResource CardStyle}" Margin="0,0,18,0" Padding="14">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Grid Margin="4,0,0,10">
+                        <TextBlock Text="Тестовые наборы" Style="{StaticResource SectionTitleStyle}"
+                                   VerticalAlignment="Center"/>
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                            <Button Content="✎" ToolTip="Редактировать набор"
+                                    Style="{StaticResource EditorToolButtonStyle}"
+                                    Command="{Binding EditSuiteCommand}"
+                                    CommandParameter="{Binding SelectedSuite}"/>
+                            <Button Content="✕" ToolTip="Удалить набор"
+                                    Style="{StaticResource EditorToolButtonStyle}"
+                                    Foreground="#C0392B"
+                                    Command="{Binding DeleteSuiteCommand}"
+                                    CommandParameter="{Binding SelectedSuite}"/>
+                        </StackPanel>
+                    </Grid>
+
+                    <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,10">
+                        <Button Content="+ НАБОР" Style="{StaticResource SecondaryButtonStyle}"
+                                Command="{Binding NewSuiteCommand}" Padding="12,6" FontSize="12"
+                                ToolTip="Создать набор (если набор выбран — он станет родительским)"/>
+                    </StackPanel>
+
+                    <TextBox Grid.Row="2" Style="{StaticResource SearchBoxStyle}" MinWidth="0"
+                             Text="{Binding SuiteSearchText, UpdateSourceTrigger=PropertyChanged}"
+                             ToolTip="Поиск набора"/>
+
+                    <TreeView Grid.Row="3" x:Name="SuitesTree" ItemsSource="{Binding SuiteTree}"
+                              Background="Transparent" BorderThickness="0" Margin="0,12,0,0"
+                              SelectedItemChanged="SuitesTree_SelectedItemChanged"
+                              ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+                        <TreeView.ItemContainerStyle>
+                            <Style TargetType="TreeViewItem">
+                                <Setter Property="Padding" Value="4,3"/>
+                                <Setter Property="Margin" Value="0,1"/>
+                                <Setter Property="Cursor" Value="Hand"/>
+                                <Setter Property="Foreground" Value="{DynamicResource PrimaryTextKey}"/>
+                            </Style>
+                        </TreeView.ItemContainerStyle>
+                        <TreeView.ItemTemplate>
+                            <HierarchicalDataTemplate DataType="{x:Type vm:SuiteNode}" ItemsSource="{Binding Children}">
+                                <StackPanel Orientation="Horizontal" Margin="0,2">
+                                    <TextBlock Text="▦" FontSize="12" Margin="0,0,6,0"
+                                               Foreground="{DynamicResource AccentKey}"/>
+                                    <TextBlock Text="{Binding Name}" FontSize="13" FontWeight="SemiBold"
+                                               Foreground="{DynamicResource PrimaryTextKey}"/>
+                                    <TextBlock Text="{Binding CaseCount, StringFormat= ({0})}"
+                                               Style="{StaticResource CaptionTextStyle}" Margin="5,0,0,0"/>
+                                </StackPanel>
+                            </HierarchicalDataTemplate>
+                        </TreeView.ItemTemplate>
+                    </TreeView>
+
+                    <TextBlock Grid.Row="4" Text="Вложенные наборы наследуют кейсы родительского набора."
+                               Style="{StaticResource CaptionTextStyle}" Margin="4,10,0,0"
+                               TextWrapping="Wrap"/>
+                </Grid>
+            </Border>
+
+            <!-- Кейсы выбранного набора -->
+            <Border Grid.Column="1" Style="{StaticResource CardStyle}" Padding="14">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <Grid>
+                        <TextBlock Text="{Binding SelectedSuiteTitle}" Style="{StaticResource SectionTitleStyle}"
+                                   VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Margin="0,0,150,0"/>
+                        <Button Content="+ ТЕСТ КЕЙС" Style="{StaticResource PrimaryButtonStyle}"
+                                HorizontalAlignment="Right" Padding="14,6" FontSize="12"
+                                Command="{Binding NewCaseCommand}"/>
+                    </Grid>
+
+                    <Grid Grid.Row="1" Margin="0,12,0,0">
+                        <TextBox Width="250" HorizontalAlignment="Left" Style="{StaticResource SearchBoxStyle}"
+                                 Text="{Binding CaseSearchText, UpdateSourceTrigger=PropertyChanged}"
+                                 ToolTip="Поиск кейса"/>
+                        <CheckBox Content="Включая вложенные наборы" HorizontalAlignment="Right"
+                                  VerticalAlignment="Center" IsChecked="{Binding IncludeNested}"
+                                  Foreground="{DynamicResource SecondaryTextKey}" FontSize="12"/>
+                    </Grid>
+
+                    <DataGrid Grid.Row="2" x:Name="CasesGrid" ItemsSource="{Binding Cases}"
+                              Style="{StaticResource GridStyle}" Margin="0,12,0,0"
+                              MouseDoubleClick="CasesGrid_MouseDoubleClick">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn x:Name="IdColumn" Header="ID" Binding="{Binding Id}" Width="54"/>
+                            <DataGridTextColumn x:Name="TitleColumn" Header="Тест-кейс" Binding="{Binding Title}"
+                                                Width="*" MinWidth="140"
+                                                ElementStyle="{StaticResource TrimmedCellText}"/>
+                            <DataGridTextColumn x:Name="SuiteColumn" Header="Набор" Binding="{Binding SuiteName}"
+                                                Width="120" ElementStyle="{StaticResource TrimmedCellText}"/>
+                            <DataGridTemplateColumn x:Name="StatusColumn" Header="Статус" Width="84">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <Border CornerRadius="10" Padding="8,3" HorizontalAlignment="Left"
+                                                VerticalAlignment="Center"
+                                                Background="{Binding LastStatusColor, Converter={StaticResource ColorToBrush}}">
+                                            <TextBlock Text="{Binding LastStatus}" FontSize="11" Foreground="White"
+                                                       FontWeight="SemiBold"/>
+                                        </Border>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                            <DataGridTemplateColumn x:Name="ActionsColumn" Header="" Width="60">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                                            <Button Content="✎" ToolTip="Редактировать кейс"
+                                                    Style="{StaticResource EditorToolButtonStyle}"
+                                                    Command="{Binding DataContext.EditCaseCommand,
+                                                              RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                    CommandParameter="{Binding}"/>
+                                            <Button Content="✕" ToolTip="Удалить кейс"
+                                                    Style="{StaticResource EditorToolButtonStyle}"
+                                                    Foreground="#C0392B"
+                                                    Command="{Binding DataContext.DeleteCaseCommand,
+                                                              RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                    CommandParameter="{Binding}"/>
+                                        </StackPanel>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Grid>
+            </Border>
+        </Grid>
+    </Grid>
+</UserControl>

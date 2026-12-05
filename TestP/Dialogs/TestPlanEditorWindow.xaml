@@ -1,0 +1,235 @@
+<Window x:Class="TestP.Dialogs.TestPlanEditorWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TestP.Dialogs"
+        xmlns:controls="clr-namespace:TestP.Controls"
+        mc:Ignorable="d"
+        Title="Тест План"
+        Height="820" Width="1250" MinHeight="650" MinWidth="1050"
+        WindowStartupLocation="CenterOwner"
+        Background="{DynamicResource WindowBackgroundKey}">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="270"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="330"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Панель проекта и планов -->
+        <Border Background="{DynamicResource HeaderBackgroundKey}"
+                BorderBrush="{DynamicResource BorderKey}" BorderThickness="0,0,1,0">
+            <Grid Margin="16,22,16,18">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <StackPanel>
+                    <TextBlock x:Name="ProjectNameText" Text="Проект" FontSize="19" FontWeight="SemiBold"
+                               Foreground="{DynamicResource PrimaryTextKey}" TextTrimming="CharacterEllipsis"/>
+                    <TextBlock Text="Тест Планы &amp; Результаты" Style="{StaticResource CaptionTextStyle}"
+                               Margin="0,2,0,0"/>
+                </StackPanel>
+
+                <Button Grid.Row="1" Content="+ ТЕСТ ПЛАН" Style="{StaticResource SecondaryButtonStyle}"
+                        Margin="0,16,0,10" Click="New_Click" HorizontalAlignment="Stretch"/>
+
+                <TextBox Grid.Row="2" x:Name="PlanSearchBox" Style="{StaticResource SearchBoxStyle}" MinWidth="0"
+                         TextChanged="PlanSearch_TextChanged" ToolTip="Поиск тест-плана"/>
+
+                <ListBox Grid.Row="3" x:Name="PlansList" Margin="0,12,0,0"
+                         Background="Transparent" BorderThickness="0"
+                         SelectionChanged="PlansList_SelectionChanged"
+                         ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+                    <ListBox.ItemContainerStyle>
+                        <Style TargetType="ListBoxItem">
+                            <Setter Property="Padding" Value="10"/>
+                            <Setter Property="Margin" Value="0,0,0,6"/>
+                            <Setter Property="Cursor" Value="Hand"/>
+                            <Setter Property="Template">
+                                <Setter.Value>
+                                    <ControlTemplate TargetType="ListBoxItem">
+                                        <Border x:Name="Bd" CornerRadius="8" Padding="{TemplateBinding Padding}"
+                                                Background="Transparent" BorderThickness="1"
+                                                BorderBrush="Transparent">
+                                            <ContentPresenter/>
+                                        </Border>
+                                        <ControlTemplate.Triggers>
+                                            <Trigger Property="IsSelected" Value="True">
+                                                <Setter TargetName="Bd" Property="Background" Value="{DynamicResource RowHoverKey}"/>
+                                                <Setter TargetName="Bd" Property="BorderBrush" Value="{DynamicResource AccentKey}"/>
+                                            </Trigger>
+                                            <Trigger Property="IsMouseOver" Value="True">
+                                                <Setter TargetName="Bd" Property="Background" Value="{DynamicResource RowHoverKey}"/>
+                                            </Trigger>
+                                        </ControlTemplate.Triggers>
+                                    </ControlTemplate>
+                                </Setter.Value>
+                            </Setter>
+                        </Style>
+                    </ListBox.ItemContainerStyle>
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel>
+                                <TextBlock Text="{Binding Name}" FontWeight="SemiBold" FontSize="13"
+                                           Foreground="{DynamicResource PrimaryTextKey}" TextWrapping="Wrap"/>
+                                <TextBlock Text="{Binding Period}" Style="{StaticResource CaptionTextStyle}"
+                                           Margin="0,4,0,0"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </Grid>
+        </Border>
+
+        <!-- Форма -->
+        <Grid Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <Border Background="{DynamicResource HeaderBackgroundKey}"
+                    BorderBrush="{DynamicResource BorderKey}" BorderThickness="0,0,0,1"
+                    Padding="24,18">
+                <Grid>
+                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                        <Button Content="←" Style="{StaticResource EditorToolButtonStyle}" FontSize="18"
+                                Width="32" Height="32" Click="Back_Click" ToolTip="Назад"/>
+                        <TextBlock x:Name="TitleText" Text="Создать Тест План" FontSize="22" FontWeight="SemiBold"
+                                   Foreground="{DynamicResource PrimaryTextKey}" Margin="8,0,0,0"
+                                   VerticalAlignment="Center"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+                        <Button Content="ОТМЕНИТЬ" Style="{StaticResource SecondaryButtonStyle}"
+                                Padding="16,8" Click="Cancel_Click"/>
+                        <Button x:Name="SaveButton" Content="СОЗДАТЬ" Style="{StaticResource PrimaryButtonStyle}"
+                                Margin="10,0,0,0" Padding="18,8" IsEnabled="False" Click="Save_Click"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Padding="24,14,24,20">
+                <TabControl Style="{StaticResource EditorTabControlStyle}">
+                    <TabItem Header="Основное" Style="{StaticResource EditorTabItemStyle}">
+                        <StackPanel>
+                            <TextBlock Style="{StaticResource FieldLabelStyle}">
+                                <Run Text="*" Foreground="#E05252"/><Run Text=" Имя"/>
+                            </TextBlock>
+                            <TextBox x:Name="NameBox" Style="{StaticResource EditorTextBoxStyle}"
+                                     Height="38" MaxLength="200" TextChanged="Required_Changed"/>
+
+                            <Grid Margin="0,16,0,0">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="16"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <StackPanel>
+                                    <TextBlock Style="{StaticResource FieldLabelStyle}">
+                                        <Run Text="*" Foreground="#E05252"/><Run Text=" Дата начала"/>
+                                    </TextBlock>
+                                    <DatePicker x:Name="StartDatePicker" Height="38" FontSize="13"
+                                                SelectedDateChanged="Dates_Changed"/>
+                                </StackPanel>
+                                <StackPanel Grid.Column="2">
+                                    <TextBlock Style="{StaticResource FieldLabelStyle}">
+                                        <Run Text="*" Foreground="#E05252"/><Run Text=" Ожидаемая дата завершения"/>
+                                    </TextBlock>
+                                    <DatePicker x:Name="EndDatePicker" Height="38" FontSize="13"
+                                                SelectedDateChanged="Dates_Changed"/>
+                                </StackPanel>
+                            </Grid>
+
+                            <TextBlock Text="Родительский план" Style="{StaticResource FieldLabelStyle}" Margin="0,16,0,6"/>
+                            <ComboBox x:Name="ParentPlanCombo" Height="38" FontSize="13"
+                                      IsEditable="True" IsTextSearchEnabled="True" TextSearch.TextPath="Name"
+                                      DisplayMemberPath="Name" SelectedValuePath="Id" MaxDropDownHeight="220"
+                                      Background="{DynamicResource PanelBackgroundKey}"
+                                      Foreground="{DynamicResource PrimaryTextKey}"
+                                      BorderBrush="{DynamicResource BorderKey}"/>
+
+                            <TextBlock Text="Описание" Style="{StaticResource FieldLabelStyle}" Margin="0,16,0,6"/>
+                            <controls:MarkdownEditor x:Name="DescriptionEditor" Height="170"/>
+
+                            <Border Style="{StaticResource CardStyle}" Margin="0,18,0,0" Padding="12">
+                                <TextBlock Text="Отметьте тест-кейсы в дереве справа — они попадут в план и в первый тестовый прогон."
+                                           Style="{StaticResource CaptionTextStyle}" TextWrapping="Wrap"/>
+                            </Border>
+                        </StackPanel>
+                    </TabItem>
+
+                    <TabItem Header="Вложения" Style="{StaticResource EditorTabItemStyle}">
+                        <Border Style="{StaticResource CardStyle}" Padding="24" MinHeight="240">
+                            <controls:AttachmentList x:Name="AttachmentsControl"/>
+                        </Border>
+                    </TabItem>
+                </TabControl>
+            </ScrollViewer>
+        </Grid>
+
+        <!-- Выбор тест-кейсов -->
+        <Border Grid.Column="2" Background="{DynamicResource HeaderBackgroundKey}"
+                BorderBrush="{DynamicResource BorderKey}" BorderThickness="1,0,0,0">
+            <Grid Margin="16,20,16,16">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <Grid>
+                    <TextBlock Text="Тест Кейсы" Style="{StaticResource SectionTitleStyle}" VerticalAlignment="Center"/>
+                    <TextBlock x:Name="SelectedCountText" Text="Выбрано: 0" Style="{StaticResource CaptionTextStyle}"
+                               HorizontalAlignment="Right" VerticalAlignment="Center"/>
+                </Grid>
+
+                <StackPanel Grid.Row="1" Margin="0,12,0,0">
+                    <TextBox x:Name="CaseSearchBox" Style="{StaticResource SearchBoxStyle}" MinWidth="0"
+                             TextChanged="CaseSearch_TextChanged" ToolTip="Поиск тест-кейса"/>
+                    <CheckBox x:Name="ShowArchivedToggle" Content="Показать архивные"
+                              Style="{StaticResource ToggleSwitchStyle}" FontSize="11"
+                              HorizontalAlignment="Left" Margin="0,10,0,0"
+                              Checked="CaseFilter_Changed" Unchecked="CaseFilter_Changed"/>
+                </StackPanel>
+
+                <Border Grid.Row="3" BorderBrush="{DynamicResource BorderKey}" BorderThickness="1" CornerRadius="8"
+                        Background="{DynamicResource PanelBackgroundKey}" Margin="0,12,0,0">
+                    <TreeView x:Name="CasesTree" Background="Transparent" BorderThickness="0"
+                              Padding="6" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+                        <TreeView.ItemContainerStyle>
+                            <Style TargetType="TreeViewItem">
+                                <Setter Property="IsExpanded" Value="True"/>
+                            </Style>
+                        </TreeView.ItemContainerStyle>
+                        <TreeView.Resources>
+                            <HierarchicalDataTemplate DataType="{x:Type local:PlanSuiteNode}"
+                                                      ItemsSource="{Binding Cases}">
+                                <StackPanel Orientation="Horizontal" Margin="0,3">
+                                    <CheckBox IsChecked="{Binding IsSelected, Mode=TwoWay}" IsThreeState="False"
+                                              VerticalAlignment="Center"/>
+                                    <TextBlock Text="{Binding Name}" FontSize="12" FontWeight="SemiBold"
+                                               Foreground="{DynamicResource PrimaryTextKey}" Margin="6,0,0,0"/>
+                                </StackPanel>
+                            </HierarchicalDataTemplate>
+                            <DataTemplate DataType="{x:Type local:PlanCaseNode}">
+                                <StackPanel Orientation="Horizontal" Margin="0,3">
+                                    <CheckBox IsChecked="{Binding IsSelected, Mode=TwoWay}" VerticalAlignment="Center"/>
+                                    <TextBlock Text="{Binding Title}" FontSize="12"
+                                               Foreground="{DynamicResource PrimaryTextKey}"
+                                               Margin="6,0,0,0" TextTrimming="CharacterEllipsis" MaxWidth="230"/>
+                                </StackPanel>
+                            </DataTemplate>
+                        </TreeView.Resources>
+                    </TreeView>
+                </Border>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>
