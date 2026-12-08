@@ -109,9 +109,8 @@
                                 <TextBlock Text="Описание" Style="{StaticResource FieldLabelStyle}" Margin="0,18,0,6"/>
                                 <controls:MarkdownEditor x:Name="DescriptionEditor" Height="180"/>
 
-                                <Button Content="+ ДОБАВИТЬ АТРИБУТ" Style="{StaticResource SecondaryButtonStyle}"
-                                        Margin="0,18,0,0" HorizontalAlignment="Stretch" Click="AddAttribute_Click"
-                                        ToolTip="Пользовательские атрибуты будут добавлены на следующем этапе"/>
+                                <TextBlock Text="Атрибуты" Style="{StaticResource FieldLabelStyle}" Margin="0,18,0,6"/>
+                                <controls:AttributeList x:Name="AttributesControl"/>
                             </StackPanel>
                         </TabItem>
 

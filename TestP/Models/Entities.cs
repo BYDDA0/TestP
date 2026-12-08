@@ -75,6 +75,17 @@ public class TestSuite
     public int CaseCount { get; set; }
 }
 
+/// <summary>Пользовательский атрибут сущности (набор, кейс и т. п.).</summary>
+public class CustomAttribute
+{
+    public int Id { get; set; }
+    public string EntityType { get; set; } = string.Empty;
+    public int EntityId { get; set; }
+    public string Name { get; set; } = string.Empty;
+    public string? Value { get; set; }
+    public int SortOrder { get; set; }
+}
+
 /// <summary>Тест-кейс.</summary>
 public class TestCase
 {

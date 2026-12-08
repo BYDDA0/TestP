@@ -1097,6 +1097,74 @@ public static class TestResultsRepository
     }
 }
 
+public static class CustomAttributesRepository
+{
+    public static Task<List<CustomAttribute>> GetAsync(string entityType, int entityId) =>
+        Db.QueryAsync(@"
+            SELECT Id, EntityType, EntityId, [Name], [Value], SortOrder
+            FROM dbo.CustomAttributes
+            WHERE EntityType = @EntityType AND EntityId = @EntityId
+            ORDER BY SortOrder, Id",
+            r => new CustomAttribute
+            {
+                Id = r.Int("Id"),
+                EntityType = r.Str("EntityType"),
+                EntityId = r.Int("EntityId"),
+                Name = r.Str("Name"),
+                Value = r.StrNullable("Value"),
+                SortOrder = r.Int("SortOrder")
+            },
+            Db.Param("@EntityType", entityType),
+            Db.Param("@EntityId", entityId));
+
+    /// <summary>Полностью заменяет набор пользовательских атрибутов сущности.</summary>
+    public static async Task SaveAsync(
+        string entityType,
+        int entityId,
+        IReadOnlyList<CustomAttribute> attributes)
+    {
+        await using var connection = Db.CreateConnection();
+        await connection.OpenAsync();
+        await using var transaction = (SqlTransaction)await connection.BeginTransactionAsync();
+
+        try
+        {
+            await using (var delete = connection.CreateCommand())
+            {
+                delete.Transaction = transaction;
+                delete.CommandText =
+                    "DELETE FROM dbo.CustomAttributes WHERE EntityType = @EntityType AND EntityId = @EntityId";
+                delete.Parameters.Add(Db.Param("@EntityType", entityType));
+                delete.Parameters.Add(Db.Param("@EntityId", entityId));
+                await delete.ExecuteNonQueryAsync();
+            }
+
+            var order = 0;
+            foreach (var attribute in attributes)
+            {
+                await using var insert = connection.CreateCommand();
+                insert.Transaction = transaction;
+                insert.CommandText = @"
+                    INSERT dbo.CustomAttributes (EntityType, EntityId, [Name], [Value], SortOrder)
+                    VALUES (@EntityType, @EntityId, @Name, @Value, @SortOrder)";
+                insert.Parameters.Add(Db.Param("@EntityType", entityType));
+                insert.Parameters.Add(Db.Param("@EntityId", entityId));
+                insert.Parameters.Add(Db.Param("@Name", attribute.Name));
+                insert.Parameters.Add(Db.Param("@Value", attribute.Value));
+                insert.Parameters.Add(Db.Param("@SortOrder", order++));
+                await insert.ExecuteNonQueryAsync();
+            }
+
+            await transaction.CommitAsync();
+        }
+        catch
+        {
+            await transaction.RollbackAsync();
+            throw;
+        }
+    }
+}
+
 public static class AttachmentsRepository
 {
     private const string SelectSql = @"

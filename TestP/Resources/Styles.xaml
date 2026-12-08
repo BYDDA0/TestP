@@ -5,6 +5,7 @@
     <converters:ColorToBrushConverter x:Key="ColorToBrush"/>
     <converters:BoolToVisibilityConverter x:Key="BoolToVisibility"/>
     <converters:InvertBoolToVisibilityConverter x:Key="InvertBoolToVisibility"/>
+    <converters:EmptyStringToVisibilityConverter x:Key="EmptyStringToVisibility"/>
 
     <!-- Карточка -->
     <Style x:Key="CardStyle" TargetType="Border">

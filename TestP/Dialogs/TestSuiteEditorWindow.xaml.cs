@@ -63,6 +63,7 @@ public partial class TestSuiteEditorWindow : Window
         ParentCombo.SelectedValue = suite?.ParentSuiteId ?? 0;
         SaveButton.IsEnabled = !string.IsNullOrWhiteSpace(NameBox.Text);
         AttachmentsControl.Configure("TestSuite", suite?.Id, "Вложения к тестовому набору");
+        AttributesControl.Configure("TestSuite", suite?.Id);
     }
 
     private void BuildTree(string? query)
@@ -126,6 +127,14 @@ public partial class TestSuiteEditorWindow : Window
             return;
         }
 
+        var attributeError = AttributesControl.Validate();
+        if (attributeError is not null)
+        {
+            MessageBox.Show(this, attributeError, "Проверка",
+                MessageBoxButton.OK, MessageBoxImage.Warning);
+            return;
+        }
+
         try
         {
             int suiteId;
@@ -149,6 +158,7 @@ public partial class TestSuiteEditorWindow : Window
                     DescriptionEditor.Text);
             }
 
+            await AttributesControl.PersistAsync(suiteId);
             await AttachmentsControl.PersistAsync(suiteId);
 
             DialogResult = true;
@@ -174,10 +184,6 @@ public partial class TestSuiteEditorWindow : Window
         }
         return false;
     }
-
-    private void AddAttribute_Click(object sender, RoutedEventArgs e) =>
-        MessageBox.Show(this, "Пользовательские атрибуты будут добавлены на следующем этапе.",
-            "Атрибуты", MessageBoxButton.OK, MessageBoxImage.Information);
 
     private void Back_Click(object sender, RoutedEventArgs e) => Close();
 
