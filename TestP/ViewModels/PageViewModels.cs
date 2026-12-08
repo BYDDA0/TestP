@@ -904,37 +904,18 @@ public sealed class UsersViewModel : ViewModelBase
 // -----------------------------------------------------------------------------
 public sealed class NotificationsViewModel : ViewModelBase
 {
-    private readonly List<NotificationItem> _all = new();
-    private bool _unreadOnly;
     private string _statusText = string.Empty;
 
     public NotificationsViewModel()
     {
         RefreshCommand = new AsyncRelayCommand(_ => RefreshAsync());
-        MarkReadCommand = new AsyncRelayCommand(async parameter =>
-        {
-            if (parameter is not NotificationItem item)
-                return;
-            try
-            {
-                await Db.ExecuteAsync("UPDATE dbo.Notifications SET IsRead = 1 WHERE Id = @Id",
-                    Db.Param("@Id", item.Id));
-                await RefreshAsync();
-            }
-            catch (Exception ex)
-            {
-                StatusText = FormatError(ex);
-            }
-        });
+        CreateNotificationCommand = new AsyncRelayCommand(_ => CreateNotificationAsync());
+        DeleteNotificationCommand = new AsyncRelayCommand(parameter => DeleteNotificationAsync(parameter as NotificationItem));
     }
 
     public ObservableCollection<NotificationItem> Notifications { get; } = new();
 
-    public bool UnreadOnly
-    {
-        get => _unreadOnly;
-        set { if (SetProperty(ref _unreadOnly, value)) ApplyFilter(); }
-    }
+    public bool IsAdmin => State.IsAdmin;
 
     public string StatusText
     {
@@ -943,18 +924,19 @@ public sealed class NotificationsViewModel : ViewModelBase
     }
 
     public ICommand RefreshCommand { get; }
-    public ICommand MarkReadCommand { get; }
+    public ICommand CreateNotificationCommand { get; }
+    public ICommand DeleteNotificationCommand { get; }
 
     public override async Task RefreshAsync()
     {
         try
         {
-            var userId = State.CurrentUser?.Id ?? 0;
-            var items = await NotificationsRepository.GetAllAsync(userId);
-            _all.Clear();
-            _all.AddRange(items);
-            ApplyFilter();
-            StatusText = $"Сообщений: {Notifications.Count} · Непрочитанных: {_all.Count(n => !n.IsRead)}";
+            var items = await NotificationsRepository.GetAllAsync();
+            Notifications.Clear();
+            foreach (var item in items)
+                Notifications.Add(item);
+
+            StatusText = $"Уведомлений: {Notifications.Count}";
         }
         catch (Exception ex)
         {
@@ -962,11 +944,40 @@ public sealed class NotificationsViewModel : ViewModelBase
         }
     }
 
-    private void ApplyFilter()
+    private async Task CreateNotificationAsync()
     {
-        Notifications.Clear();
-        foreach (var item in _all.Where(n => !_unreadOnly || !n.IsRead))
-            Notifications.Add(item);
+        if (!State.IsAdmin)
+            return;
+
+        if (!DialogService.ShowNotificationEditor())
+            return;
+
+        await RefreshAsync();
+    }
+
+    private async Task DeleteNotificationAsync(NotificationItem? item)
+    {
+        if (!State.IsAdmin || item is null)
+            return;
+
+        var confirm = MessageBox.Show(
+            "Удалить уведомление?\n\nДействие необратимо.",
+            "Подтверждение удаления",
+            MessageBoxButton.YesNo,
+            MessageBoxImage.Warning);
+
+        if (confirm != MessageBoxResult.Yes)
+            return;
+
+        try
+        {
+            await NotificationsRepository.DeleteAsync(item.Id);
+            await RefreshAsync();
+        }
+        catch (Exception ex)
+        {
+            StatusText = FormatError(ex);
+        }
     }
 }
 

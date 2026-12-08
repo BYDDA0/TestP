@@ -190,7 +190,7 @@ BEGIN
     CREATE TABLE dbo.Notifications
     (
         Id                INT IDENTITY(1,1) NOT NULL CONSTRAINT PK_Notifications PRIMARY KEY,
-        UserId            INT           NOT NULL CONSTRAINT FK_Notifications_Users REFERENCES dbo.Users(Id),
+        UserId            INT           NULL CONSTRAINT FK_Notifications_Users REFERENCES dbo.Users(Id),
         InitiatorUserId   INT           NULL CONSTRAINT FK_Notifications_Initiator REFERENCES dbo.Users(Id),
         Message           NVARCHAR(500) NOT NULL,
         IsRead            BIT           NOT NULL DEFAULT 0,

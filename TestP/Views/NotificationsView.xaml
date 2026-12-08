@@ -15,13 +15,16 @@
         <Grid>
             <StackPanel>
                 <TextBlock Text="Уведомления" Style="{StaticResource PageTitleStyle}"/>
-                <TextBlock Text="Сообщения и события системы" Style="{StaticResource PageSubtitleStyle}"/>
+                <TextBlock Text="Общие сообщения и события системы" Style="{StaticResource PageSubtitleStyle}"/>
             </StackPanel>
             <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
-                <CheckBox Content="Только непрочитанные" IsChecked="{Binding UnreadOnly}"
-                          Foreground="{DynamicResource SecondaryTextKey}" FontSize="13" VerticalAlignment="Center"/>
                 <Button Content="Обновить" Style="{StaticResource SecondaryButtonStyle}"
-                        Command="{Binding RefreshCommand}" Margin="16,0,0,0"/>
+                        Command="{Binding RefreshCommand}"/>
+                <Button Content="+ УВЕДОМЛЕНИЕ" Style="{StaticResource PrimaryButtonStyle}"
+                        Padding="16,8" Margin="12,0,0,0"
+                        Command="{Binding CreateNotificationCommand}"
+                        Visibility="{Binding IsAdmin, Converter={StaticResource BoolToVisibility}}"
+                        ToolTip="Создать уведомление для всех пользователей"/>
             </StackPanel>
         </Grid>
 
@@ -33,36 +36,21 @@
                 </Grid.RowDefinitions>
                 <TextBlock Text="{Binding StatusText}" Style="{StaticResource CaptionTextStyle}" Margin="4,0,0,10"/>
 
-                <DataGrid Grid.Row="1" ItemsSource="{Binding Notifications}" Style="{StaticResource GridStyle}">
+                <DataGrid x:Name="NotificationsGrid" Grid.Row="1" ItemsSource="{Binding Notifications}" Style="{StaticResource GridStyle}">
                     <DataGrid.Columns>
-                        <DataGridTemplateColumn Header="" Width="46">
-                            <DataGridTemplateColumn.CellTemplate>
-                                <DataTemplate>
-                                    <Ellipse Width="10" Height="10" HorizontalAlignment="Center"
-                                             Fill="{DynamicResource AccentKey}">
-                                        <Ellipse.Style>
-                                            <Style TargetType="Ellipse">
-                                                <Setter Property="Visibility" Value="Collapsed"/>
-                                                <Style.Triggers>
-                                                    <DataTrigger Binding="{Binding IsRead}" Value="False">
-                                                        <Setter Property="Visibility" Value="Visible"/>
-                                                    </DataTrigger>
-                                                </Style.Triggers>
-                                            </Style>
-                                        </Ellipse.Style>
-                                    </Ellipse>
-                                </DataTemplate>
-                            </DataGridTemplateColumn.CellTemplate>
-                        </DataGridTemplateColumn>
                         <DataGridTextColumn Header="Сообщение" Binding="{Binding Message}" Width="*"/>
                         <DataGridTextColumn Header="Инициатор" Binding="{Binding InitiatorName}" Width="150"/>
                         <DataGridTextColumn Header="Время" Binding="{Binding CreatedAt, StringFormat=dd.MM.yyyy HH:mm}" Width="160"/>
-                        <DataGridTemplateColumn Header="Действия" Width="125">
+                        <DataGridTemplateColumn Header="Действия" Width="80">
                             <DataGridTemplateColumn.CellTemplate>
                                 <DataTemplate>
-                                    <Button Content="Прочитано" FontSize="11" Padding="8,4"
-                                            Style="{StaticResource SecondaryButtonStyle}"
-                                            Command="{Binding DataContext.MarkReadCommand,
+                                    <Button Content="✕" ToolTip="Удалить уведомление"
+                                            Style="{StaticResource EditorToolButtonStyle}"
+                                            Foreground="#C0392B"
+                                            Visibility="{Binding DataContext.IsAdmin,
+                                                      RelativeSource={RelativeSource AncestorType=DataGrid},
+                                                      Converter={StaticResource BoolToVisibility}}"
+                                            Command="{Binding DataContext.DeleteNotificationCommand,
                                                       RelativeSource={RelativeSource AncestorType=DataGrid}}"
                                             CommandParameter="{Binding}"/>
                                 </DataTemplate>

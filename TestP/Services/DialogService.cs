@@ -59,4 +59,12 @@ public static class DialogService
             window.Owner = Owner;
         return window.ShowDialog() == true;
     }
+
+    public static bool ShowNotificationEditor()
+    {
+        var window = new NotificationEditorWindow();
+        if (Owner is not null)
+            window.Owner = Owner;
+        return window.ShowDialog() == true;
+    }
 }

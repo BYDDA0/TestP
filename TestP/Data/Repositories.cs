@@ -877,24 +877,36 @@ public static class LabelsRepository
 
 public static class NotificationsRepository
 {
-    public static Task<List<NotificationItem>> GetAllAsync(int userId, bool unreadOnly = false) =>
+    public static Task<List<NotificationItem>> GetAllAsync() =>
         Db.QueryAsync(@"
-            SELECT n.Id, n.Message, n.IsRead, n.CreatedAt,
+            SELECT n.Id, n.Message, n.CreatedAt,
                    ISNULL(i.UserName, N'Система') AS InitiatorName
             FROM dbo.Notifications n
             LEFT JOIN dbo.Users i ON i.Id = n.InitiatorUserId
-            WHERE n.UserId = @UserId AND (@UnreadOnly = 0 OR n.IsRead = 0)
             ORDER BY n.CreatedAt DESC",
             r => new NotificationItem
             {
                 Id = r.Int("Id"),
                 Message = r.Str("Message"),
-                IsRead = r.Bool("IsRead"),
                 CreatedAt = r.Date("CreatedAt"),
                 InitiatorName = r.Str("InitiatorName")
-            },
-            Db.Param("@UserId", userId),
-            Db.Param("@UnreadOnly", unreadOnly ? 1 : 0));
+            });
+
+    public static async Task<int> InsertAsync(string message, int? initiatorUserId)
+    {
+        var result = await Db.ScalarAsync(@"
+            INSERT dbo.Notifications (UserId, InitiatorUserId, Message)
+            OUTPUT INSERTED.Id
+            VALUES (NULL, @InitiatorUserId, @Message)",
+            Db.Param("@InitiatorUserId", initiatorUserId),
+            Db.Param("@Message", message));
+
+        return Convert.ToInt32(result);
+    }
+
+    public static Task<int> DeleteAsync(int id) =>
+        Db.ExecuteAsync("DELETE FROM dbo.Notifications WHERE Id = @Id",
+            Db.Param("@Id", id));
 }
 
 public static class StepsRepository

@@ -213,12 +213,11 @@ public class Label
     public string Color { get; set; } = "#2F80ED";
 }
 
-/// <summary>Уведомление.</summary>
+/// <summary>Общее уведомление (видно всем пользователям).</summary>
 public class NotificationItem
 {
     public int Id { get; set; }
     public string Message { get; set; } = string.Empty;
-    public bool IsRead { get; set; }
     public DateTime CreatedAt { get; set; }
     public string InitiatorName { get; set; } = "Система";
 }
