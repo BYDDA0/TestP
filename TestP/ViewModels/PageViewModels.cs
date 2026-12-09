@@ -1259,7 +1259,6 @@ public sealed class AboutViewModel : ViewModelBase
         };
     }
 
-    public string Version => "TestP 1.0 (прототип)";
     public List<GlossaryItem> Glossary { get; }
 
     public sealed record GlossaryItem(string Term, string Definition);

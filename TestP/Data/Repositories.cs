@@ -513,7 +513,8 @@ public static class PlansRepository
                    ISNULL(SUM(CASE WHEN st.Name = N'PASSED' THEN 1 ELSE 0 END), 0) AS PassedTests,
                    ISNULL(SUM(CASE WHEN st.Name = N'FAILED' THEN 1 ELSE 0 END), 0) AS FailedTests,
                    CASE WHEN COUNT(t.Id) = 0 THEN 0
-                        ELSE CAST(SUM(CASE WHEN st.Name = N'PASSED' THEN 1 ELSE 0 END) * 100 / COUNT(t.Id) AS INT)
+                        ELSE CAST(ISNULL(SUM(CASE WHEN res.TestId IS NOT NULL THEN 1 ELSE 0 END), 0)
+                                  * 100 / COUNT(t.Id) AS INT)
                    END AS ProgressPercent
             FROM dbo.TestPlans pl
             JOIN dbo.Projects p ON p.Id = pl.ProjectId
@@ -521,6 +522,7 @@ public static class PlansRepository
             LEFT JOIN dbo.TestRuns r ON r.TestPlanId = pl.Id
             LEFT JOIN dbo.Tests t ON t.TestRunId = r.Id
             LEFT JOIN dbo.Statuses st ON st.Id = t.StatusId
+            LEFT JOIN (SELECT DISTINCT TestId FROM dbo.TestResults) res ON res.TestId = t.Id
             WHERE (@ProjectId IS NULL OR pl.ProjectId = @ProjectId)
               AND (@Search IS NULL OR @Search = N'' OR pl.Name LIKE N'%' + @Search + N'%' OR p.Name LIKE N'%' + @Search + N'%')
               AND (@OnlyActive IS NULL OR pl.IsActive = @OnlyActive)

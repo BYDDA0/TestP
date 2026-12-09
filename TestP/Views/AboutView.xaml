@@ -24,7 +24,6 @@
                            Foreground="{DynamicResource PrimaryTextKey}"/>
                 <TextBlock Text="Настольная система управления тестированием (аналог TestY TMS). Позволяет хранить проекты, тестовые наборы, кейсы и планы, отслеживать статусы и прогресс выполнения."
                            Style="{StaticResource BodyTextStyle}" Margin="0,10,0,0"/>
-                <TextBlock Text="{Binding Version}" Style="{StaticResource CaptionTextStyle}" Margin="0,14,0,0"/>
             </StackPanel>
         </Border>
 
