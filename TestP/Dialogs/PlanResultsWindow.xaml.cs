@@ -2,6 +2,7 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
 using TestP.Data;
+using TestP.Services;
 using TestP.Models;
 
 namespace TestP.Dialogs;
@@ -77,6 +78,7 @@ public partial class PlanResultsWindow : Window
             return;
 
         var window = new TestResultWindow(_plan, test) { Owner = this };
+        WindowLayout.FitToWorkArea(window);
         window.ShowDialog();
         _ = LoadAsync();
     }

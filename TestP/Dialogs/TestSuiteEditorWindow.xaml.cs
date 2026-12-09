@@ -54,7 +54,7 @@ public partial class TestSuiteEditorWindow : Window
         NameBox.Text = suite?.Name ?? string.Empty;
         DescriptionEditor.Text = suite?.Description ?? string.Empty;
 
-        var options = new List<SuiteOption> { new(0, "— нет —") };
+        var options = new List<SuiteOption> { new(0, "нет") };
         options.AddRange(_allSuites
             .Where(s => suite is null || s.Id != suite.Id)
             .Select(s => new SuiteOption(s.Id, s.Name)));

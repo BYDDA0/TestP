@@ -72,6 +72,8 @@ public sealed class ProjectsViewModel : ViewModelBase
             var projects = await ProjectsRepository.GetAllAsync(
                 ShowArchived,
                 State.IsAdmin ? null : State.CurrentUser?.Id);
+            foreach (var project in projects)
+                project.CanManage = State.IsAdmin || project.CreatedByUserId == State.CurrentUser?.Id;
             _all.Clear();
             _all.AddRange(projects);
             ApplyFilter();
@@ -95,7 +97,7 @@ public sealed class ProjectsViewModel : ViewModelBase
 
     private async Task EditProjectAsync(Project? project)
     {
-        if (project is null)
+        if (project is null || !project.CanManage)
             return;
 
         if (!DialogService.ShowProjectEditor(project))
@@ -107,7 +109,7 @@ public sealed class ProjectsViewModel : ViewModelBase
 
     private async Task DeleteProjectAsync(Project? project)
     {
-        if (project is null)
+        if (project is null || !project.CanManage)
             return;
 
         var confirm = MessageBox.Show(
@@ -193,6 +195,9 @@ public sealed class SuitesViewModel : ViewModelBase
     private TestSuite? _selectedSuite;
     private bool _includeNested = true;
     private string _statusText = string.Empty;
+    private ProjectOption? _selectedProjectOption;
+    private bool _syncingProjectOption;
+    private string _projectOptionsSignature = string.Empty;
 
     public SuitesViewModel()
     {
@@ -207,6 +212,31 @@ public sealed class SuitesViewModel : ViewModelBase
 
     public ObservableCollection<SuiteNode> SuiteTree { get; } = new();
     public ObservableCollection<TestCase> Cases { get; } = new();
+
+    /// <summary>Проекты для выбора; первый пункт — «выберите проект».</summary>
+    public ObservableCollection<ProjectOption> ProjectOptions { get; } = new();
+
+    public ProjectOption? SelectedProjectOption
+    {
+        get => _selectedProjectOption;
+        set
+        {
+            if (!SetProperty(ref _selectedProjectOption, value))
+                return;
+            if (_syncingProjectOption)
+                return;
+
+            var projectId = value?.Id;
+            if (State.SelectedProjectId == projectId)
+                return;
+
+            State.SelectedProjectId = projectId;
+            OnPropertyChanged(nameof(HasSelectedProject));
+            _ = RefreshAsync();
+        }
+    }
+
+    public bool HasSelectedProject => State.SelectedProjectId.HasValue;
 
     public string SuiteSearchText
     {
@@ -266,8 +296,25 @@ public sealed class SuitesViewModel : ViewModelBase
     {
         try
         {
+            SyncProjectOptions();
+            OnPropertyChanged(nameof(HasSelectedProject));
+
             var previousId = _selectedSuite?.Id;
             var projectId = State.SelectedProjectId;
+
+            if (projectId is null)
+            {
+                _allSuites.Clear();
+                _allCases.Clear();
+                SuiteTree.Clear();
+                Cases.Clear();
+                _selectedSuite = null;
+
+                OnPropertyChanged(nameof(SelectedSuite));
+                OnPropertyChanged(nameof(SelectedSuiteTitle));
+                StatusText = "Выберите проект, чтобы увидеть наборы и кейсы";
+                return;
+            }
 
             var suites = await SuitesRepository.GetAllAsync(projectId);
             var allCases = await CasesRepository.GetAllAsync(null);
@@ -282,9 +329,7 @@ public sealed class SuitesViewModel : ViewModelBase
             _allSuites.Clear();
             _allSuites.AddRange(suites);
             _allCases.Clear();
-            _allCases.AddRange(projectId.HasValue
-                ? allCases.Where(c => c.ProjectId == projectId.Value)
-                : allCases);
+            _allCases.AddRange(allCases.Where(c => c.ProjectId == projectId.Value));
 
             BuildTree();
 
@@ -304,6 +349,30 @@ public sealed class SuitesViewModel : ViewModelBase
         {
             StatusText = FormatError(ex);
         }
+    }
+
+    private void SyncProjectOptions()
+    {
+        var expected = State.SelectedProjectId;
+        var signature = string.Join(",",
+            State.Projects.OrderBy(p => p.Id).Select(p => p.Id));
+
+        if (signature != _projectOptionsSignature)
+        {
+            ProjectOptions.Clear();
+            ProjectOptions.Add(new ProjectOption(null, "выберите проект"));
+            foreach (var project in State.Projects.OrderBy(p => p.Name))
+                ProjectOptions.Add(new ProjectOption(project.Id, project.Name));
+            _projectOptionsSignature = signature;
+        }
+
+        var selected = ProjectOptions.FirstOrDefault(o => o.Id == expected)
+                       ?? ProjectOptions.FirstOrDefault();
+
+        _syncingProjectOption = true;
+        _selectedProjectOption = selected;
+        OnPropertyChanged(nameof(SelectedProjectOption));
+        _syncingProjectOption = false;
     }
 
     private void BuildTree()
@@ -478,12 +547,25 @@ public sealed class SuitesViewModel : ViewModelBase
 
     private int? ResolveProjectId()
     {
-        var id = State.SelectedProjectId ?? State.Projects.FirstOrDefault()?.Id;
+        var id = State.SelectedProjectId;
         if (id is null)
-            MessageBox.Show("Не выбран проект. Создайте проект или выберите его в верхней панели.",
-                "TestP", MessageBoxButton.OK, MessageBoxImage.Information);
+            MessageBox.Show("Сначала выберите проект.", "TestP",
+                MessageBoxButton.OK, MessageBoxImage.Information);
         return id;
     }
+}
+
+/// <summary>Пункт выбора проекта; Id = null означает «проект не выбран».</summary>
+public sealed class ProjectOption
+{
+    public ProjectOption(int? id, string name)
+    {
+        Id = id;
+        Name = name;
+    }
+
+    public int? Id { get; }
+    public string Name { get; }
 }
 
 /// <summary>Узел дерева тестовых наборов.</summary>
@@ -1034,6 +1116,8 @@ public sealed class ProjectDetailViewModel : ViewModelBase
     private Project? _project;
     private int _selectedTabIndex;
     private string _statusText = string.Empty;
+    private bool _canManageProject;
+    private bool _canManageAccess;
 
     public ProjectDetailViewModel()
     {
@@ -1052,6 +1136,8 @@ public sealed class ProjectDetailViewModel : ViewModelBase
         NewPlanCommand = new AsyncRelayCommand(_ => CreatePlanAsync());
         ShowSuitesCommand = new RelayCommand(_ => SelectedTabIndex = 1);
         ShowPlansCommand = new RelayCommand(_ => SelectedTabIndex = 2);
+        AddMemberCommand = new AsyncRelayCommand(_ => AddMemberAsync());
+        RemoveMemberCommand = new AsyncRelayCommand(parameter => RemoveMemberAsync(parameter as ProjectMember));
     }
 
     public Project? Project
@@ -1075,14 +1161,41 @@ public sealed class ProjectDetailViewModel : ViewModelBase
 
     public ObservableCollection<TestSuite> RecentSuites { get; } = new();
     public ObservableCollection<TestPlan> RecentPlans { get; } = new();
+    public ObservableCollection<ProjectMember> Members { get; } = new();
 
     public SuitesViewModel Suites { get; }
     public PlansViewModel Plans { get; }
 
+    /// <summary>Текущий пользователь может редактировать и удалять проект.</summary>
+    public bool CanManageProject
+    {
+        get => _canManageProject;
+        private set => SetProperty(ref _canManageProject, value);
+    }
+
+    /// <summary>Текущий пользователь может добавлять и удалять участников проекта.</summary>
+    public bool CanManageAccess
+    {
+        get => _canManageAccess;
+        private set => SetProperty(ref _canManageAccess, value);
+    }
+
     public int SelectedTabIndex
     {
         get => _selectedTabIndex;
-        set => SetProperty(ref _selectedTabIndex, value);
+        set
+        {
+            if (!SetProperty(ref _selectedTabIndex, value))
+                return;
+
+            State.ProjectDetailTab = value switch
+            {
+                1 => "suites",
+                2 => "plans",
+                3 => "access",
+                _ => "overview"
+            };
+        }
     }
 
     public string StatusText
@@ -1099,6 +1212,8 @@ public sealed class ProjectDetailViewModel : ViewModelBase
     public ICommand NewPlanCommand { get; }
     public ICommand ShowSuitesCommand { get; }
     public ICommand ShowPlansCommand { get; }
+    public ICommand AddMemberCommand { get; }
+    public ICommand RemoveMemberCommand { get; }
 
     public override async Task RefreshAsync()
     {
@@ -1118,13 +1233,23 @@ public sealed class ProjectDetailViewModel : ViewModelBase
                 return;
             }
 
-            if (!State.IsAdmin && project.CreatedByUserId != State.CurrentUser?.Id)
+            var currentUserId = State.CurrentUser?.Id;
+            var isOwner = project.CreatedByUserId == currentUserId;
+            var myRole = currentUserId is int userId
+                ? await ProjectMembersRepository.GetRoleAsync(projectId, userId)
+                : null;
+
+            if (!State.IsAdmin && !isOwner && myRole is null)
             {
                 Project = null;
+                CanManageProject = false;
+                CanManageAccess = false;
                 StatusText = "Нет доступа к этому проекту.";
                 return;
             }
 
+            CanManageProject = State.IsAdmin || isOwner;
+            CanManageAccess = CanManageProject || myRole == "Admin";
             Project = project;
 
             var suites = await SuitesRepository.GetAllAsync(projectId);
@@ -1137,10 +1262,19 @@ public sealed class ProjectDetailViewModel : ViewModelBase
             foreach (var plan in plans.Take(6))
                 RecentPlans.Add(plan);
 
+            var members = await ProjectMembersRepository.GetByProjectAsync(projectId);
+            Members.Clear();
+            foreach (var member in members)
+            {
+                member.CanRemove = CanManageAccess && member.UserId != project.CreatedByUserId;
+                Members.Add(member);
+            }
+
             SelectedTabIndex = State.ProjectDetailTab switch
             {
                 "suites" => 1,
                 "plans" => 2,
+                "access" => 3,
                 _ => 0
             };
 
@@ -1157,7 +1291,7 @@ public sealed class ProjectDetailViewModel : ViewModelBase
 
     private async Task EditProjectAsync()
     {
-        if (_project is null)
+        if (_project is null || !CanManageProject)
             return;
 
         if (!DialogService.ShowProjectEditor(_project))
@@ -1169,7 +1303,7 @@ public sealed class ProjectDetailViewModel : ViewModelBase
 
     private async Task DeleteProjectAsync()
     {
-        if (_project is null)
+        if (_project is null || !CanManageProject)
             return;
 
         var confirm = MessageBox.Show(
@@ -1236,6 +1370,62 @@ public sealed class ProjectDetailViewModel : ViewModelBase
         {
             DialogService.ShowPlanResults(planId);
             await RefreshAsync();
+        }
+    }
+
+    private async Task AddMemberAsync()
+    {
+        if (_project is null || !CanManageAccess)
+            return;
+
+        try
+        {
+            var users = await UsersRepository.GetAllAsync();
+            var existing = Members.Select(m => m.UserId).ToHashSet();
+            var candidates = users
+                .Where(u => u.IsActive && !existing.Contains(u.Id))
+                .ToList();
+
+            if (candidates.Count == 0)
+            {
+                MessageBox.Show("Все активные пользователи уже добавлены в проект.",
+                    "TestP", MessageBoxButton.OK, MessageBoxImage.Information);
+                return;
+            }
+
+            if (!DialogService.ShowProjectMemberEditor(_project.Id, candidates))
+                return;
+
+            await RefreshAsync();
+        }
+        catch (Exception ex)
+        {
+            StatusText = FormatError(ex);
+        }
+    }
+
+    private async Task RemoveMemberAsync(ProjectMember? member)
+    {
+        if (_project is null || !CanManageAccess || member is null || !member.CanRemove)
+            return;
+
+        var confirm = MessageBox.Show(
+            $"Удалить пользователя «{member.FullName}» из проекта?",
+            "Подтверждение удаления",
+            MessageBoxButton.YesNo,
+            MessageBoxImage.Warning);
+
+        if (confirm != MessageBoxResult.Yes)
+            return;
+
+        try
+        {
+            await ProjectMembersRepository.RemoveAsync(_project.Id, member.UserId);
+            await RefreshAsync();
+        }
+        catch (Exception ex)
+        {
+            StatusText = $"Не удалось удалить: {FormatError(ex)}";
         }
     }
 }

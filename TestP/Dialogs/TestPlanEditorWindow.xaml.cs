@@ -105,7 +105,7 @@ public partial class TestPlanEditorWindow : Window
         StartDatePicker.SelectedDate = plan?.StartDate ?? DateTime.Today;
         EndDatePicker.SelectedDate = plan?.EndDate ?? DateTime.Today.AddDays(1);
 
-        var parentOptions = new List<PlanOption> { new(0, "— нет —") };
+        var parentOptions = new List<PlanOption> { new(0, "нет") };
         parentOptions.AddRange(_plans
             .Where(p => plan is null || p.Id != plan.Id)
             .Select(p => new PlanOption(p.Id, p.Name)));

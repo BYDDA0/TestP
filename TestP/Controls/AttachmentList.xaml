@@ -7,13 +7,19 @@
 
     <StackPanel>
         <Grid>
-            <StackPanel>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Column="0" Margin="0,0,16,0" VerticalAlignment="Center">
                 <TextBlock x:Name="TitleText" Text="Вложения"
                            Style="{StaticResource SectionTitleStyle}" FontSize="15"/>
                 <TextBlock Text="Файлы копируются в хранилище TestP и открываются по кнопке «Открыть»."
-                           Style="{StaticResource CaptionTextStyle}" Margin="0,3,0,0"/>
+                           Style="{StaticResource CaptionTextStyle}" Margin="0,3,0,0"
+                           TextWrapping="Wrap"/>
             </StackPanel>
-            <Button x:Name="AddButton" Content="+ ДОБАВИТЬ ФАЙЛ"
+            <Button x:Name="AddButton" Grid.Column="1" Content="+ ДОБАВИТЬ ФАЙЛ"
                     Style="{StaticResource SecondaryButtonStyle}"
                     HorizontalAlignment="Right" VerticalAlignment="Center"
                     Padding="12,7" FontSize="11"

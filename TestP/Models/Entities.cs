@@ -54,6 +54,9 @@ public class Project
     public int PlanCount { get; set; }
     public int TestCount { get; set; }
 
+    /// <summary>Может ли текущий пользователь редактировать и удалять проект.</summary>
+    public bool CanManage { get; set; }
+
     /// <summary>Символ для кружка-иконки проекта.</summary>
     public string IconDisplay =>
         string.IsNullOrWhiteSpace(IconText)
@@ -194,6 +197,33 @@ public class TestUser
     public string Role { get; set; } = "Engineer";
     public bool IsActive { get; set; }
     public DateTime CreatedAt { get; set; }
+
+    public string FullName =>
+        string.IsNullOrWhiteSpace(FirstName) && string.IsNullOrWhiteSpace(LastName)
+            ? UserName
+            : $"{FirstName} {LastName}".Trim();
+
+    public string RoleDisplay => Role switch
+    {
+        "Admin" => "Администратор",
+        _ => "Пользователь"
+    };
+}
+
+/// <summary>Участник проекта с ролью доступа.</summary>
+public class ProjectMember
+{
+    public int ProjectId { get; set; }
+    public int UserId { get; set; }
+    public string UserName { get; set; } = string.Empty;
+    public string Email { get; set; } = string.Empty;
+    public string? FirstName { get; set; }
+    public string? LastName { get; set; }
+    public string Role { get; set; } = "User";
+    public DateTime AddedAt { get; set; }
+
+    /// <summary>Можно ли удалить участника из проекта (владельца удалять нельзя).</summary>
+    public bool CanRemove { get; set; }
 
     public string FullName =>
         string.IsNullOrWhiteSpace(FirstName) && string.IsNullOrWhiteSpace(LastName)

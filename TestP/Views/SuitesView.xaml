@@ -21,16 +21,34 @@
         </Grid.RowDefinitions>
 
         <Grid x:Name="PageHeader">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
             <StackPanel>
                 <TextBlock Text="Наборы и кейсы" Style="{StaticResource PageTitleStyle}"/>
                 <TextBlock Text="Иерархия тестовых наборов и связанные с ними тест-кейсы"
                            Style="{StaticResource PageSubtitleStyle}"/>
             </StackPanel>
-            <TextBlock Text="{Binding StatusText}" Style="{StaticResource CaptionTextStyle}"
-                       HorizontalAlignment="Right" VerticalAlignment="Center"/>
+
+            <StackPanel Grid.Column="1" VerticalAlignment="Center" HorizontalAlignment="Right">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                    <TextBlock Text="Проект:" Style="{StaticResource CaptionTextStyle}"
+                               VerticalAlignment="Center" Margin="0,0,8,0"/>
+                    <ComboBox Width="250" Style="{StaticResource FilterComboBoxStyle}"
+                              ItemsSource="{Binding ProjectOptions}"
+                              SelectedItem="{Binding SelectedProjectOption, Mode=TwoWay}"
+                              DisplayMemberPath="Name"
+                              ToolTip="Выберите проект"/>
+                </StackPanel>
+                <TextBlock Text="{Binding StatusText}" Style="{StaticResource CaptionTextStyle}"
+                           HorizontalAlignment="Right" Margin="0,6,0,0"/>
+            </StackPanel>
         </Grid>
 
-        <Grid Grid.Row="1" Margin="0,18,0,0">
+        <Grid Grid.Row="1" Margin="0,18,0,0"
+              Visibility="{Binding HasSelectedProject, Converter={StaticResource BoolToVisibility}}">
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="370"/>
                 <ColumnDefinition Width="*"/>
@@ -177,5 +195,18 @@
                 </Grid>
             </Border>
         </Grid>
+
+        <Border Grid.Row="1" Style="{StaticResource CardStyle}" Margin="0,18,0,0" Padding="40"
+                Visibility="{Binding HasSelectedProject, Converter={StaticResource InvertBoolToVisibility}}">
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                <TextBlock Text="▦" FontSize="46" HorizontalAlignment="Center"
+                           Foreground="{DynamicResource AccentKey}"/>
+                <TextBlock Text="Проект не выбран" Style="{StaticResource SectionTitleStyle}"
+                           HorizontalAlignment="Center" Margin="0,14,0,0"/>
+                <TextBlock Text="Выберите проект в списке «Проект» сверху, чтобы увидеть его тестовые наборы и кейсы."
+                           Style="{StaticResource CaptionTextStyle}" HorizontalAlignment="Center"
+                           TextAlignment="Center" TextWrapping="Wrap" MaxWidth="430" Margin="0,8,0,0"/>
+            </StackPanel>
+        </Border>
     </Grid>
 </UserControl>

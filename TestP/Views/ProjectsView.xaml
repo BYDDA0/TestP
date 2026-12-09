@@ -179,11 +179,13 @@
                                     <StackPanel Grid.Column="1" Orientation="Horizontal">
                                         <Button Content="✎" ToolTip="Редактировать проект"
                                                 Style="{StaticResource EditorToolButtonStyle}"
+                                                Visibility="{Binding CanManage, Converter={StaticResource BoolToVisibility}}"
                                                 Command="{Binding DataContext.EditProjectCommand,
                                                           RelativeSource={RelativeSource AncestorType=ItemsControl}}"
                                                 CommandParameter="{Binding}"/>
                                         <Button Content="✕" ToolTip="Удалить проект"
                                                 Style="{StaticResource EditorToolButtonStyle}"
+                                                Visibility="{Binding CanManage, Converter={StaticResource BoolToVisibility}}"
                                                 Foreground="#C0392B"
                                                 Command="{Binding DataContext.DeleteProjectCommand,
                                                           RelativeSource={RelativeSource AncestorType=ItemsControl}}"

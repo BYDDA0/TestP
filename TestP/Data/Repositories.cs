@@ -23,7 +23,10 @@ public static class ProjectsRepository
     public static Task<List<Project>> GetAllAsync(bool includeArchived = false, int? ownerUserId = null) =>
         Db.QueryAsync(SelectProjectsSql + @"
             WHERE (@IncludeArchived = 1 OR p.IsArchived = 0)
-              AND (@OwnerUserId IS NULL OR p.CreatedByUserId = @OwnerUserId)
+              AND (@OwnerUserId IS NULL
+                   OR p.CreatedByUserId = @OwnerUserId
+                   OR EXISTS (SELECT 1 FROM dbo.ProjectMembers pm
+                              WHERE pm.ProjectId = p.Id AND pm.UserId = @OwnerUserId))
             ORDER BY p.IsArchived, p.Name",
             MapProject,
             Db.Param("@IncludeArchived", includeArchived ? 1 : 0),
@@ -204,6 +207,59 @@ public static class ProjectsRepository
         command.Parameters.Add(Db.Param("@Id", projectId));
         await command.ExecuteNonQueryAsync();
     }
+}
+
+/// <summary>Участники проекта и их роли доступа (Admin / User).</summary>
+public static class ProjectMembersRepository
+{
+    public static Task<List<ProjectMember>> GetByProjectAsync(int projectId) =>
+        Db.QueryAsync(@"
+            SELECT pm.ProjectId, pm.UserId, pm.Role, pm.CreatedAt,
+                   u.UserName, u.Email, u.FirstName, u.LastName
+            FROM dbo.ProjectMembers pm
+            JOIN dbo.Users u ON u.Id = pm.UserId
+            WHERE pm.ProjectId = @ProjectId
+            ORDER BY CASE pm.Role WHEN N'Admin' THEN 1 ELSE 2 END, u.UserName",
+            r => new ProjectMember
+            {
+                ProjectId = r.Int("ProjectId"),
+                UserId = r.Int("UserId"),
+                Role = r.Str("Role"),
+                AddedAt = r.Date("CreatedAt"),
+                UserName = r.Str("UserName"),
+                Email = r.Str("Email"),
+                FirstName = r.StrNullable("FirstName"),
+                LastName = r.StrNullable("LastName")
+            },
+            Db.Param("@ProjectId", projectId));
+
+    public static async Task<string?> GetRoleAsync(int projectId, int userId) =>
+        await Db.ScalarAsync(@"
+            SELECT Role FROM dbo.ProjectMembers
+            WHERE ProjectId = @ProjectId AND UserId = @UserId",
+            Db.Param("@ProjectId", projectId),
+            Db.Param("@UserId", userId)) as string;
+
+    public static Task AddOrUpdateAsync(int projectId, int userId, string role) =>
+        Db.ExecuteAsync(@"
+            IF EXISTS (SELECT 1 FROM dbo.ProjectMembers
+                       WHERE ProjectId = @ProjectId AND UserId = @UserId)
+                UPDATE dbo.ProjectMembers
+                   SET Role = @Role
+                 WHERE ProjectId = @ProjectId AND UserId = @UserId;
+            ELSE
+                INSERT dbo.ProjectMembers (ProjectId, UserId, Role)
+                VALUES (@ProjectId, @UserId, @Role);",
+            Db.Param("@ProjectId", projectId),
+            Db.Param("@UserId", userId),
+            Db.Param("@Role", role == "Admin" ? "Admin" : "User"));
+
+    public static Task RemoveAsync(int projectId, int userId) =>
+        Db.ExecuteAsync(@"
+            DELETE FROM dbo.ProjectMembers
+            WHERE ProjectId = @ProjectId AND UserId = @UserId",
+            Db.Param("@ProjectId", projectId),
+            Db.Param("@UserId", userId));
 }
 
 public static class SuitesRepository

@@ -87,10 +87,12 @@
                         </Button>
                         <Button Content="РЕДАКТИРОВАТЬ" Style="{StaticResource SecondaryButtonStyle}"
                                 Padding="14,7" FontSize="12" Margin="8,0,0,0"
-                                Command="{Binding EditProjectCommand}"/>
+                                Command="{Binding EditProjectCommand}"
+                                Visibility="{Binding CanManageProject, Converter={StaticResource BoolToVisibility}}"/>
                         <Button Content="✕" ToolTip="Удалить проект"
                                 Style="{StaticResource EditorToolButtonStyle}" Foreground="#C0392B"
-                                Command="{Binding DeleteProjectCommand}"/>
+                                Command="{Binding DeleteProjectCommand}"
+                                Visibility="{Binding CanManageProject, Converter={StaticResource BoolToVisibility}}"/>
                     </StackPanel>
                 </Grid>
 
@@ -299,6 +301,74 @@
 
             <TabItem Header="ТЕСТ ПЛАНЫ" Style="{StaticResource EditorTabItemStyle}">
                 <ContentControl x:Name="PlansHost"/>
+            </TabItem>
+
+            <TabItem Header="УПРАВЛЕНИЕ ДОСТУПОМ" Style="{StaticResource EditorTabItemStyle}">
+                <Grid Margin="0,4,0,0">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <Grid Margin="0,0,0,12">
+                        <Button Content="+ ДОБАВИТЬ ПОЛЬЗОВАТЕЛЯ В ПРОЕКТ"
+                                Style="{StaticResource PrimaryButtonStyle}"
+                                HorizontalAlignment="Left" Padding="16,8" FontSize="12"
+                                Command="{Binding AddMemberCommand}"
+                                Visibility="{Binding CanManageAccess, Converter={StaticResource BoolToVisibility}}"/>
+                        <TextBlock Text="Управлять доступом может владелец проекта или администратор."
+                                   Style="{StaticResource CaptionTextStyle}"
+                                   HorizontalAlignment="Right" VerticalAlignment="Center"
+                                   Visibility="{Binding CanManageAccess, Converter={StaticResource InvertBoolToVisibility}}"/>
+                    </Grid>
+
+                    <Border Grid.Row="1" Style="{StaticResource CardStyle}" Padding="14">
+                        <Grid>
+                            <DataGrid ItemsSource="{Binding Members}"
+                                      Style="{StaticResource GridStyle}" IsReadOnly="True"
+                                      AutoGenerateColumns="False" HeadersVisibility="Column"
+                                      CanUserAddRows="False" SelectionMode="Single">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Header="Имя пользователя" Binding="{Binding UserName}" Width="170"/>
+                                    <DataGridTextColumn Header="Почта" Binding="{Binding Email}" Width="*"/>
+                                    <DataGridTextColumn Header="Имя" Binding="{Binding FirstName}" Width="130"/>
+                                    <DataGridTextColumn Header="Фамилия" Binding="{Binding LastName}" Width="140"/>
+                                    <DataGridTextColumn Header="Роль" Binding="{Binding RoleDisplay}" Width="140"/>
+                                    <DataGridTemplateColumn Header="Действия" Width="90">
+                                        <DataGridTemplateColumn.CellTemplate>
+                                            <DataTemplate>
+                                                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                                                    <Button Content="✕" ToolTip="Удалить из проекта"
+                                                            Style="{StaticResource EditorToolButtonStyle}"
+                                                            Foreground="#C0392B"
+                                                            Visibility="{Binding CanRemove, Converter={StaticResource BoolToVisibility}}"
+                                                            Command="{Binding DataContext.RemoveMemberCommand,
+                                                                      RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                            CommandParameter="{Binding}"/>
+                                                </StackPanel>
+                                            </DataTemplate>
+                                        </DataGridTemplateColumn.CellTemplate>
+                                    </DataGridTemplateColumn>
+                                </DataGrid.Columns>
+                            </DataGrid>
+
+                            <TextBlock Text="В проект пока не добавлены пользователи."
+                                       HorizontalAlignment="Center" VerticalAlignment="Center"
+                                       IsHitTestVisible="False">
+                                <TextBlock.Style>
+                                    <Style TargetType="TextBlock" BasedOn="{StaticResource CaptionTextStyle}">
+                                        <Setter Property="Visibility" Value="Collapsed"/>
+                                        <Style.Triggers>
+                                            <DataTrigger Binding="{Binding Members.Count}" Value="0">
+                                                <Setter Property="Visibility" Value="Visible"/>
+                                            </DataTrigger>
+                                        </Style.Triggers>
+                                    </Style>
+                                </TextBlock.Style>
+                            </TextBlock>
+                        </Grid>
+                    </Border>
+                </Grid>
             </TabItem>
         </TabControl>
     </Grid>
