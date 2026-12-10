@@ -1138,6 +1138,9 @@ public sealed class ProjectDetailViewModel : ViewModelBase
         ShowPlansCommand = new RelayCommand(_ => SelectedTabIndex = 2);
         AddMemberCommand = new AsyncRelayCommand(_ => AddMemberAsync());
         RemoveMemberCommand = new AsyncRelayCommand(parameter => RemoveMemberAsync(parameter as ProjectMember));
+        AddIntegrationCommand = new AsyncRelayCommand(_ => AddIntegrationAsync());
+        EditIntegrationCommand = new AsyncRelayCommand(parameter => EditIntegrationAsync(parameter as Integration));
+        DeleteIntegrationCommand = new AsyncRelayCommand(parameter => DeleteIntegrationAsync(parameter as Integration));
     }
 
     public Project? Project
@@ -1162,6 +1165,7 @@ public sealed class ProjectDetailViewModel : ViewModelBase
     public ObservableCollection<TestSuite> RecentSuites { get; } = new();
     public ObservableCollection<TestPlan> RecentPlans { get; } = new();
     public ObservableCollection<ProjectMember> Members { get; } = new();
+    public ObservableCollection<Integration> Integrations { get; } = new();
 
     public SuitesViewModel Suites { get; }
     public PlansViewModel Plans { get; }
@@ -1193,6 +1197,7 @@ public sealed class ProjectDetailViewModel : ViewModelBase
                 1 => "suites",
                 2 => "plans",
                 3 => "access",
+                4 => "integrations",
                 _ => "overview"
             };
         }
@@ -1214,6 +1219,9 @@ public sealed class ProjectDetailViewModel : ViewModelBase
     public ICommand ShowPlansCommand { get; }
     public ICommand AddMemberCommand { get; }
     public ICommand RemoveMemberCommand { get; }
+    public ICommand AddIntegrationCommand { get; }
+    public ICommand EditIntegrationCommand { get; }
+    public ICommand DeleteIntegrationCommand { get; }
 
     public override async Task RefreshAsync()
     {
@@ -1270,11 +1278,20 @@ public sealed class ProjectDetailViewModel : ViewModelBase
                 Members.Add(member);
             }
 
+            var integrations = await IntegrationsRepository.GetByProjectAsync(projectId);
+            Integrations.Clear();
+            foreach (var integration in integrations)
+            {
+                integration.CanEdit = CanManageProject;
+                Integrations.Add(integration);
+            }
+
             SelectedTabIndex = State.ProjectDetailTab switch
             {
                 "suites" => 1,
                 "plans" => 2,
                 "access" => 3,
+                "integrations" => 4,
                 _ => 0
             };
 
@@ -1421,6 +1438,53 @@ public sealed class ProjectDetailViewModel : ViewModelBase
         try
         {
             await ProjectMembersRepository.RemoveAsync(_project.Id, member.UserId);
+            await RefreshAsync();
+        }
+        catch (Exception ex)
+        {
+            StatusText = $"Не удалось удалить: {FormatError(ex)}";
+        }
+    }
+
+    private async Task AddIntegrationAsync()
+    {
+        if (_project is null || !CanManageProject)
+            return;
+
+        if (!DialogService.ShowIntegrationEditor(_project.Id, null))
+            return;
+
+        await RefreshAsync();
+    }
+
+    private async Task EditIntegrationAsync(Integration? integration)
+    {
+        if (_project is null || !CanManageProject || integration is null)
+            return;
+
+        if (!DialogService.ShowIntegrationEditor(_project.Id, integration))
+            return;
+
+        await RefreshAsync();
+    }
+
+    private async Task DeleteIntegrationAsync(Integration? integration)
+    {
+        if (_project is null || !CanManageProject || integration is null)
+            return;
+
+        var confirm = MessageBox.Show(
+            $"Удалить интеграцию «{integration.Name}»?",
+            "Подтверждение удаления",
+            MessageBoxButton.YesNo,
+            MessageBoxImage.Warning);
+
+        if (confirm != MessageBoxResult.Yes)
+            return;
+
+        try
+        {
+            await IntegrationsRepository.DeleteAsync(integration.Id);
             await RefreshAsync();
         }
         catch (Exception ex)

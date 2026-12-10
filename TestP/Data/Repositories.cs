@@ -262,6 +262,51 @@ public static class ProjectMembersRepository
             Db.Param("@UserId", userId));
 }
 
+public static class IntegrationsRepository
+{
+    public static Task<List<Integration>> GetByProjectAsync(int projectId) =>
+        Db.QueryAsync(@"
+            SELECT Id, ProjectId, Name, Description, ServiceUrl, CreatedAt
+            FROM dbo.Integrations
+            WHERE ProjectId = @ProjectId
+            ORDER BY Name, Id",
+            r => new Integration
+            {
+                Id = r.Int("Id"),
+                ProjectId = r.Int("ProjectId"),
+                Name = r.Str("Name"),
+                Description = r.StrNullable("Description"),
+                ServiceUrl = r.Str("ServiceUrl"),
+                CreatedAt = r.Date("CreatedAt")
+            },
+            Db.Param("@ProjectId", projectId));
+
+    public static Task InsertAsync(int projectId, string name, string? description, string serviceUrl) =>
+        Db.ExecuteAsync(@"
+            INSERT dbo.Integrations (ProjectId, Name, Description, ServiceUrl)
+            VALUES (@ProjectId, @Name, @Description, @ServiceUrl)",
+            Db.Param("@ProjectId", projectId),
+            Db.Param("@Name", name),
+            Db.Param("@Description", description),
+            Db.Param("@ServiceUrl", serviceUrl));
+
+    public static Task UpdateAsync(int id, string name, string? description, string serviceUrl) =>
+        Db.ExecuteAsync(@"
+            UPDATE dbo.Integrations
+               SET Name = @Name,
+                   Description = @Description,
+                   ServiceUrl = @ServiceUrl
+             WHERE Id = @Id",
+            Db.Param("@Id", id),
+            Db.Param("@Name", name),
+            Db.Param("@Description", description),
+            Db.Param("@ServiceUrl", serviceUrl));
+
+    public static Task DeleteAsync(int id) =>
+        Db.ExecuteAsync("DELETE FROM dbo.Integrations WHERE Id = @Id",
+            Db.Param("@Id", id));
+}
+
 public static class SuitesRepository
 {
     public static Task<List<TestSuite>> GetAllAsync(int? projectId = null, string? search = null) =>

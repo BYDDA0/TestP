@@ -69,7 +69,7 @@
                     <Button Content="📎 Вложение" Style="{StaticResource SecondaryButtonStyle}"
                             Padding="10,5" FontSize="11" Click="Attachment_Click"/>
 
-                    <TextBlock x:Name="AttachmentText" Text="Файл не выбран"
+                    <TextBlock x:Name="AttachmentText" Grid.Column="1" Text="Файл не выбран"
                                Style="{StaticResource CaptionTextStyle}"
                                Margin="10,0,0,0" VerticalAlignment="Center"
                                TextTrimming="CharacterEllipsis"

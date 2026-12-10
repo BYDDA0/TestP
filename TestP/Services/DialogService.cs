@@ -39,6 +39,9 @@ public static class DialogService
     public static bool ShowProjectMemberEditor(int projectId, IReadOnlyList<TestUser> users) =>
         ShowDialog(new ProjectMemberEditorWindow(projectId, users));
 
+    public static bool ShowIntegrationEditor(int projectId, Integration? integration) =>
+        ShowDialog(new IntegrationEditorWindow(projectId, integration));
+
     private static bool ShowDialog(Window window)
     {
         if (Owner is not null)

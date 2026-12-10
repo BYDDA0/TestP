@@ -237,6 +237,23 @@ public class ProjectMember
     };
 }
 
+/// <summary>Интеграция проекта с внешним сервисом (например, трекером дефектов).</summary>
+public class Integration
+{
+    public int Id { get; set; }
+    public int ProjectId { get; set; }
+    public string Name { get; set; } = string.Empty;
+    public string? Description { get; set; }
+
+    /// <summary>Ссылка сервиса; может содержать плейсхолдеры {{TESTY_PROJECT_ID}} и {{TESTY_PLAN_ID}}.</summary>
+    public string ServiceUrl { get; set; } = string.Empty;
+
+    public DateTime CreatedAt { get; set; }
+
+    /// <summary>Может ли текущий пользователь изменять интеграцию.</summary>
+    public bool CanEdit { get; set; }
+}
+
 /// <summary>Статус теста (PASSED, FAILED, ...).</summary>
 public class TestStatus
 {

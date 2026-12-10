@@ -370,6 +370,79 @@
                     </Border>
                 </Grid>
             </TabItem>
+
+            <TabItem Header="ИНТЕГРАЦИИ" Style="{StaticResource EditorTabItemStyle}">
+                <Grid Margin="0,4,0,0">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <Grid Margin="0,0,0,12">
+                        <Button Content="+ ИНТЕГРАЦИЯ"
+                                Style="{StaticResource PrimaryButtonStyle}"
+                                HorizontalAlignment="Left" Padding="16,8" FontSize="12"
+                                Command="{Binding AddIntegrationCommand}"
+                                Visibility="{Binding CanManageProject, Converter={StaticResource BoolToVisibility}}"/>
+                        <TextBlock Text="Управлять интеграциями может владелец проекта или администратор."
+                                   Style="{StaticResource CaptionTextStyle}"
+                                   HorizontalAlignment="Right" VerticalAlignment="Center"
+                                   Visibility="{Binding CanManageProject, Converter={StaticResource InvertBoolToVisibility}}"/>
+                    </Grid>
+
+                    <Border Grid.Row="1" Style="{StaticResource CardStyle}" Padding="14">
+                        <Grid>
+                            <DataGrid ItemsSource="{Binding Integrations}"
+                                      Style="{StaticResource GridStyle}" IsReadOnly="True"
+                                      AutoGenerateColumns="False" HeadersVisibility="Column"
+                                      CanUserAddRows="False" SelectionMode="Single">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="60"/>
+                                    <DataGridTextColumn Header="Имя" Binding="{Binding Name}" Width="200"/>
+                                    <DataGridTextColumn Header="Описание" Binding="{Binding Description}" Width="*"/>
+                                    <DataGridTextColumn Header="Ссылка сервиса" Binding="{Binding ServiceUrl}" Width="360"/>
+                                    <DataGridTemplateColumn Header="Действия" Width="110">
+                                        <DataGridTemplateColumn.CellTemplate>
+                                            <DataTemplate>
+                                                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                                                    <Button Content="✎" ToolTip="Редактировать интеграцию"
+                                                            Style="{StaticResource EditorToolButtonStyle}"
+                                                            Visibility="{Binding CanEdit, Converter={StaticResource BoolToVisibility}}"
+                                                            Command="{Binding DataContext.EditIntegrationCommand,
+                                                                      RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                            CommandParameter="{Binding}"/>
+                                                    <Button Content="✕" ToolTip="Удалить интеграцию"
+                                                            Style="{StaticResource EditorToolButtonStyle}"
+                                                            Foreground="#C0392B"
+                                                            Visibility="{Binding CanEdit, Converter={StaticResource BoolToVisibility}}"
+                                                            Command="{Binding DataContext.DeleteIntegrationCommand,
+                                                                      RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                            CommandParameter="{Binding}"/>
+                                                </StackPanel>
+                                            </DataTemplate>
+                                        </DataGridTemplateColumn.CellTemplate>
+                                    </DataGridTemplateColumn>
+                                </DataGrid.Columns>
+                            </DataGrid>
+
+                            <TextBlock Text="В проекте пока нет интеграций."
+                                       HorizontalAlignment="Center" VerticalAlignment="Center"
+                                       IsHitTestVisible="False">
+                                <TextBlock.Style>
+                                    <Style TargetType="TextBlock" BasedOn="{StaticResource CaptionTextStyle}">
+                                        <Setter Property="Visibility" Value="Collapsed"/>
+                                        <Style.Triggers>
+                                            <DataTrigger Binding="{Binding Integrations.Count}" Value="0">
+                                                <Setter Property="Visibility" Value="Visible"/>
+                                            </DataTrigger>
+                                        </Style.Triggers>
+                                    </Style>
+                                </TextBlock.Style>
+                            </TextBlock>
+                        </Grid>
+                    </Border>
+                </Grid>
+            </TabItem>
         </TabControl>
     </Grid>
 </UserControl>
