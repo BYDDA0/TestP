@@ -1069,13 +1069,6 @@ public sealed class NotificationsViewModel : ViewModelBase
 public sealed class ProfileViewModel : ViewModelBase
 {
     private string _theme = ThemeManager.Current;
-    private string _statusText = string.Empty;
-
-    public ProfileViewModel()
-    {
-        SaveCommand = new RelayCommand(_ =>
-            StatusText = "Настройки сохранены в текущей сессии");
-    }
 
     public TestUser? CurrentUser => State.CurrentUser;
 
@@ -1089,17 +1082,8 @@ public sealed class ProfileViewModel : ViewModelBase
             if (!SetProperty(ref _theme, value))
                 return;
             ThemeManager.Apply(value);
-            StatusText = $"Тема: {value}";
         }
     }
-
-    public string StatusText
-    {
-        get => _statusText;
-        set => SetProperty(ref _statusText, value);
-    }
-
-    public ICommand SaveCommand { get; }
 
     public override Task RefreshAsync()
     {

@@ -139,10 +139,6 @@ public sealed class MainViewModel : ViewModelBase
     public async Task InitializeAsync()
     {
         var connected = await Db.TestConnectionAsync();
-        StatusText = connected
-            ? "Подключение к SQL Server установлено"
-            : "Нет подключения к SQL Server — проверьте сервер в appsettings.json";
-
         if (connected)
         {
             await LoadSharedDataAsync();
@@ -150,6 +146,7 @@ public sealed class MainViewModel : ViewModelBase
         }
         else
         {
+            StatusText = "Нет подключения к SQL Server — проверьте сервер в appsettings.json";
             CurrentView = new ProjectsView((ProjectsViewModel)_pages["projects"]);
             _selectedNavigation = Navigation.First();
             OnPropertyChanged(nameof(SelectedNavigation));

@@ -66,7 +66,6 @@
                 <Grid.RowDefinitions>
                     <RowDefinition Height="Auto"/>
                     <RowDefinition Height="Auto"/>
-                    <RowDefinition Height="Auto"/>
                 </Grid.RowDefinitions>
                 <TextBlock Text="Интерфейс" Style="{StaticResource SectionTitleStyle}"/>
 
@@ -80,12 +79,6 @@
                     <ComboBox Grid.Column="1" ItemsSource="{Binding ThemeOptions}" SelectedItem="{Binding Theme}"
                               Style="{StaticResource FilterComboBoxStyle}"/>
                 </Grid>
-
-                <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="0,20,0,0">
-                    <Button Content="Сохранить" Style="{StaticResource PrimaryButtonStyle}" Command="{Binding SaveCommand}"/>
-                    <TextBlock Text="{Binding StatusText}" Style="{StaticResource CaptionTextStyle}"
-                               Margin="16,0,0,0" VerticalAlignment="Center"/>
-                </StackPanel>
             </Grid>
         </Border>
     </Grid>
