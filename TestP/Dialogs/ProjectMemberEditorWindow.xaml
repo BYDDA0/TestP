@@ -7,6 +7,7 @@
         Title="Добавить пользователя в проект"
         Height="420" Width="680" MinHeight="380" MinWidth="560"
         WindowStartupLocation="CenterOwner"
+        Icon="/Assets/TestP.ico"
         Background="{DynamicResource WindowBackgroundKey}">
 
     <Grid>

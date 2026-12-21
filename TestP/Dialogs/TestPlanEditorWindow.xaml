@@ -9,6 +9,7 @@
         Title="Тест План"
         Height="820" Width="1250" MinHeight="650" MinWidth="1050"
         WindowStartupLocation="CenterOwner"
+        Icon="/Assets/TestP.ico"
         Background="{DynamicResource WindowBackgroundKey}">
 
     <Grid>

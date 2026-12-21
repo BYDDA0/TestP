@@ -8,6 +8,7 @@
         Title="Результат теста"
         Height="860" Width="1120" MinHeight="680" MinWidth="960"
         WindowStartupLocation="CenterOwner"
+        Icon="/Assets/TestP.ico"
         Background="{DynamicResource WindowBackgroundKey}">
 
     <Grid>

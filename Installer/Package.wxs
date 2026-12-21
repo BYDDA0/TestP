@@ -1,0 +1,72 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs"
+     xmlns:ui="http://wixtoolset.org/schemas/v4/wxs/ui">
+
+  <Package Name="TestP"
+           Manufacturer="TestP"
+           Version="1.0.0"
+           UpgradeCode="7B4E2C19-8A3D-4F62-9C51-2D6E8F0A1B37"
+           Scope="perMachine"
+           Language="1049"
+           Codepage="1251"
+           Compressed="yes"
+           InstallerVersion="500">
+
+    <MajorUpgrade DowngradeErrorMessage="Более новая версия TestP уже установлена. Удалите её перед установкой этой версии." />
+    <MediaTemplate EmbedCab="yes" />
+
+    <Icon Id="TestP.ico" SourceFile="$(var.IconPath)" />
+    <Property Id="ARPPRODUCTICON" Value="TestP.ico" />
+    <Property Id="ARPCONTACT" Value="Яхин Ренат Давлятович" />
+    <Property Id="ARPCOMMENTS" Value="Приложение для работы с тестовыми сценариями TestP" />
+    <Property Id="WIXUI_EXITDIALOGOPTIONALCHECKBOX" Value="1" />
+    <Property Id="WIXUI_EXITDIALOGOPTIONALCHECKBOXTEXT" Value="Запустить TestP" />
+
+    <ui:WixUI Id="WixUI_InstallDir" InstallDirectory="INSTALLFOLDER" />
+
+    <CustomAction Id="LaunchTestP" FileRef="TestPExeFile" ExeCommand="" Return="asyncNoWait" />
+    <InstallExecuteSequence>
+      <Custom Action="LaunchTestP" After="InstallFinalize" Condition="WIXUI_EXITDIALOGOPTIONALCHECKBOX = 1 and NOT Installed" />
+    </InstallExecuteSequence>
+
+    <StandardDirectory Id="ProgramFiles64Folder">
+      <Directory Id="INSTALLFOLDER" Name="TestP" />
+    </StandardDirectory>
+    <StandardDirectory Id="ProgramMenuFolder">
+      <Directory Id="AppProgramMenuDir" Name="TestP" />
+    </StandardDirectory>
+    <StandardDirectory Id="DesktopFolder" />
+
+    <Feature Id="MainFeature" Title="TestP" Description="Приложение для работы с тестовыми сценариями" Level="1">
+      <ComponentGroupRef Id="AppFiles" />
+      <ComponentRef Id="Shortcuts" />
+    </Feature>
+
+    <ComponentGroup Id="AppFiles" Directory="INSTALLFOLDER">
+      <Component Id="TestPExe" Guid="*">
+        <File Id="TestPExeFile" Source="$(var.PublishDir)\TestP.exe" KeyPath="yes" />
+      </Component>
+      <Component Id="AppSettings" Guid="*">
+        <File Id="AppSettingsFile" Source="$(var.PublishDir)\appsettings.json" KeyPath="yes" />
+      </Component>
+    </ComponentGroup>
+
+    <Component Id="Shortcuts" Directory="INSTALLFOLDER" Guid="*">
+      <Shortcut Id="DesktopShortcut"
+                Directory="DesktopFolder"
+                Name="TestP"
+                Description="Приложение для работы с тестовыми сценариями"
+                Target="[INSTALLFOLDER]TestP.exe"
+                WorkingDirectory="INSTALLFOLDER"
+                Icon="TestP.ico" />
+      <Shortcut Id="ProgramMenuShortcut"
+                Directory="AppProgramMenuDir"
+                Name="TestP"
+                Description="Приложение для работы с тестовыми сценариями"
+                Target="[INSTALLFOLDER]TestP.exe"
+                WorkingDirectory="INSTALLFOLDER"
+                Icon="TestP.ico" />
+      <RegistryValue Root="HKLM" Key="Software\TestP" Name="Installed" Type="integer" Value="1" KeyPath="yes" />
+    </Component>
+
+  </Package>
+</Wix>

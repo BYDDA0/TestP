@@ -8,6 +8,7 @@
         Title="Проект"
         Height="720" Width="720" MinHeight="620" MinWidth="620"
         WindowStartupLocation="CenterOwner"
+        Icon="/Assets/TestP.ico"
         Background="{DynamicResource WindowBackgroundKey}">
 
     <Grid>

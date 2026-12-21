@@ -11,6 +11,7 @@
         WindowStyle="None"
         ResizeMode="NoResize"
         Background="#FFFFFF"
+        Icon="/Assets/TestP.ico"
         FontFamily="Segoe UI">
 
     <Window.Resources>

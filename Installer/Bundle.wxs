@@ -1,0 +1,29 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs"
+     xmlns:bal="http://wixtoolset.org/schemas/v4/wxs/bal">
+
+  <Bundle Name="TestP"
+          Version="1.0.0"
+          Manufacturer="TestP"
+          UpgradeCode="C3D4E5F6-7A8B-4C9D-9E0F-1A2B3C4D5E6F"
+          IconSourceFile="$(var.IconPath)">
+
+    <BootstrapperApplication>
+      <bal:WixStandardBootstrapperApplication Theme="hyperlinkLicense"
+                                              LicenseUrl=""
+                                              LogoFile="$(var.LogoPath)"
+                                              LocalizationFile="$(var.ThmWxl)"
+                                              ShowVersion="yes"
+                                              SuppressOptionsUI="yes"
+                                              LaunchTarget="[ProgramFiles64Folder]TestP\TestP.exe"
+                                              LaunchWorkingFolder="[ProgramFiles64Folder]TestP" />
+    </BootstrapperApplication>
+
+    <Chain>
+      <MsiPackage SourceFile="$(var.MsiPath)">
+        <MsiProperty Name="WIXUI_EXITDIALOGOPTIONALCHECKBOX" Value="0" />
+      </MsiPackage>
+    </Chain>
+
+  </Bundle>
+
+</Wix>

@@ -361,3 +361,6 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Профиль публикации TestP (нужен для build-setup.ps1)
+!TestP/Properties/PublishProfiles/TestP-win-x64.pubxml

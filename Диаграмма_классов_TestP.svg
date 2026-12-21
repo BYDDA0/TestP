@@ -1,0 +1,720 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2740" height="1790" viewBox="0 0 2740 1790" font-family="Segoe UI, Arial, sans-serif">
+<defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.05" fill="#D6D6D6"/></pattern>
+<filter id="shadow" x="-8%" y="-8%" width="116%" height="122%"><feDropShadow dx="0" dy="1.6" stdDeviation="1.8" flood-color="#000000" flood-opacity="0.12"/></filter>
+</defs>
+<rect width="2740" height="1790" fill="#FFFFFF"/>
+<rect width="2740" height="1790" fill="url(#dots)"/>
+<path d="M 464 475 L 450 475" fill="none" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 464 450 L 480 450" fill="none" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 464 790 L 450 790" fill="none" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 464 735 L 480 735" fill="none" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 464 1080 L 450 1080" fill="none" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 464 1050 L 480 1050" fill="none" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 464 1345 L 450 1345" fill="none" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 464 1310 L 480 1310" fill="none" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="410,300 418.5,316 401.5,316" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M 464 1345 L 464 345 Q 464 340 459 340 L 415 340 Q 410 340 410 335 L 410 315" fill="none" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100,380 106.5,371 100,362 93.5,371" fill="#000000" stroke="#000000" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M 100 363 L 100 300" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="480,820 471,813.5 462,820 471,826.5" fill="#000000" stroke="#000000" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M 463 820 L 450 820" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="510,966 503.5,975 510,984 516.5,975" fill="#000000" stroke="#000000" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M 510 983 L 510 984 Q 510 985 509 985 L 405 985 Q 400 985 400 990 L 400 1005" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="2030,270 2039,276.5 2048,270 2039,263.5" fill="#000000" stroke="#000000" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M 2047 270 L 2080 270" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="2360,240 2369,246.5 2378,240 2369,233.5" fill="#000000" stroke="#000000" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M 2377 240 L 2410 240" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="2550,386 2543.5,395 2550,404 2556.5,395" fill="#000000" stroke="#000000" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M 2550 403 L 2550 413 Q 2550 418 2545 418 L 1895 418 Q 1890 418 1890 423 L 1890 470" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="2360,560 2369,566.5 2378,560 2369,553.5" fill="#000000" stroke="#000000" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M 2377 560 L 2410 560" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 2069 926 L 2080 920" fill="none" stroke="#000000" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2069 914 L 2080 920" fill="none" stroke="#000000" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2030 920 L 2078.5 920" fill="none" stroke="#000000" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 979 256 L 990 250" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 979 244 L 990 250" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 880 450 L 899 450 Q 904 450 904 445 L 904 255 Q 904 250 909 250 L 988.5 250" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 979 446 L 990 440" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 979 434 L 990 440" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 200 675 L 200 660 Q 200 655 205 655 L 919 655 Q 924 655 924 650 L 924 445 Q 924 440 929 440 L 988.5 440" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 979 606 L 990 600" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 979 594 L 990 600" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 240 675 L 240 653 Q 240 648 245 648 L 929 648 Q 934 648 934 643 L 934 605 Q 934 600 939 600 L 988.5 600" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 979 776 L 990 770" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 979 764 L 990 770" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 150 1212 L 150 1231 Q 150 1236 155 1236 L 911 1236 Q 916 1236 916 1231 L 916 775 Q 916 770 921 770 L 988.5 770" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 979 1126 L 990 1120" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 979 1114 L 990 1120" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 880 760 L 941 760 Q 946 760 946 765 L 946 1115 Q 946 1120 951 1120 L 988.5 1120" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 979 1366 L 990 1360" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 979 1354 L 990 1360" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 880 800 L 953 800 Q 958 800 958 805 L 958 1355 Q 958 1360 963 1360 L 988.5 1360" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 979 966 L 990 960" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 979 954 L 990 960" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 880 1090 L 933 1090 Q 938 1090 938 1085 L 938 965 Q 938 960 943 960 L 988.5 960" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 979 1606 L 990 1600" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 979 1594 L 990 1600" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 120 1260 L 120 1253 Q 120 1248 125 1248 L 919 1248 Q 924 1248 924 1253 L 924 1595 Q 924 1600 929 1600 L 988.5 1600" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 50 760 L 32 760" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 50 1080 L 32 1080" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 50 1340 L 32 1340" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 39 1606 L 50 1600" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 39 1594 L 50 1600" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 760 L 32 1595 Q 32 1600 37 1600 L 48.5 1600" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 880 520 L 892 520" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 880 860 L 892 860" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 880 1150 L 892 1150" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 461 1494 L 450 1500" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 461 1506 L 450 1500" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 892 520 L 892 1407 Q 892 1412 887 1412 L 473 1412 Q 468 1412 468 1417 L 468 1495 Q 468 1500 463 1500 L 451.5 1500" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 674 1474 L 680 1485" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 686 1474 L 680 1485" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 680 1383 L 680 1483.5" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 2384 1374 L 2390 1385" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2396 1374 L 2390 1385" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1370 890 L 1413 890 Q 1418 890 1418 895 L 1418 1330 Q 1418 1335 1423 1335 L 2385 1335 Q 2390 1335 2390 1340 L 2390 1383.5" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 990 306.8 L 968 306.8" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 990 486.8 L 968 486.8" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 990 650 L 968 650" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 990 813.2 L 968 813.2" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 990 1026.8 L 968 1026.8" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 990 1257.2 L 968 1257.2" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 990 1487.6 L 968 1487.6" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 990 1667.6 L 968 1667.6" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1739 1566 L 1750 1560" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1739 1554 L 1750 1560" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 968 306.8 L 968 1695 Q 968 1700 973 1700 L 1720 1700 Q 1725 1700 1725 1695 L 1725 1565 Q 1725 1560 1730 1560 L 1748.5 1560" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1739 256 L 1750 250" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1739 244 L 1750 250" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1370 250 L 1748.5 250" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 2069 191 L 2080 185" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2069 179 L 2080 185" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1370 420 L 1395 420 Q 1400 420 1400 415 L 1400 405 Q 1400 400 1405 400 L 2050 400 Q 2055 400 2055 395 L 2055 190 Q 2055 185 2060 185 L 2078.5 185" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 2399 306 L 2410 300" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2399 294 L 2410 300" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1370 600 L 1395 600 Q 1400 600 1400 595 L 1400 453 Q 1400 448 1405 448 L 2380 448 Q 2385 448 2385 443 L 2385 305 Q 2385 300 2390 300 L 2408.5 300" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 2069 606 L 2080 600" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2069 594 L 2080 600" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1370 760 L 2050 760 Q 2055 760 2055 755 L 2055 605 Q 2055 600 2060 600 L 2078.5 600" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1739 936 L 1750 930" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1739 924 L 1750 930" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1370 930 L 1748.5 930" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 2069 876 L 2080 870" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2069 864 L 2080 870" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1370 1130 L 1423 1130 Q 1428 1130 1428 1125 L 1428 1057 Q 1428 1052 1433 1052 L 2050 1052 Q 2055 1052 2055 1047 L 2055 875 Q 2055 870 2060 870 L 2078.5 870" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 2399 886 L 2410 880" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2399 874 L 2410 880" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1370 1380 L 1433 1380 Q 1438 1380 1438 1375 L 1438 1083 Q 1438 1078 1443 1078 L 2380 1078 Q 2385 1078 2385 1073 L 2385 885 Q 2385 880 2390 880 L 2408.5 880" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 2069 1176 L 2080 1170" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2069 1164 L 2080 1170" fill="none" stroke="#000000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1370 1600 L 1403 1600 Q 1408 1600 1408 1595 L 1408 1357 Q 1408 1352 1413 1352 L 2050 1352 Q 2055 1352 2055 1347 L 2055 1175 Q 2055 1170 2060 1170 L 2078.5 1170" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="464" cy="450" r="2.6" fill="#000000" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="464" cy="475" r="2.6" fill="#000000" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="464" cy="735" r="2.6" fill="#000000" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="464" cy="790" r="2.6" fill="#000000" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="464" cy="1050" r="2.6" fill="#000000" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="464" cy="1080" r="2.6" fill="#000000" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="464" cy="1310" r="2.6" fill="#000000" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="32" cy="1080" r="2.8" fill="#000000" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="32" cy="1340" r="2.8" fill="#000000" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="892" cy="860" r="2.8" fill="#000000" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="892" cy="1150" r="2.8" fill="#000000" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="968" cy="306.8" r="2.8" fill="#000000" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="968" cy="486.8" r="2.8" fill="#000000" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="968" cy="650" r="2.8" fill="#000000" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="968" cy="813.2" r="2.8" fill="#000000" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="968" cy="1026.8" r="2.8" fill="#000000" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="968" cy="1257.2" r="2.8" fill="#000000" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="968" cy="1487.6" r="2.8" fill="#000000" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="968" cy="1667.6" r="2.8" fill="#000000" stroke="#FFFFFF" stroke-width="1.2"/>
+<clipPath id="clip-ViewModelBase"><rect x="50" y="110" width="400" height="189.6" rx="7"/></clipPath>
+<rect x="50" y="110" width="400" height="189.6" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="50" y="110" width="400" height="48" fill="#F0F0F0" clip-path="url(#clip-ViewModelBase)"/>
+<text x="64" y="125.5" font-size="11.2" fill="#4D4D4D" font-weight="500" text-anchor="start" font-style="italic">«abstract»</text>
+<text x="64" y="145" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start" font-style="italic">ViewModelBase</text>
+<circle cx="430" cy="134" r="7" fill="#E0E0E0"/>
+<line x1="426.6" y1="134" x2="433.4" y2="134" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="50" y1="158" x2="450" y2="158" stroke="#808080" stroke-width="1"/>
+<line x1="50" y1="203.6" x2="450" y2="203.6" stroke="#808080" stroke-width="1"/>
+<text x="62" y="178" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start"># State: AppState {readOnly}</text>
+<text x="62" y="194.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ PropertyChanged: PropertyChangedEventHandler?</text>
+<text x="62" y="223.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ RefreshAsync(): Task {virtual}</text>
+<text x="62" y="240.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start"># OnPropertyChanged(propertyName: string?): void</text>
+<text x="62" y="257.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start"># SetProperty&lt;T&gt;(ref field: T, value: T, propertyName:</text>
+<text x="73" y="274" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">string?): bool</text>
+<text x="62" y="290.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start"># FormatError(ex: Exception): string {static}</text>
+<rect x="50" y="110" width="400" height="189.6" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-AppState"><rect x="480" y="110" width="400" height="240" rx="7"/></clipPath>
+<rect x="480" y="110" width="400" height="240" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="480" y="110" width="400" height="48" fill="#F0F0F0" clip-path="url(#clip-AppState)"/>
+<text x="494" y="125.5" font-size="11.2" fill="#4D4D4D" font-weight="500" text-anchor="start" font-style="italic">«singleton»</text>
+<text x="494" y="145" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start">AppState</text>
+<circle cx="860" cy="134" r="7" fill="#E0E0E0"/>
+<line x1="856.6" y1="134" x2="863.4" y2="134" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="480" y1="158" x2="880" y2="158" stroke="#808080" stroke-width="1"/>
+<line x1="480" y1="270.8" x2="880" y2="270.8" stroke="#808080" stroke-width="1"/>
+<text x="492" y="178" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- Instance: AppState {static, readOnly}</text>
+<text x="492" y="194.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ SelectedProjectId: int?</text>
+<text x="492" y="211.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Projects: List&lt;Project&gt;</text>
+<text x="492" y="228.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ CurrentUser: TestUser?</text>
+<text x="492" y="245.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Statuses: List&lt;TestStatus&gt;</text>
+<text x="492" y="262" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ProjectDetailTab: string</text>
+<text x="492" y="290.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ RequestNavigation(pageKey: string): void</text>
+<text x="492" y="307.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ NotifyProjectsChanged(): void</text>
+<text x="492" y="324.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ RequestLogout(): void</text>
+<text x="492" y="341.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ResetSession(): void</text>
+<rect x="480" y="110" width="400" height="240" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-MainViewModel"><rect x="50" y="380" width="400" height="257.6" rx="7"/></clipPath>
+<rect x="50" y="380" width="400" height="257.6" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="50" y="380" width="400" height="32" fill="#F0F0F0" clip-path="url(#clip-MainViewModel)"/>
+<text x="64" y="401.5" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start">MainViewModel</text>
+<circle cx="430" cy="396" r="7" fill="#E0E0E0"/>
+<line x1="426.6" y1="396" x2="433.4" y2="396" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="50" y1="412" x2="450" y2="412" stroke="#808080" stroke-width="1"/>
+<line x1="50" y1="558.4" x2="450" y2="558.4" stroke="#808080" stroke-width="1"/>
+<text x="62" y="432" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- pages: Dictionary&lt;string, ViewModelBase&gt;</text>
+<text x="62" y="448.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- pageFactories: Dictionary&lt;string, Func&lt;UserControl&gt;&gt;</text>
+<text x="62" y="465.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Navigation: ObservableCollection&lt;NavigationItem&gt;</text>
+<text x="62" y="482.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Projects: ObservableCollection&lt;Project&gt;</text>
+<text x="62" y="499.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ CurrentView: object?</text>
+<text x="62" y="516" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ SelectedProjectId: int?</text>
+<text x="62" y="532.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ExitCommand: ICommand</text>
+<text x="62" y="549.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ RefreshCommand: ICommand</text>
+<text x="62" y="578.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ InitializeAsync(): Task</text>
+<text x="62" y="595.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- LoadSharedDataAsync(): Task</text>
+<text x="62" y="612" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- Navigate(key: string): void</text>
+<text x="62" y="628.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- RefreshCurrentAsync(): Task</text>
+<rect x="50" y="380" width="400" height="257.6" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-ProjectsViewModel"><rect x="480" y="380" width="400" height="207.2" rx="7"/></clipPath>
+<rect x="480" y="380" width="400" height="207.2" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="480" y="380" width="400" height="32" fill="#F0F0F0" clip-path="url(#clip-ProjectsViewModel)"/>
+<text x="494" y="401.5" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start">ProjectsViewModel</text>
+<circle cx="860" cy="396" r="7" fill="#E0E0E0"/>
+<line x1="856.6" y1="396" x2="863.4" y2="396" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="480" y1="412" x2="880" y2="412" stroke="#808080" stroke-width="1"/>
+<line x1="480" y1="524.8" x2="880" y2="524.8" stroke="#808080" stroke-width="1"/>
+<text x="492" y="432" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- all: List&lt;Project&gt;</text>
+<text x="492" y="448.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Projects: ObservableCollection&lt;Project&gt;</text>
+<text x="492" y="465.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ SearchText: string</text>
+<text x="492" y="482.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ShowArchived: bool</text>
+<text x="492" y="499.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ShowFavoritesOnly: bool</text>
+<text x="492" y="516" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ NewProjectCommand: ICommand</text>
+<text x="492" y="544.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ RefreshAsync(): Task</text>
+<text x="492" y="561.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- ApplyFilter(): void</text>
+<text x="492" y="578.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- OpenProject(project: Project?, tab: string): void</text>
+<rect x="480" y="380" width="400" height="207.2" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-SuitesViewModel"><rect x="50" y="675" width="400" height="257.6" rx="7"/></clipPath>
+<rect x="50" y="675" width="400" height="257.6" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="50" y="675" width="400" height="32" fill="#F0F0F0" clip-path="url(#clip-SuitesViewModel)"/>
+<text x="64" y="696.5" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start">SuitesViewModel</text>
+<circle cx="430" cy="691" r="7" fill="#E0E0E0"/>
+<line x1="426.6" y1="691" x2="433.4" y2="691" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="50" y1="707" x2="450" y2="707" stroke="#808080" stroke-width="1"/>
+<line x1="50" y1="853.4" x2="450" y2="853.4" stroke="#808080" stroke-width="1"/>
+<text x="62" y="727" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- allSuites: List&lt;TestSuite&gt;</text>
+<text x="62" y="743.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- allCases: List&lt;TestCase&gt;</text>
+<text x="62" y="760.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ SuiteTree: ObservableCollection&lt;SuiteNode&gt;</text>
+<text x="62" y="777.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Cases: ObservableCollection&lt;TestCase&gt;</text>
+<text x="62" y="794.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ SelectedSuite: TestSuite?</text>
+<text x="62" y="811" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ IncludeNested: bool</text>
+<text x="62" y="827.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ NewSuiteCommand: ICommand</text>
+<text x="62" y="844.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ NewCaseCommand: ICommand</text>
+<text x="62" y="873.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ RefreshAsync(): Task</text>
+<text x="62" y="890.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ SelectNode(node: SuiteNode?): void</text>
+<text x="62" y="907" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- BuildTree(): void</text>
+<text x="62" y="923.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- ApplyCaseFilter(): void</text>
+<rect x="50" y="675" width="400" height="257.6" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-ProjectDetailViewModel"><rect x="480" y="675" width="400" height="291.2" rx="7"/></clipPath>
+<rect x="480" y="675" width="400" height="291.2" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="480" y="675" width="400" height="32" fill="#F0F0F0" clip-path="url(#clip-ProjectDetailViewModel)"/>
+<text x="494" y="696.5" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start">ProjectDetailViewModel</text>
+<circle cx="860" cy="691" r="7" fill="#E0E0E0"/>
+<line x1="856.6" y1="691" x2="863.4" y2="691" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="480" y1="707" x2="880" y2="707" stroke="#808080" stroke-width="1"/>
+<line x1="480" y1="887" x2="880" y2="887" stroke="#808080" stroke-width="1"/>
+<text x="492" y="727" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Project: Project?</text>
+<text x="492" y="743.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Suites: SuitesViewModel</text>
+<text x="492" y="760.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Plans: PlansViewModel</text>
+<text x="492" y="777.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ RecentSuites: ObservableCollection&lt;TestSuite&gt;</text>
+<text x="492" y="794.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ RecentPlans: ObservableCollection&lt;TestPlan&gt;</text>
+<text x="492" y="811" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Members: ObservableCollection&lt;ProjectMember&gt;</text>
+<text x="492" y="827.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Integrations: ObservableCollection&lt;Integration&gt;</text>
+<text x="492" y="844.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ SelectedTabIndex: int</text>
+<text x="492" y="861.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ AddMemberCommand: ICommand</text>
+<text x="492" y="878.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ AddIntegrationCommand: ICommand</text>
+<text x="492" y="907" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ RefreshAsync(): Task</text>
+<text x="492" y="923.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- EditProjectAsync(): Task</text>
+<text x="492" y="940.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- AddMemberAsync(): Task</text>
+<text x="492" y="957.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- AddIntegrationAsync(): Task</text>
+<rect x="480" y="675" width="400" height="291.2" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-PlansViewModel"><rect x="50" y="1005" width="400" height="207.2" rx="7"/></clipPath>
+<rect x="50" y="1005" width="400" height="207.2" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="50" y="1005" width="400" height="32" fill="#F0F0F0" clip-path="url(#clip-PlansViewModel)"/>
+<text x="64" y="1026.5" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start">PlansViewModel</text>
+<circle cx="430" cy="1021" r="7" fill="#E0E0E0"/>
+<line x1="426.6" y1="1021" x2="433.4" y2="1021" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="50" y1="1037" x2="450" y2="1037" stroke="#808080" stroke-width="1"/>
+<line x1="50" y1="1149.8" x2="450" y2="1149.8" stroke="#808080" stroke-width="1"/>
+<text x="62" y="1057" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Plans: ObservableCollection&lt;TestPlan&gt;</text>
+<text x="62" y="1073.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Statuses: List&lt;TestStatus&gt;</text>
+<text x="62" y="1090.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ SearchText: string</text>
+<text x="62" y="1107.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ OnlyActive: bool</text>
+<text x="62" y="1124.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ NewPlanCommand: ICommand</text>
+<text x="62" y="1141" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ OpenResultsCommand: ICommand</text>
+<text x="62" y="1169.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ RefreshAsync(): Task</text>
+<text x="62" y="1186.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- ApplyFilter(): void</text>
+<text x="62" y="1203.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- OpenResultsAsync(plan: TestPlan?): Task</text>
+<rect x="50" y="1005" width="400" height="207.2" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-UsersViewModel"><rect x="480" y="1000" width="400" height="224" rx="7"/></clipPath>
+<rect x="480" y="1000" width="400" height="224" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="480" y="1000" width="400" height="32" fill="#F0F0F0" clip-path="url(#clip-UsersViewModel)"/>
+<text x="494" y="1021.5" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start">UsersViewModel</text>
+<circle cx="860" cy="1016" r="7" fill="#E0E0E0"/>
+<line x1="856.6" y1="1016" x2="863.4" y2="1016" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="480" y1="1032" x2="880" y2="1032" stroke="#808080" stroke-width="1"/>
+<line x1="480" y1="1144.8" x2="880" y2="1144.8" stroke="#808080" stroke-width="1"/>
+<text x="492" y="1052" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Users: ObservableCollection&lt;TestUser&gt;</text>
+<text x="492" y="1068.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ SearchText: string</text>
+<text x="492" y="1085.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ CanManageUsers: bool</text>
+<text x="492" y="1102.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ NewUserCommand: ICommand</text>
+<text x="492" y="1119.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ EditUserCommand: ICommand</text>
+<text x="492" y="1136" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ DeleteUserCommand: ICommand</text>
+<text x="492" y="1164.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ RefreshAsync(): Task</text>
+<text x="492" y="1181.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- CreateUserAsync(): Task</text>
+<text x="492" y="1198.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- DeleteUserAsync(user: TestUser?): Task</text>
+<text x="492" y="1215.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- ApplyFilter(): void</text>
+<rect x="480" y="1000" width="400" height="224" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-NotificationsViewModel"><rect x="50" y="1260" width="400" height="173.6" rx="7"/></clipPath>
+<rect x="50" y="1260" width="400" height="173.6" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="50" y="1260" width="400" height="32" fill="#F0F0F0" clip-path="url(#clip-NotificationsViewModel)"/>
+<text x="64" y="1281.5" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start">NotificationsViewModel</text>
+<circle cx="430" cy="1276" r="7" fill="#E0E0E0"/>
+<line x1="426.6" y1="1276" x2="433.4" y2="1276" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="50" y1="1292" x2="450" y2="1292" stroke="#808080" stroke-width="1"/>
+<line x1="50" y1="1371.2" x2="450" y2="1371.2" stroke="#808080" stroke-width="1"/>
+<text x="62" y="1312" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Notifications: ObservableCollection&lt;NotificationItem&gt;</text>
+<text x="62" y="1328.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ IsAdmin: bool</text>
+<text x="62" y="1345.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ CreateNotificationCommand: ICommand</text>
+<text x="62" y="1362.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ DeleteNotificationCommand: ICommand</text>
+<text x="62" y="1391.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ RefreshAsync(): Task</text>
+<text x="62" y="1408" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- CreateNotificationAsync(): Task</text>
+<text x="62" y="1424.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- DeleteNotificationAsync(item: NotificationItem?): Task</text>
+<rect x="50" y="1260" width="400" height="173.6" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-ProfileViewModel"><rect x="480" y="1260" width="400" height="123.2" rx="7"/></clipPath>
+<rect x="480" y="1260" width="400" height="123.2" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="480" y="1260" width="400" height="32" fill="#F0F0F0" clip-path="url(#clip-ProfileViewModel)"/>
+<text x="494" y="1281.5" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start">ProfileViewModel</text>
+<circle cx="860" cy="1276" r="7" fill="#E0E0E0"/>
+<line x1="856.6" y1="1276" x2="863.4" y2="1276" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="480" y1="1292" x2="880" y2="1292" stroke="#808080" stroke-width="1"/>
+<line x1="480" y1="1354.4" x2="880" y2="1354.4" stroke="#808080" stroke-width="1"/>
+<text x="492" y="1312" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ CurrentUser: TestUser?</text>
+<text x="492" y="1328.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Theme: string</text>
+<text x="492" y="1345.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ThemeOptions: List&lt;string&gt;</text>
+<text x="492" y="1374.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ RefreshAsync(): Task</text>
+<rect x="480" y="1260" width="400" height="123.2" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-DialogService"><rect x="50" y="1485" width="400" height="242" rx="7"/></clipPath>
+<rect x="50" y="1485" width="400" height="242" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="50" y="1485" width="400" height="48" fill="#F0F0F0" clip-path="url(#clip-DialogService)"/>
+<text x="64" y="1500.5" font-size="11.2" fill="#4D4D4D" font-weight="500" text-anchor="start" font-style="italic">«static»</text>
+<text x="64" y="1520" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start" font-style="italic">DialogService</text>
+<circle cx="430" cy="1509" r="7" fill="#E0E0E0"/>
+<line x1="426.6" y1="1509" x2="433.4" y2="1509" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="50" y1="1533" x2="450" y2="1533" stroke="#808080" stroke-width="1"/>
+<line x1="50" y1="1563.8" x2="450" y2="1563.8" stroke="#808080" stroke-width="1"/>
+<text x="62" y="1583.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ShowProjectEditor(project: Project?): bool</text>
+<text x="62" y="1600.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ShowSuiteEditor(projectId: int, suite: TestSuite?,</text>
+<text x="73" y="1617.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">parentSuiteId: int?): bool</text>
+<text x="62" y="1634.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ShowCaseEditor(projectId: int?, suiteId: int?, testCase:</text>
+<text x="73" y="1651" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">TestCase?): bool</text>
+<text x="62" y="1667.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ShowPlanEditor(projectId: int, plan: TestPlan?, out</text>
+<text x="73" y="1684.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">createdPlanId: int?): bool</text>
+<text x="62" y="1701.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ShowUserEditor(user: TestUser?): bool</text>
+<text x="62" y="1718.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ShowNotificationEditor(): bool</text>
+<rect x="50" y="1485" width="400" height="242" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-ThemeManager"><rect x="480" y="1485" width="400" height="139.2" rx="7"/></clipPath>
+<rect x="480" y="1485" width="400" height="139.2" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="480" y="1485" width="400" height="48" fill="#F0F0F0" clip-path="url(#clip-ThemeManager)"/>
+<text x="494" y="1500.5" font-size="11.2" fill="#4D4D4D" font-weight="500" text-anchor="start" font-style="italic">«static»</text>
+<text x="494" y="1520" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start" font-style="italic">ThemeManager</text>
+<circle cx="860" cy="1509" r="7" fill="#E0E0E0"/>
+<line x1="856.6" y1="1509" x2="863.4" y2="1509" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="480" y1="1533" x2="880" y2="1533" stroke="#808080" stroke-width="1"/>
+<line x1="480" y1="1595.4" x2="880" y2="1595.4" stroke="#808080" stroke-width="1"/>
+<text x="492" y="1553" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Light: string {const}</text>
+<text x="492" y="1569.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Dark: string {const}</text>
+<text x="492" y="1586.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Current: string {static, readOnly}</text>
+<text x="492" y="1615.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Apply(theme: string?): void</text>
+<rect x="480" y="1485" width="400" height="139.2" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-PasswordHasher"><rect x="2270" y="1385" width="440" height="156" rx="7"/></clipPath>
+<rect x="2270" y="1385" width="440" height="156" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="2270" y="1385" width="440" height="48" fill="#F0F0F0" clip-path="url(#clip-PasswordHasher)"/>
+<text x="2284" y="1400.5" font-size="11.2" fill="#4D4D4D" font-weight="500" text-anchor="start" font-style="italic">«static»</text>
+<text x="2284" y="1420" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start" font-style="italic">PasswordHasher</text>
+<circle cx="2690" cy="1409" r="7" fill="#E0E0E0"/>
+<line x1="2686.6" y1="1409" x2="2693.4" y2="1409" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="2270" y1="1433" x2="2710" y2="1433" stroke="#808080" stroke-width="1"/>
+<line x1="2270" y1="1495.4" x2="2710" y2="1495.4" stroke="#808080" stroke-width="1"/>
+<text x="2282" y="1453" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- Iterations: int = 100000</text>
+<text x="2282" y="1469.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- SaltSize: int = 16</text>
+<text x="2282" y="1486.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- HashSize: int = 32</text>
+<text x="2282" y="1515.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Hash(password: string): string</text>
+<text x="2282" y="1532.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Verify(password: string, storedHash: string): bool</text>
+<rect x="2270" y="1385" width="440" height="156" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-Db"><rect x="1750" y="1385" width="440" height="206.4" rx="7"/></clipPath>
+<rect x="1750" y="1385" width="440" height="206.4" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="1750" y="1385" width="440" height="48" fill="#F0F0F0" clip-path="url(#clip-Db)"/>
+<text x="1764" y="1400.5" font-size="11.2" fill="#4D4D4D" font-weight="500" text-anchor="start" font-style="italic">«static»</text>
+<text x="1764" y="1420" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start" font-style="italic">Db</text>
+<circle cx="2170" cy="1409" r="7" fill="#E0E0E0"/>
+<line x1="2166.6" y1="1409" x2="2173.4" y2="1409" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="1750" y1="1433" x2="2190" y2="1433" stroke="#808080" stroke-width="1"/>
+<line x1="1750" y1="1461.8" x2="2190" y2="1461.8" stroke="#808080" stroke-width="1"/>
+<text x="1762" y="1453" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">- ConnectionString: Lazy&lt;string&gt; {static, readOnly}</text>
+<text x="1762" y="1481.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ CreateConnection(): SqlConnection</text>
+<text x="1762" y="1498.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ QueryAsync&lt;T&gt;(sql: string, map: Func&lt;SqlDataReader, T&gt;, params:</text>
+<text x="1773" y="1515.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">SqlParameter[]): Task&lt;List&lt;T&gt;&gt;</text>
+<text x="1762" y="1532.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ScalarAsync(sql: string, params: SqlParameter[]): Task&lt;object?&gt;</text>
+<text x="1762" y="1549" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ExecuteAsync(sql: string, params: SqlParameter[]): Task&lt;int&gt;</text>
+<text x="1762" y="1565.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ TestConnectionAsync(): Task&lt;bool&gt;</text>
+<text x="1762" y="1582.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Param(name: string, value: object?): SqlParameter</text>
+<rect x="1750" y="1385" width="440" height="206.4" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-Project"><rect x="1750" y="110" width="280" height="240.8" rx="7"/></clipPath>
+<rect x="1750" y="110" width="280" height="240.8" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="1750" y="110" width="280" height="32" fill="#F0F0F0" clip-path="url(#clip-Project)"/>
+<text x="1764" y="131.5" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start">Project</text>
+<circle cx="2010" cy="126" r="7" fill="#E0E0E0"/>
+<line x1="2006.6" y1="126" x2="2013.4" y2="126" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="1750" y1="142" x2="2030" y2="142" stroke="#808080" stroke-width="1"/>
+<line x1="1750" y1="305.2" x2="2030" y2="305.2" stroke="#808080" stroke-width="1"/>
+<text x="1762" y="162" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Id: int</text>
+<text x="1762" y="178.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Name: string</text>
+<text x="1762" y="195.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Description: string?</text>
+<text x="1762" y="212.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ IsArchived: bool</text>
+<text x="1762" y="229.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ IsPrivate: bool</text>
+<text x="1762" y="246" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ IsFavorite: bool</text>
+<text x="1762" y="262.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ IconText: string?</text>
+<text x="1762" y="279.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ CreatedByUserId: int?</text>
+<text x="1762" y="296.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ CreatedAt: DateTime</text>
+<text x="1762" y="325.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ IconDisplay(): string</text>
+<text x="1762" y="342" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ HasIconImage(): bool</text>
+<rect x="1750" y="110" width="280" height="240.8" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-TestSuite"><rect x="2080" y="110" width="280" height="209.2" rx="7"/></clipPath>
+<rect x="2080" y="110" width="280" height="209.2" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="2080" y="110" width="280" height="32" fill="#F0F0F0" clip-path="url(#clip-TestSuite)"/>
+<text x="2094" y="131.5" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start">TestSuite</text>
+<circle cx="2340" cy="126" r="7" fill="#E0E0E0"/>
+<line x1="2336.6" y1="126" x2="2343.4" y2="126" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="2080" y1="142" x2="2360" y2="142" stroke="#808080" stroke-width="1"/>
+<line x1="2080" y1="288.4" x2="2360" y2="288.4" stroke="#808080" stroke-width="1"/>
+<text x="2092" y="162" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Id: int</text>
+<text x="2092" y="178.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ProjectId: int</text>
+<text x="2092" y="195.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ParentSuiteId: int?</text>
+<text x="2092" y="212.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Name: string</text>
+<text x="2092" y="229.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Description: string?</text>
+<text x="2092" y="246" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ IsArchived: bool</text>
+<text x="2092" y="262.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ CreatedAt: DateTime</text>
+<text x="2092" y="279.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ CaseCount: int</text>
+<rect x="2080" y="110" width="280" height="209.2" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-TestCase"><rect x="2410" y="110" width="280" height="276.4" rx="7"/></clipPath>
+<rect x="2410" y="110" width="280" height="276.4" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="2410" y="110" width="280" height="32" fill="#F0F0F0" clip-path="url(#clip-TestCase)"/>
+<text x="2424" y="131.5" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start">TestCase</text>
+<circle cx="2670" cy="126" r="7" fill="#E0E0E0"/>
+<line x1="2666.6" y1="126" x2="2673.4" y2="126" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="2410" y1="142" x2="2690" y2="142" stroke="#808080" stroke-width="1"/>
+<line x1="2410" y1="355.6" x2="2690" y2="355.6" stroke="#808080" stroke-width="1"/>
+<text x="2422" y="162" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Id: int</text>
+<text x="2422" y="178.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ SuiteId: int</text>
+<text x="2422" y="195.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ProjectId: int</text>
+<text x="2422" y="212.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ SuiteName: string</text>
+<text x="2422" y="229.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Title: string</text>
+<text x="2422" y="246" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Description: string?</text>
+<text x="2422" y="262.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Preconditions: string?</text>
+<text x="2422" y="279.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Steps: string?</text>
+<text x="2422" y="296.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Priority: string</text>
+<text x="2422" y="313.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Labels: string</text>
+<text x="2422" y="330" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ LastStatus: string</text>
+<text x="2422" y="346.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ CreatedAt: DateTime</text>
+<rect x="2410" y="110" width="280" height="276.4" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-TestCaseStep"><rect x="1750" y="470" width="280" height="209.2" rx="7"/></clipPath>
+<rect x="1750" y="470" width="280" height="209.2" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="1750" y="470" width="280" height="32" fill="#F0F0F0" clip-path="url(#clip-TestCaseStep)"/>
+<text x="1764" y="491.5" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start">TestCaseStep</text>
+<circle cx="2010" cy="486" r="7" fill="#E0E0E0"/>
+<line x1="2006.6" y1="486" x2="2013.4" y2="486" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="1750" y1="502" x2="2030" y2="502" stroke="#808080" stroke-width="1"/>
+<line x1="1750" y1="648.4" x2="2030" y2="648.4" stroke="#808080" stroke-width="1"/>
+<text x="1762" y="522" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Id: int</text>
+<text x="1762" y="538.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ TestCaseId: int</text>
+<text x="1762" y="555.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ SortOrder: int</text>
+<text x="1762" y="572.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Title: string?</text>
+<text x="1762" y="589.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Scenario: string?</text>
+<text x="1762" y="606" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ExpectedResult: string?</text>
+<text x="1762" y="622.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ AttachmentName: string?</text>
+<text x="1762" y="639.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ AttachmentPath: string?</text>
+<rect x="1750" y="470" width="280" height="209.2" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-TestPlan"><rect x="2080" y="470" width="280" height="274.4" rx="7"/></clipPath>
+<rect x="2080" y="470" width="280" height="274.4" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="2080" y="470" width="280" height="32" fill="#F0F0F0" clip-path="url(#clip-TestPlan)"/>
+<text x="2094" y="491.5" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start">TestPlan</text>
+<circle cx="2340" cy="486" r="7" fill="#E0E0E0"/>
+<line x1="2336.6" y1="486" x2="2343.4" y2="486" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="2080" y1="502" x2="2360" y2="502" stroke="#808080" stroke-width="1"/>
+<line x1="2080" y1="715.6" x2="2360" y2="715.6" stroke="#808080" stroke-width="1"/>
+<text x="2092" y="522" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Id: int</text>
+<text x="2092" y="538.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ProjectId: int</text>
+<text x="2092" y="555.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ProjectName: string</text>
+<text x="2092" y="572.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Name: string</text>
+<text x="2092" y="589.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Description: string?</text>
+<text x="2092" y="606" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ParentPlanId: int?</text>
+<text x="2092" y="622.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ IsActive: bool</text>
+<text x="2092" y="639.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ IsPublic: bool</text>
+<text x="2092" y="656.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ StartDate: DateTime?</text>
+<text x="2092" y="673.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ EndDate: DateTime?</text>
+<text x="2092" y="690" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ CreatedAt: DateTime</text>
+<text x="2092" y="706.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ProgressPercent: int</text>
+<text x="2092" y="735.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Period(): string</text>
+<rect x="2080" y="470" width="280" height="274.4" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-TestRunInfo"><rect x="2410" y="470" width="280" height="140" rx="7"/></clipPath>
+<rect x="2410" y="470" width="280" height="140" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="2410" y="470" width="280" height="32" fill="#F0F0F0" clip-path="url(#clip-TestRunInfo)"/>
+<text x="2424" y="491.5" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start">TestRunInfo</text>
+<circle cx="2670" cy="486" r="7" fill="#E0E0E0"/>
+<line x1="2666.6" y1="486" x2="2673.4" y2="486" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="2410" y1="502" x2="2690" y2="502" stroke="#808080" stroke-width="1"/>
+<line x1="2410" y1="581.2" x2="2690" y2="581.2" stroke="#808080" stroke-width="1"/>
+<text x="2422" y="522" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Id: int</text>
+<text x="2422" y="538.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ TestPlanId: int</text>
+<text x="2422" y="555.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Name: string</text>
+<text x="2422" y="572.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Version: string?</text>
+<text x="2422" y="601.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Display(): string</text>
+<rect x="2410" y="470" width="280" height="140" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-TestUser"><rect x="1750" y="810" width="280" height="224" rx="7"/></clipPath>
+<rect x="1750" y="810" width="280" height="224" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="1750" y="810" width="280" height="32" fill="#F0F0F0" clip-path="url(#clip-TestUser)"/>
+<text x="1764" y="831.5" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start">TestUser</text>
+<circle cx="2010" cy="826" r="7" fill="#E0E0E0"/>
+<line x1="2006.6" y1="826" x2="2013.4" y2="826" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="1750" y1="842" x2="2030" y2="842" stroke="#808080" stroke-width="1"/>
+<line x1="1750" y1="988.4" x2="2030" y2="988.4" stroke="#808080" stroke-width="1"/>
+<text x="1762" y="862" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Id: int</text>
+<text x="1762" y="878.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ UserName: string</text>
+<text x="1762" y="895.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Email: string</text>
+<text x="1762" y="912.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ FirstName: string?</text>
+<text x="1762" y="929.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ LastName: string?</text>
+<text x="1762" y="946" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Role: string</text>
+<text x="1762" y="962.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ IsActive: bool</text>
+<text x="1762" y="979.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ CreatedAt: DateTime</text>
+<text x="1762" y="1008.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ FullName(): string</text>
+<text x="1762" y="1025.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ RoleDisplay(): string</text>
+<rect x="1750" y="810" width="280" height="224" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-ProjectMember"><rect x="2080" y="810" width="280" height="207.2" rx="7"/></clipPath>
+<rect x="2080" y="810" width="280" height="207.2" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="2080" y="810" width="280" height="32" fill="#F0F0F0" clip-path="url(#clip-ProjectMember)"/>
+<text x="2094" y="831.5" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start">ProjectMember</text>
+<circle cx="2340" cy="826" r="7" fill="#E0E0E0"/>
+<line x1="2336.6" y1="826" x2="2343.4" y2="826" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="2080" y1="842" x2="2360" y2="842" stroke="#808080" stroke-width="1"/>
+<line x1="2080" y1="971.6" x2="2360" y2="971.6" stroke="#808080" stroke-width="1"/>
+<text x="2092" y="862" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ProjectId: int</text>
+<text x="2092" y="878.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ UserId: int</text>
+<text x="2092" y="895.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ UserName: string</text>
+<text x="2092" y="912.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Email: string</text>
+<text x="2092" y="929.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Role: string</text>
+<text x="2092" y="946" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ AddedAt: DateTime</text>
+<text x="2092" y="962.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ CanRemove: bool</text>
+<text x="2092" y="991.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ FullName(): string</text>
+<text x="2092" y="1008.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ RoleDisplay(): string</text>
+<rect x="2080" y="810" width="280" height="207.2" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-Integration"><rect x="2410" y="810" width="280" height="192.4" rx="7"/></clipPath>
+<rect x="2410" y="810" width="280" height="192.4" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="2410" y="810" width="280" height="32" fill="#F0F0F0" clip-path="url(#clip-Integration)"/>
+<text x="2424" y="831.5" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start">Integration</text>
+<circle cx="2670" cy="826" r="7" fill="#E0E0E0"/>
+<line x1="2666.6" y1="826" x2="2673.4" y2="826" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="2410" y1="842" x2="2690" y2="842" stroke="#808080" stroke-width="1"/>
+<line x1="2410" y1="971.6" x2="2690" y2="971.6" stroke="#808080" stroke-width="1"/>
+<text x="2422" y="862" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Id: int</text>
+<text x="2422" y="878.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ProjectId: int</text>
+<text x="2422" y="895.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Name: string</text>
+<text x="2422" y="912.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Description: string?</text>
+<text x="2422" y="929.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ ServiceUrl: string</text>
+<text x="2422" y="946" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ CreatedAt: DateTime</text>
+<text x="2422" y="962.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ CanEdit: bool</text>
+<rect x="2410" y="810" width="280" height="192.4" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-TestStatus"><rect x="1750" y="1100" width="280" height="142" rx="7"/></clipPath>
+<rect x="1750" y="1100" width="280" height="142" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="1750" y="1100" width="280" height="32" fill="#F0F0F0" clip-path="url(#clip-TestStatus)"/>
+<text x="1764" y="1121.5" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start">TestStatus</text>
+<circle cx="2010" cy="1116" r="7" fill="#E0E0E0"/>
+<line x1="2006.6" y1="1116" x2="2013.4" y2="1116" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="1750" y1="1132" x2="2030" y2="1132" stroke="#808080" stroke-width="1"/>
+<line x1="1750" y1="1211.2" x2="2030" y2="1211.2" stroke="#808080" stroke-width="1"/>
+<text x="1762" y="1152" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Id: int</text>
+<text x="1762" y="1168.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Name: string</text>
+<text x="1762" y="1185.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Color: string</text>
+<text x="1762" y="1202.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ SortOrder: int</text>
+<rect x="1750" y="1100" width="280" height="142" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-NotificationItem"><rect x="2080" y="1100" width="280" height="142" rx="7"/></clipPath>
+<rect x="2080" y="1100" width="280" height="142" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="2080" y="1100" width="280" height="32" fill="#F0F0F0" clip-path="url(#clip-NotificationItem)"/>
+<text x="2094" y="1121.5" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start">NotificationItem</text>
+<circle cx="2340" cy="1116" r="7" fill="#E0E0E0"/>
+<line x1="2336.6" y1="1116" x2="2343.4" y2="1116" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="2080" y1="1132" x2="2360" y2="1132" stroke="#808080" stroke-width="1"/>
+<line x1="2080" y1="1211.2" x2="2360" y2="1211.2" stroke="#808080" stroke-width="1"/>
+<text x="2092" y="1152" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Id: int</text>
+<text x="2092" y="1168.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Message: string</text>
+<text x="2092" y="1185.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ CreatedAt: DateTime</text>
+<text x="2092" y="1202.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ InitiatorName: string</text>
+<rect x="2080" y="1100" width="280" height="142" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-Attachment"><rect x="2410" y="1100" width="280" height="207.2" rx="7"/></clipPath>
+<rect x="2410" y="1100" width="280" height="207.2" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="2410" y="1100" width="280" height="32" fill="#F0F0F0" clip-path="url(#clip-Attachment)"/>
+<text x="2424" y="1121.5" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start">Attachment</text>
+<circle cx="2670" cy="1116" r="7" fill="#E0E0E0"/>
+<line x1="2666.6" y1="1116" x2="2673.4" y2="1116" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="2410" y1="1132" x2="2690" y2="1132" stroke="#808080" stroke-width="1"/>
+<line x1="2410" y1="1278.4" x2="2690" y2="1278.4" stroke="#808080" stroke-width="1"/>
+<text x="2422" y="1152" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ Id: int</text>
+<text x="2422" y="1168.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ EntityType: string</text>
+<text x="2422" y="1185.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ EntityId: int</text>
+<text x="2422" y="1202.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ FileName: string</text>
+<text x="2422" y="1219.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ StoredPath: string</text>
+<text x="2422" y="1236" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ FileSize: long</text>
+<text x="2422" y="1252.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ CreatedByUserId: int?</text>
+<text x="2422" y="1269.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ CreatedAt: DateTime</text>
+<text x="2422" y="1298.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ SizeDisplay(): string</text>
+<rect x="2410" y="1100" width="280" height="207.2" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-ProjectsRepository"><rect x="990" y="150" width="380" height="174.8" rx="7"/></clipPath>
+<rect x="990" y="150" width="380" height="174.8" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="990" y="150" width="380" height="48" fill="#F0F0F0" clip-path="url(#clip-ProjectsRepository)"/>
+<text x="1004" y="165.5" font-size="11.2" fill="#4D4D4D" font-weight="500" text-anchor="start" font-style="italic">«static»</text>
+<text x="1004" y="185" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start" font-style="italic">ProjectsRepository</text>
+<circle cx="1350" cy="174" r="7" fill="#E0E0E0"/>
+<line x1="1346.6" y1="174" x2="1353.4" y2="174" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="990" y1="198" x2="1370" y2="198" stroke="#808080" stroke-width="1"/>
+<line x1="990" y1="228.8" x2="1370" y2="228.8" stroke="#808080" stroke-width="1"/>
+<text x="1002" y="248.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ GetAllAsync(includeArchived: bool, ownerId: int?):</text>
+<text x="1013" y="265.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">Task&lt;List&lt;Project&gt;&gt;</text>
+<text x="1002" y="282.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ GetByIdAsync(id: int): Task&lt;Project?&gt;</text>
+<text x="1002" y="299.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ SetFavoriteAsync(id: int, isFavorite: bool): Task</text>
+<text x="1002" y="316" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ DeleteAsync(projectId: int): Task</text>
+<rect x="990" y="150" width="380" height="174.8" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-SuitesRepository"><rect x="990" y="346.8" width="380" height="158" rx="7"/></clipPath>
+<rect x="990" y="346.8" width="380" height="158" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="990" y="346.8" width="380" height="48" fill="#F0F0F0" clip-path="url(#clip-SuitesRepository)"/>
+<text x="1004" y="362.3" font-size="11.2" fill="#4D4D4D" font-weight="500" text-anchor="start" font-style="italic">«static»</text>
+<text x="1004" y="381.8" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start" font-style="italic">SuitesRepository</text>
+<circle cx="1350" cy="370.8" r="7" fill="#E0E0E0"/>
+<line x1="1346.6" y1="370.8" x2="1353.4" y2="370.8" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="990" y1="394.8" x2="1370" y2="394.8" stroke="#808080" stroke-width="1"/>
+<line x1="990" y1="425.6" x2="1370" y2="425.6" stroke="#808080" stroke-width="1"/>
+<text x="1002" y="445.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ GetAllAsync(projectId: int?): Task&lt;List&lt;TestSuite&gt;&gt;</text>
+<text x="1002" y="462.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ InsertAsync(projectId: int, parentSuiteId: int?, name:</text>
+<text x="1013" y="479.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">string, description: string?, userId: int?): Task&lt;int&gt;</text>
+<text x="1002" y="496" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ DeleteAsync(suiteId: int): Task</text>
+<rect x="990" y="346.8" width="380" height="158" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-CasesRepository"><rect x="990" y="526.8" width="380" height="141.2" rx="7"/></clipPath>
+<rect x="990" y="526.8" width="380" height="141.2" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="990" y="526.8" width="380" height="48" fill="#F0F0F0" clip-path="url(#clip-CasesRepository)"/>
+<text x="1004" y="542.3" font-size="11.2" fill="#4D4D4D" font-weight="500" text-anchor="start" font-style="italic">«static»</text>
+<text x="1004" y="561.8" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start" font-style="italic">CasesRepository</text>
+<circle cx="1350" cy="550.8" r="7" fill="#E0E0E0"/>
+<line x1="1346.6" y1="550.8" x2="1353.4" y2="550.8" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="990" y1="574.8" x2="1370" y2="574.8" stroke="#808080" stroke-width="1"/>
+<line x1="990" y1="605.6" x2="1370" y2="605.6" stroke="#808080" stroke-width="1"/>
+<text x="1002" y="625.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ GetAllAsync(suiteId: int?, search: string?, priority:</text>
+<text x="1013" y="642.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">string?): Task&lt;List&lt;TestCase&gt;&gt;</text>
+<text x="1002" y="659.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ DeleteAsync(caseId: int): Task</text>
+<rect x="990" y="526.8" width="380" height="141.2" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-PlansRepository"><rect x="990" y="690" width="380" height="141.2" rx="7"/></clipPath>
+<rect x="990" y="690" width="380" height="141.2" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="990" y="690" width="380" height="48" fill="#F0F0F0" clip-path="url(#clip-PlansRepository)"/>
+<text x="1004" y="705.5" font-size="11.2" fill="#4D4D4D" font-weight="500" text-anchor="start" font-style="italic">«static»</text>
+<text x="1004" y="725" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start" font-style="italic">PlansRepository</text>
+<circle cx="1350" cy="714" r="7" fill="#E0E0E0"/>
+<line x1="1346.6" y1="714" x2="1353.4" y2="714" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="990" y1="738" x2="1370" y2="738" stroke="#808080" stroke-width="1"/>
+<line x1="990" y1="768.8" x2="1370" y2="768.8" stroke="#808080" stroke-width="1"/>
+<text x="1002" y="788.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ GetAllAsync(projectId: int?): Task&lt;List&lt;TestPlan&gt;&gt;</text>
+<text x="1002" y="805.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ GetCaseIdsAsync(planId: int): Task&lt;List&lt;int&gt;&gt;</text>
+<text x="1002" y="822.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ DeleteAsync(planId: int): Task</text>
+<rect x="990" y="690" width="380" height="141.2" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-UsersRepository"><rect x="990" y="853.2" width="380" height="191.6" rx="7"/></clipPath>
+<rect x="990" y="853.2" width="380" height="191.6" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="990" y="853.2" width="380" height="48" fill="#F0F0F0" clip-path="url(#clip-UsersRepository)"/>
+<text x="1004" y="868.7" font-size="11.2" fill="#4D4D4D" font-weight="500" text-anchor="start" font-style="italic">«static»</text>
+<text x="1004" y="888.2" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start" font-style="italic">UsersRepository</text>
+<circle cx="1350" cy="877.2" r="7" fill="#E0E0E0"/>
+<line x1="1346.6" y1="877.2" x2="1353.4" y2="877.2" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="990" y1="901.2" x2="1370" y2="901.2" stroke="#808080" stroke-width="1"/>
+<line x1="990" y1="932" x2="1370" y2="932" stroke="#808080" stroke-width="1"/>
+<text x="1002" y="952" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ GetAllAsync(): Task&lt;List&lt;TestUser&gt;&gt;</text>
+<text x="1002" y="968.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ AuthenticateAsync(userName: string, password: string):</text>
+<text x="1013" y="985.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">Task&lt;TestUser?&gt;</text>
+<text x="1002" y="1002.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ UserNameExistsAsync(userName: string, excludeId:</text>
+<text x="1013" y="1019.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">int?): Task&lt;bool&gt;</text>
+<text x="1002" y="1036" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ DeleteAsync(id: int): Task&lt;int&gt;</text>
+<rect x="990" y="853.2" width="380" height="191.6" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-ProjectMembersRepository"><rect x="990" y="1066.8" width="380" height="208.4" rx="7"/></clipPath>
+<rect x="990" y="1066.8" width="380" height="208.4" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="990" y="1066.8" width="380" height="48" fill="#F0F0F0" clip-path="url(#clip-ProjectMembersRepository)"/>
+<text x="1004" y="1082.3" font-size="11.2" fill="#4D4D4D" font-weight="500" text-anchor="start" font-style="italic">«static»</text>
+<text x="1004" y="1101.8" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start" font-style="italic">ProjectMembersRepository</text>
+<circle cx="1350" cy="1090.8" r="7" fill="#E0E0E0"/>
+<line x1="1346.6" y1="1090.8" x2="1353.4" y2="1090.8" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="990" y1="1114.8" x2="1370" y2="1114.8" stroke="#808080" stroke-width="1"/>
+<line x1="990" y1="1145.6" x2="1370" y2="1145.6" stroke="#808080" stroke-width="1"/>
+<text x="1002" y="1165.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ GetByProjectAsync(projectId: int):</text>
+<text x="1013" y="1182.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">Task&lt;List&lt;ProjectMember&gt;&gt;</text>
+<text x="1002" y="1199.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ GetRoleAsync(projectId: int, userId: int):</text>
+<text x="1013" y="1216" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">Task&lt;string?&gt;</text>
+<text x="1002" y="1232.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ AddOrUpdateAsync(projectId: int, userId: int, role:</text>
+<text x="1013" y="1249.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">string): Task</text>
+<text x="1002" y="1266.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ RemoveAsync(projectId: int, userId: int): Task</text>
+<rect x="990" y="1066.8" width="380" height="208.4" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-IntegrationsRepository"><rect x="990" y="1297.2" width="380" height="208.4" rx="7"/></clipPath>
+<rect x="990" y="1297.2" width="380" height="208.4" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="990" y="1297.2" width="380" height="48" fill="#F0F0F0" clip-path="url(#clip-IntegrationsRepository)"/>
+<text x="1004" y="1312.7" font-size="11.2" fill="#4D4D4D" font-weight="500" text-anchor="start" font-style="italic">«static»</text>
+<text x="1004" y="1332.2" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start" font-style="italic">IntegrationsRepository</text>
+<circle cx="1350" cy="1321.2" r="7" fill="#E0E0E0"/>
+<line x1="1346.6" y1="1321.2" x2="1353.4" y2="1321.2" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="990" y1="1345.2" x2="1370" y2="1345.2" stroke="#808080" stroke-width="1"/>
+<line x1="990" y1="1376" x2="1370" y2="1376" stroke="#808080" stroke-width="1"/>
+<text x="1002" y="1396" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ GetByProjectAsync(projectId: int):</text>
+<text x="1013" y="1412.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">Task&lt;List&lt;Integration&gt;&gt;</text>
+<text x="1002" y="1429.6" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ InsertAsync(projectId: int, name: string, description:</text>
+<text x="1013" y="1446.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">string?, serviceUrl: string): Task</text>
+<text x="1002" y="1463.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ UpdateAsync(id: int, name: string, description:</text>
+<text x="1013" y="1480" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">string?, serviceUrl: string): Task</text>
+<text x="1002" y="1496.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ DeleteAsync(id: int): Task</text>
+<rect x="990" y="1297.2" width="380" height="208.4" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<clipPath id="clip-NotificationsRepository"><rect x="990" y="1527.6" width="380" height="158" rx="7"/></clipPath>
+<rect x="990" y="1527.6" width="380" height="158" rx="7" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="990" y="1527.6" width="380" height="48" fill="#F0F0F0" clip-path="url(#clip-NotificationsRepository)"/>
+<text x="1004" y="1543.1" font-size="11.2" fill="#4D4D4D" font-weight="500" text-anchor="start" font-style="italic">«static»</text>
+<text x="1004" y="1562.6" font-size="15.2" fill="#000000" font-weight="700" text-anchor="start" font-style="italic">NotificationsRepository</text>
+<circle cx="1350" cy="1551.6" r="7" fill="#E0E0E0"/>
+<line x1="1346.6" y1="1551.6" x2="1353.4" y2="1551.6" stroke="#000000" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="990" y1="1575.6" x2="1370" y2="1575.6" stroke="#808080" stroke-width="1"/>
+<line x1="990" y1="1606.4" x2="1370" y2="1606.4" stroke="#808080" stroke-width="1"/>
+<text x="1002" y="1626.4" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ GetAllAsync(): Task&lt;List&lt;NotificationItem&gt;&gt;</text>
+<text x="1002" y="1643.2" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ InsertAsync(message: string, initiatorId: int?):</text>
+<text x="1013" y="1660" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">Task&lt;int&gt;</text>
+<text x="1002" y="1676.8" font-size="12.2" fill="#000000" font-weight="400" text-anchor="start">+ DeleteAsync(id: int): Task&lt;int&gt;</text>
+<rect x="990" y="1527.6" width="380" height="158" rx="7" fill="none" stroke="#000000" stroke-width="1.15"/>
+<text x="2052" y="261" font-size="10.8" fill="#000000" font-weight="700" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">1</text>
+<text x="2052" y="286" font-size="10.8" fill="#000000" font-weight="700" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">0..*</text>
+<text x="2381" y="232" font-size="10.8" fill="#000000" font-weight="700" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">1</text>
+<text x="2381" y="258" font-size="10.8" fill="#000000" font-weight="700" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">0..*</text>
+<text x="2381" y="552" font-size="10.8" fill="#000000" font-weight="700" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">1</text>
+<text x="2381" y="578" font-size="10.8" fill="#000000" font-weight="700" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">0..*</text>
+<text x="2036" y="911" font-size="10.8" fill="#000000" font-weight="700" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">1</text>
+<text x="2052" y="939" font-size="10.8" fill="#000000" font-weight="700" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">0..*</text>
+<text x="2559" y="404" font-size="10.8" fill="#000000" font-weight="700" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">1</text>
+<text x="1901" y="461" font-size="10.8" fill="#000000" font-weight="700" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">0..*</text>
+</svg>

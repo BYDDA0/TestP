@@ -1,0 +1,66 @@
+<WixLocalization Culture="ru-ru" Language="1049" xmlns="http://wixtoolset.org/schemas/v4/wxl">
+  <String Id="Caption" Value="[WixBundleName] — установка" />
+  <String Id="Title" Value="[WixBundleName]" />
+  <String Id="CheckingForUpdatesLabel" Value="Проверка обновлений" />
+  <String Id="UpdateButton" Value="&amp;Обновить до версии [WixStdBAUpdateAvailable]" />
+  <String Id="InstallHeader" Value="Добро пожаловать" />
+  <String Id="InstallMessage" Value="Программа установки установит [WixBundleName] на ваш компьютер. Нажмите «Установить», чтобы продолжить, или «Отмена», чтобы выйти." />
+  <String Id="InstallMessageOptions" Value="Программа установки установит [WixBundleName] на ваш компьютер. Нажмите «Установить», чтобы продолжить, «Параметры» для настройки установки, или «Отмена», чтобы выйти." />
+  <String Id="InstallVersion" Value="Версия [WixBundleVersion]" />
+  <String Id="ConfirmCancelMessage" Value="Вы уверены, что хотите отменить установку?" />
+  <String Id="ExecuteUpgradeRelatedBundleMessage" Value="Предыдущая версия" />
+  <String Id="HelpHeader" Value="Справка по установке" />
+  <String Id="HelpText" Value="/install | /repair | /uninstall | /layout [каталог] — установка, восстановление, удаление или создание полной локальной копии пакета в каталоге. По умолчанию выполняется установка.&#xA;&#xA;/passive | /quiet — минимальный интерфейс без запросов или без интерфейса и запросов. По умолчанию отображаются интерфейс и все запросы.&#xA;&#xA;/norestart — подавить попытки перезагрузки. По умолчанию перед перезагрузкой будет запрос.&#xA;&#xA;/log log.txt — запись журнала в указанный файл. По умолчанию журнал создаётся в %TEMP%." />
+  <String Id="HelpCloseButton" Value="&amp;Закрыть" />
+  <String Id="InstallLicenseLinkText" Value="[WixBundleName] &lt;a href=&quot;#&quot;&gt;условия лицензии&lt;/a&gt;." />
+  <String Id="InstallAcceptCheckbox" Value="Я &amp;принимаю условия лицензионного соглашения" />
+  <String Id="InstallOptionsButton" Value="&amp;Параметры" />
+  <String Id="InstallInstallButton" Value="&amp;Установить" />
+  <String Id="InstallCancelButton" Value="&amp;Отмена" />
+  <String Id="OptionsHeader" Value="Параметры установки" />
+  <String Id="OptionsLocationLabel" Value="Папка установки:" />
+  <String Id="OptionsBrowseButton" Value="&amp;Обзор" />
+  <String Id="OptionsOkButton" Value="&amp;ОК" />
+  <String Id="OptionsCancelButton" Value="&amp;Отмена" />
+  <String Id="ProgressHeader" Value="Ход установки" />
+  <String Id="ProgressLabel" Value="Выполняется:" />
+  <String Id="OverallProgressPackageText" Value="Инициализация..." />
+  <String Id="ProgressCancelButton" Value="&amp;Отмена" />
+  <String Id="ModifyHeader" Value="Изменение установки" />
+  <String Id="ModifyRepairButton" Value="&amp;Восстановить" />
+  <String Id="ModifyUninstallButton" Value="&amp;Удалить" />
+  <String Id="ModifyCancelButton" Value="&amp;Отмена" />
+  <String Id="SuccessHeader" Value="Установка завершена" />
+  <String Id="SuccessCacheHeader" Value="Кэширование успешно завершено" />
+  <String Id="SuccessInstallHeader" Value="Установка успешно завершена" />
+  <String Id="SuccessLayoutHeader" Value="Макет успешно создан" />
+  <String Id="SuccessModifyHeader" Value="Изменение успешно завершено" />
+  <String Id="SuccessRepairHeader" Value="Восстановление успешно завершено" />
+  <String Id="SuccessUninstallHeader" Value="Удаление успешно завершено" />
+  <String Id="SuccessUnsafeUninstallHeader" Value="Удаление успешно завершено" />
+  <String Id="SuccessLaunchButton" Value="&amp;Запустить" />
+  <String Id="SuccessRestartText" Value="Необходимо перезагрузить компьютер, прежде чем использовать программу." />
+  <String Id="SuccessUninstallRestartText" Value="Необходимо перезагрузить компьютер для завершения удаления программы." />
+  <String Id="SuccessRestartButton" Value="&amp;Перезагрузить" />
+  <String Id="SuccessCloseButton" Value="&amp;Закрыть" />
+  <String Id="FailureHeader" Value="Ошибка установки" />
+  <String Id="FailureCacheHeader" Value="Ошибка кэширования" />
+  <String Id="FailureInstallHeader" Value="Ошибка установки" />
+  <String Id="FailureLayoutHeader" Value="Ошибка создания макета" />
+  <String Id="FailureModifyHeader" Value="Ошибка изменения" />
+  <String Id="FailureRepairHeader" Value="Ошибка восстановления" />
+  <String Id="FailureUninstallHeader" Value="Ошибка удаления" />
+  <String Id="FailureUnsafeUninstallHeader" Value="Ошибка удаления" />
+  <String Id="FailureHyperlinkLogText" Value="Одна или несколько проблем вызвали сбой установки. Исправьте проблемы и повторите установку. Дополнительные сведения см. в &lt;a href=&quot;#&quot;&gt;файле журнала&lt;/a&gt;." />
+  <String Id="FailureRestartText" Value="Необходимо перезагрузить компьютер для завершения отката программы." />
+  <String Id="FailureRestartButton" Value="&amp;Перезагрузить" />
+  <String Id="FailureCloseButton" Value="&amp;Закрыть" />
+  <String Id="FilesInUseTitle" Value="Используемые файлы" />
+  <String Id="FilesInUseLabel" Value="Следующие приложения используют файлы, которые необходимо обновить:" />
+  <String Id="FilesInUseNetfxCloseRadioButton" Value="&amp;Закрыть приложения." />
+  <String Id="FilesInUseCloseRadioButton" Value="&amp;Закрыть приложения и попытаться перезапустить их." />
+  <String Id="FilesInUseDontCloseRadioButton" Value="&amp;Не закрывать приложения. Потребуется перезагрузка." />
+  <String Id="FilesInUseRetryButton" Value="&amp;Повторить" />
+  <String Id="FilesInUseIgnoreButton" Value="&amp;Игнорировать" />
+  <String Id="FilesInUseExitButton" Value="В&amp;ыход" />
+</WixLocalization>

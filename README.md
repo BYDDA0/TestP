@@ -129,13 +129,13 @@ sqlcmd -S GamePC -E -C -f 65001 -i "C:\Users\Hank\source\repos\TestP\Database\01
 
 ## Установка и запуск
 
-1. **Создать базу данных.** В SSMS открыть `Database/001_Create_TestP.sql` и выполнить (F5), либо в командной строке:
+1. **Создать базу данных.** В SSMS открыть `Database/000_Setup_TestP_All.sql` и выполнить (F5) — один файл создаёт базу `TestP`, таблицы и демо-данные (объединяет скрипты `001`–`012`). Либо в командной строке:
 
    ```powershell
-   sqlcmd -S GamePC -E -C -f 65001 -i "C:\Users\Hank\source\repos\TestP\Database\001_Create_TestP.sql"
+   sqlcmd -S GamePC -E -C -f 65001 -i "C:\Users\Hank\source\repos\TestP\Database\000_Setup_TestP_All.sql"
    ```
 
-   Скрипт повторно выполним: создаёт недостающие таблицы и заполняет демо-данными только пустые таблицы.
+   Скрипт повторно выполним: создаёт недостающие таблицы и заполняет демо-данными только пустые таблицы. При необходимости отдельные миграции `001`–`012` можно запускать по одной.
 
 2. **Проверить строку подключения** в `TestP/appsettings.json`:
 
@@ -158,9 +158,30 @@ sqlcmd -S GamePC -E -C -f 65001 -i "C:\Users\Hank\source\repos\TestP\Database\01
    dotnet run --project TestP\TestP.csproj
    ```
 
+## Сборка установщика
+
+1. **Иконка.** Файл `TestP/Assets/TestP.ico` (размеры 16–256 px) указан в `TestP/TestP.csproj` как `<ApplicationIcon>` и как WPF-ресурс; иконка также задана у всех окон (`Icon="/Assets/TestP.ico"`).
+
+2. **Сборка установщика одной командой** (нужен [WiX Toolset 5](https://docs.firegiant.com/wix/) — `dotnet tool install --global wix --version 5.0.2`):
+
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File .\build-setup.ps1
+   ```
+
+   Скрипт выполняет `dotnet publish` с профилем `TestP/Properties/PublishProfiles/TestP-win-x64.pubxml` (self-contained, single-file, win-x64), затем собирает установщик. Результаты:
+
+   - `artifacts/publish/win-x64/TestP.exe` — автономный исполняемый файл, работает без установленного .NET и без установщика (рядом должен лежать `appsettings.json`);
+   - `artifacts/TestP-1.0.0-win-x64.msi` — MSI-пакет для установки;
+   - `artifacts/TestPSetup.exe` — единый установщик (Burn, русский интерфейс), рекомендуемый для запуска.
+
+3. **Установка.** Запустить `TestPSetup.exe` (или MSI), нажать «Установить». Программа ставится в `C:\Program Files\TestP`, создаются ярлыки «TestP» на рабочем столе и в меню «Пуск». После установки программу можно открывать через `TestP.exe` или ярлык; на последнем экране установщика есть кнопка «Запустить». Удаление — через «Установка и удаление программ» / «Параметры → Приложения» (или повторным запуском установщика).
+
+4. **Строка подключения на другом компьютере.** Файл `C:\Program Files\TestP\appsettings.json` создаётся установщиком из `TestP/appsettings.json`; для правки нужны права администратора. На другом ПК сначала разверните базу одним скриптом `Database/000_Setup_TestP_All.sql` и укажите свой сервер в строке `ConnectionStrings:TestP`.
+
 ## Структура
 
 ```
+Database/000_Setup_TestP_All.sql вся база одним файлом: скрипты 001–012 по порядку
 Database/001_Create_TestP.sql   схема и демо-данные
 Database/002_Add_EditorFields.sql поля для форм создания/редактирования
 Database/003_Add_ProjectFields.sql поля проектов (избранное, приватность, иконка)
@@ -189,4 +210,13 @@ TestP/
   Services/                     настройки темы, открытие диалогов, хеширование паролей
   Resources/Styles.xaml         общие стили и стили форм
   Themes/                       светлая и тёмная палитры
+  Assets/TestP.ico              иконка приложения (16–256 px)
+  Properties/PublishProfiles/TestP-win-x64.pubxml профиль публикации self-contained single-file
+Installer/
+  Package.wxs                   описание MSI (WiX): файлы, ярлыки, ARP, русский WixUI_InstallDir
+  Bundle.wxs                    оболочка установки TestPSetup.exe (Burn, WixStandardBootstrapperApplication)
+  thm.ru-RU.wxl                 русская локализация интерфейса установщика
+  Assets/TestP-logo.png         логотип установщика
+build-setup.ps1                 публикация TestP.exe и сборка MSI + TestPSetup.exe
+artifacts/                      результаты сборки (publish, MSI, TestPSetup.exe)
 ```

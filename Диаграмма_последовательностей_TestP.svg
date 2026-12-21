@@ -1,0 +1,386 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3140" height="2884" viewBox="0 0 3140 2884" font-family="Segoe UI, Arial, sans-serif">
+<defs>
+<filter id="headShadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="1.2" stdDeviation="1.2" flood-color="#000000" flood-opacity="0.10"/></filter>
+</defs>
+<rect width="3140" height="2884" fill="#FFFFFF"/>
+<line x1="100" y1="96" x2="100" y2="2800" stroke="#000000" stroke-width="1.05" stroke-dasharray="4 5"/>
+<line x1="295" y1="82" x2="295" y2="2800" stroke="#000000" stroke-width="1.05" stroke-dasharray="4 5"/>
+<line x1="490" y1="82" x2="490" y2="2800" stroke="#000000" stroke-width="1.05" stroke-dasharray="4 5"/>
+<line x1="685" y1="82" x2="685" y2="2800" stroke="#000000" stroke-width="1.05" stroke-dasharray="4 5"/>
+<line x1="880" y1="82" x2="880" y2="2800" stroke="#000000" stroke-width="1.05" stroke-dasharray="4 5"/>
+<line x1="1075" y1="82" x2="1075" y2="2800" stroke="#000000" stroke-width="1.05" stroke-dasharray="4 5"/>
+<line x1="1270" y1="82" x2="1270" y2="2800" stroke="#000000" stroke-width="1.05" stroke-dasharray="4 5"/>
+<line x1="1465" y1="82" x2="1465" y2="2800" stroke="#000000" stroke-width="1.05" stroke-dasharray="4 5"/>
+<line x1="1660" y1="82" x2="1660" y2="2800" stroke="#000000" stroke-width="1.05" stroke-dasharray="4 5"/>
+<line x1="1855" y1="82" x2="1855" y2="2800" stroke="#000000" stroke-width="1.05" stroke-dasharray="4 5"/>
+<line x1="2050" y1="82" x2="2050" y2="2800" stroke="#000000" stroke-width="1.05" stroke-dasharray="4 5"/>
+<line x1="2245" y1="82" x2="2245" y2="2800" stroke="#000000" stroke-width="1.05" stroke-dasharray="4 5"/>
+<line x1="2440" y1="82" x2="2440" y2="2800" stroke="#000000" stroke-width="1.05" stroke-dasharray="4 5"/>
+<line x1="2635" y1="82" x2="2635" y2="2800" stroke="#000000" stroke-width="1.05" stroke-dasharray="4 5"/>
+<line x1="2830" y1="82" x2="2830" y2="2800" stroke="#000000" stroke-width="1.05" stroke-dasharray="4 5"/>
+<line x1="3025" y1="82" x2="3025" y2="2800" stroke="#000000" stroke-width="1.05" stroke-dasharray="4 5"/>
+<rect x="20" y="118" width="3100" height="30" rx="3" fill="#F2F2F2" stroke="#000000" stroke-width="1"/>
+<text x="1570" y="138" font-size="13.6" fill="#000000" font-weight="700" text-anchor="middle" letter-spacing="0.25">1. Авторизация</text>
+<rect x="20" y="702" width="3100" height="30" rx="3" fill="#F2F2F2" stroke="#000000" stroke-width="1"/>
+<text x="1570" y="722" font-size="13.6" fill="#000000" font-weight="700" text-anchor="middle" letter-spacing="0.25">2. Создание проекта</text>
+<rect x="20" y="1316" width="3100" height="30" rx="3" fill="#F2F2F2" stroke="#000000" stroke-width="1"/>
+<text x="1570" y="1336" font-size="13.6" fill="#000000" font-weight="700" text-anchor="middle" letter-spacing="0.25">3. Формирование тест-плана и ввод результата</text>
+<rect x="207" y="348" width="2906" height="326" fill="none" stroke="#000000" stroke-width="1.15"/>
+<rect x="207" y="348" width="46" height="22" fill="#EDEDED" stroke="#000000" stroke-width="1.1"/>
+<line x1="207" y1="444" x2="3113" y2="444" stroke="#000000" stroke-width="1.05"/>
+<rect x="987" y="872" width="2126" height="416" fill="none" stroke="#000000" stroke-width="1.15"/>
+<rect x="987" y="872" width="46" height="22" fill="#EDEDED" stroke="#000000" stroke-width="1.1"/>
+<line x1="987" y1="938" x2="3113" y2="938" stroke="#000000" stroke-width="1.05"/>
+<rect x="1572" y="1486" width="1541" height="410" fill="none" stroke="#000000" stroke-width="1.15"/>
+<rect x="1572" y="1486" width="46" height="22" fill="#EDEDED" stroke="#000000" stroke-width="1.1"/>
+<line x1="1572" y1="1552" x2="3113" y2="1552" stroke="#000000" stroke-width="1.05"/>
+<rect x="1767" y="1732" width="1346" height="86" fill="none" stroke="#000000" stroke-width="1.15"/>
+<rect x="1767" y="1732" width="46" height="22" fill="#EDEDED" stroke="#000000" stroke-width="1.1"/>
+<rect x="2157" y="2344" width="956" height="416" fill="none" stroke="#000000" stroke-width="1.15"/>
+<rect x="2157" y="2344" width="46" height="22" fill="#EDEDED" stroke="#000000" stroke-width="1.1"/>
+<line x1="2157" y1="2410" x2="3113" y2="2410" stroke="#000000" stroke-width="1.05"/>
+<rect x="290.5" y="159" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="290.5" y="375" width="9" height="138" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="485.5" y="189" width="9" height="138" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="485.5" y="375" width="9" height="18" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="485.5" y="465" width="9" height="18" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="680.5" y="279" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="875.5" y="495" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="875.5" y="615" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="1070.5" y="743" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="1070.5" y="1109" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="1070.5" y="1229" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="1265.5" y="525" width="9" height="108" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="1265.5" y="989" width="9" height="258" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="1460.5" y="773" width="9" height="78" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="1460.5" y="899" width="9" height="108" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="1460.5" y="1079" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="1655.5" y="1357" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="1655.5" y="1867" width="9" height="66" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="1850.5" y="1573" width="9" height="138" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="1850.5" y="1759" width="9" height="96" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="1850.5" y="1945" width="9" height="108" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="2045.5" y="1387" width="9" height="78" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="2045.5" y="1513" width="9" height="78" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="2045.5" y="1837" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="2240.5" y="1915" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="2240.5" y="2035" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="2240.5" y="2155" width="9" height="108" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="2240.5" y="2581" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="2240.5" y="2701" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="2435.5" y="2065" width="9" height="108" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="2435.5" y="2611" width="9" height="108" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="2630.5" y="2245" width="9" height="78" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="2630.5" y="2371" width="9" height="108" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="2630.5" y="2551" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="2825.5" y="2461" width="9" height="108" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="3020.5" y="219" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="3020.5" y="555" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="3020.5" y="1019" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="3020.5" y="1169" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="3020.5" y="1603" width="9" height="108" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="3020.5" y="1759" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="3020.5" y="1975" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="3020.5" y="2095" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="3020.5" y="2491" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<rect x="3020.5" y="2641" width="9" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<text x="230" y="363.2" font-size="11.8" fill="#000000" font-weight="700" text-anchor="middle">alt</text>
+<text x="263" y="363.2" font-size="12.0" fill="#000000" font-weight="500" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">[пароль неверный или пользователь неактивен]</text>
+<text x="219" y="437" font-size="12.0" fill="#000000" font-weight="500" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">[пароль верный]</text>
+<text x="1010" y="887.2" font-size="11.8" fill="#000000" font-weight="700" text-anchor="middle">alt</text>
+<text x="1043" y="887.2" font-size="12.0" fill="#000000" font-weight="500" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">[название не заполнено]</text>
+<text x="999" y="931" font-size="12.0" fill="#000000" font-weight="500" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">[название заполнено]</text>
+<text x="1595" y="1501.2" font-size="11.8" fill="#000000" font-weight="700" text-anchor="middle">alt</text>
+<text x="1628" y="1501.2" font-size="12.0" fill="#000000" font-weight="500" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">[даты не указаны или end &lt; start]</text>
+<text x="1584" y="1545" font-size="12.0" fill="#000000" font-weight="500" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">[данные корректны]</text>
+<text x="1790" y="1747.2" font-size="11.8" fill="#000000" font-weight="700" text-anchor="middle">loop</text>
+<text x="1823" y="1747.2" font-size="12.0" fill="#000000" font-weight="500" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">[для каждого выбранного кейса]</text>
+<text x="2180" y="2359.2" font-size="11.8" fill="#000000" font-weight="700" text-anchor="middle">alt</text>
+<text x="2213" y="2359.2" font-size="12.0" fill="#000000" font-weight="500" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">[статус шага не выбран]</text>
+<text x="2169" y="2403" font-size="12.0" fill="#000000" font-weight="500" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">[все статусы заполнены]</text>
+<line x1="105" y1="168" x2="283" y2="168" stroke="#000000" stroke-width="1.3"/>
+<polygon points="290,168 282,163.4 282,172.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="197.5" y="160" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">ввод логина и пароля</text>
+<line x1="300" y1="198" x2="478" y2="198" stroke="#000000" stroke-width="1.3"/>
+<polygon points="485,198 477,193.4 477,202.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="392.5" y="190" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">AuthenticateAsync(userName, password)</text>
+<line x1="495" y1="228" x2="3013" y2="228" stroke="#000000" stroke-width="1.3"/>
+<polygon points="3020,228 3012,223.4 3012,232.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="1757.5" y="220" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">QueryAsync(SELECT … FROM Users)</text>
+<line x1="3020" y1="258" x2="495" y2="258" stroke="#000000" stroke-width="1.25"/>
+<path d="M 504 253 L 495 258 L 504 263" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1757.5" y="250" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">TestUser + PasswordHash</text>
+<line x1="495" y1="288" x2="673" y2="288" stroke="#000000" stroke-width="1.3"/>
+<polygon points="680,288 672,283.4 672,292.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="587.5" y="280" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">Verify(password, hash)</text>
+<line x1="680" y1="318" x2="495" y2="318" stroke="#000000" stroke-width="1.25"/>
+<path d="M 504 313 L 495 318 L 504 323" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="587.5" y="310" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">true / false</text>
+<line x1="485" y1="384" x2="300" y2="384" stroke="#000000" stroke-width="1.25"/>
+<path d="M 309 379 L 300 384 L 309 389" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="392.5" y="376" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">null</text>
+<line x1="290" y1="414" x2="105" y2="414" stroke="#000000" stroke-width="1.25"/>
+<path d="M 114 409 L 105 414 L 114 419" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="197.5" y="406" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">сообщение об ошибке</text>
+<line x1="485" y1="474" x2="300" y2="474" stroke="#000000" stroke-width="1.25"/>
+<path d="M 309 469 L 300 474 L 309 479" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="392.5" y="466" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">TestUser</text>
+<line x1="300" y1="504" x2="868" y2="504" stroke="#000000" stroke-width="1.3"/>
+<polygon points="875,504 867,499.4 867,508.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="587.5" y="496" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">InitializeAsync()</text>
+<line x1="885" y1="534" x2="1258" y2="534" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1265,534 1257,529.4 1257,538.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="1075" y="526" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">GetAllAsync(false, userId)</text>
+<line x1="1275" y1="564" x2="3013" y2="564" stroke="#000000" stroke-width="1.3"/>
+<polygon points="3020,564 3012,559.4 3012,568.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="2147.5" y="556" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">QueryAsync(SELECT … FROM Projects)</text>
+<line x1="3020" y1="594" x2="1275" y2="594" stroke="#000000" stroke-width="1.25"/>
+<path d="M 1284 589 L 1275 594 L 1284 599" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2147.5" y="586" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">List&lt;Project&gt;</text>
+<line x1="1265" y1="624" x2="885" y2="624" stroke="#000000" stroke-width="1.25"/>
+<path d="M 894 619 L 885 624 L 894 629" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1075" y="616" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">список проектов</text>
+<line x1="875" y1="654" x2="105" y2="654" stroke="#000000" stroke-width="1.25"/>
+<path d="M 114 649 L 105 654 L 114 659" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="490" y="646" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">главное окно с проектами</text>
+<line x1="105" y1="752" x2="1063" y2="752" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1070,752 1062,747.4 1062,756.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="587.5" y="744" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">NewProjectCommand</text>
+<line x1="1080" y1="782" x2="1453" y2="782" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1460,782 1452,777.4 1452,786.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="1270" y="774" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">ShowProjectEditor(null)</text>
+<line x1="1460" y1="812" x2="105" y2="812" stroke="#000000" stroke-width="1.25"/>
+<path d="M 114 807 L 105 812 L 114 817" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="782.5" y="804" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">форма создания проекта</text>
+<line x1="105" y1="842" x2="1453" y2="842" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1460,842 1452,837.4 1452,846.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="782.5" y="834" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">ввод названия и описания</text>
+<line x1="1460" y1="908" x2="105" y2="908" stroke="#000000" stroke-width="1.25"/>
+<path d="M 114 903 L 105 908 L 114 913" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="782.5" y="900" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">«Введите название проекта»</text>
+<line x1="105" y1="968" x2="1453" y2="968" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1460,968 1452,963.4 1452,972.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="782.5" y="960" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">нажать «Сохранить»</text>
+<line x1="1460" y1="998" x2="1282" y2="998" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1275,998 1283,993.4 1283,1002.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="1367.5" y="990" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">InsertAsync(name, description, …, userId)</text>
+<line x1="1275" y1="1028" x2="3013" y2="1028" stroke="#000000" stroke-width="1.3"/>
+<polygon points="3020,1028 3012,1023.4 3012,1032.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="2147.5" y="1020" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">ScalarAsync(INSERT dbo.Projects …)</text>
+<line x1="3020" y1="1058" x2="1275" y2="1058" stroke="#000000" stroke-width="1.25"/>
+<path d="M 1284 1053 L 1275 1058 L 1284 1063" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2147.5" y="1050" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">ProjectId</text>
+<line x1="1275" y1="1088" x2="1460" y2="1088" stroke="#000000" stroke-width="1.25"/>
+<path d="M 1451 1083 L 1460 1088 L 1451 1093" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1367.5" y="1080" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">ProjectId</text>
+<line x1="1460" y1="1118" x2="1080" y2="1118" stroke="#000000" stroke-width="1.25"/>
+<path d="M 1089 1113 L 1080 1118 L 1089 1123" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1270" y="1110" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">DialogResult = true</text>
+<line x1="1080" y1="1148" x2="1258" y2="1148" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1265,1148 1257,1143.4 1257,1152.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="1172.5" y="1140" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">GetAllAsync(false, userId)</text>
+<line x1="1275" y1="1178" x2="3013" y2="1178" stroke="#000000" stroke-width="1.3"/>
+<polygon points="3020,1178 3012,1173.4 3012,1182.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="2147.5" y="1170" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">QueryAsync(SELECT … FROM Projects)</text>
+<line x1="3020" y1="1208" x2="1275" y2="1208" stroke="#000000" stroke-width="1.25"/>
+<path d="M 1284 1203 L 1275 1208 L 1284 1213" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2147.5" y="1200" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">List&lt;Project&gt;</text>
+<line x1="1265" y1="1238" x2="1080" y2="1238" stroke="#000000" stroke-width="1.25"/>
+<path d="M 1089 1233 L 1080 1238 L 1089 1243" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1172.5" y="1230" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">обновлённый список</text>
+<line x1="1070" y1="1268" x2="105" y2="1268" stroke="#000000" stroke-width="1.25"/>
+<path d="M 114 1263 L 105 1268 L 114 1273" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="587.5" y="1260" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">карточки проектов обновлены</text>
+<line x1="105" y1="1366" x2="1648" y2="1366" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1655,1366 1647,1361.4 1647,1370.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="880" y="1358" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">NewPlanCommand</text>
+<line x1="1665" y1="1396" x2="2038" y2="1396" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2045,1396 2037,1391.4 2037,1400.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="1855" y="1388" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">ShowPlanEditor(projectId, null)</text>
+<line x1="2045" y1="1426" x2="105" y2="1426" stroke="#000000" stroke-width="1.25"/>
+<path d="M 114 1421 L 105 1426 L 114 1431" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1075" y="1418" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">форма тест-плана</text>
+<line x1="105" y1="1456" x2="2038" y2="1456" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2045,1456 2037,1451.4 2037,1460.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="1075" y="1448" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">выбрать кейсы, даты и сохранить</text>
+<line x1="2045" y1="1522" x2="105" y2="1522" stroke="#000000" stroke-width="1.25"/>
+<path d="M 114 1517 L 105 1522 L 114 1527" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1075" y="1514" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">предупреждение о датах</text>
+<line x1="2045" y1="1582" x2="1867" y2="1582" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1860,1582 1868,1577.4 1868,1586.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="1952.5" y="1574" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">InsertAsync(projectId, …, caseIds, userId)</text>
+<line x1="1860" y1="1612" x2="3013" y2="1612" stroke="#000000" stroke-width="1.3"/>
+<polygon points="3020,1612 3012,1607.4 3012,1616.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="2440" y="1604" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">ScalarAsync(INSERT dbo.TestPlans …)</text>
+<line x1="3020" y1="1642" x2="1860" y2="1642" stroke="#000000" stroke-width="1.25"/>
+<path d="M 1869 1637 L 1860 1642 L 1869 1647" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2440" y="1634" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">planId</text>
+<line x1="1860" y1="1672" x2="3013" y2="1672" stroke="#000000" stroke-width="1.3"/>
+<polygon points="3020,1672 3012,1667.4 3012,1676.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="2440" y="1664" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">ScalarAsync(INSERT dbo.TestRuns …)</text>
+<line x1="3020" y1="1702" x2="1860" y2="1702" stroke="#000000" stroke-width="1.25"/>
+<path d="M 1869 1697 L 1860 1702 L 1869 1707" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2440" y="1694" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">runId</text>
+<line x1="1860" y1="1768" x2="3013" y2="1768" stroke="#000000" stroke-width="1.3"/>
+<polygon points="3020,1768 3012,1763.4 3012,1772.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="2440" y="1760" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">ExecuteAsync(INSERT dbo.Tests …)</text>
+<line x1="3020" y1="1798" x2="1860" y2="1798" stroke="#000000" stroke-width="1.25"/>
+<path d="M 1869 1793 L 1860 1798 L 1869 1803" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2440" y="1790" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">OK</text>
+<line x1="1860" y1="1846" x2="2045" y2="1846" stroke="#000000" stroke-width="1.25"/>
+<path d="M 2036 1841 L 2045 1846 L 2036 1851" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1952.5" y="1838" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">planId</text>
+<line x1="2045" y1="1876" x2="1665" y2="1876" stroke="#000000" stroke-width="1.25"/>
+<path d="M 1674 1871 L 1665 1876 L 1674 1881" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1855" y="1868" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">DialogResult = true</text>
+<line x1="1665" y1="1924" x2="2233" y2="1924" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2240,1924 2232,1919.4 2232,1928.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="1952.5" y="1916" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">ShowPlanResults(planId)</text>
+<line x1="2240" y1="1954" x2="1867" y2="1954" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1860,1954 1868,1949.4 1868,1958.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="2050" y="1946" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">GetAllAsync()</text>
+<line x1="1860" y1="1984" x2="3013" y2="1984" stroke="#000000" stroke-width="1.3"/>
+<polygon points="3020,1984 3012,1979.4 3012,1988.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="2440" y="1976" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">QueryAsync(SELECT … FROM TestPlans)</text>
+<line x1="3020" y1="2014" x2="1860" y2="2014" stroke="#000000" stroke-width="1.25"/>
+<path d="M 1869 2009 L 1860 2014 L 1869 2019" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2440" y="2006" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">TestPlan</text>
+<line x1="1860" y1="2044" x2="2240" y2="2044" stroke="#000000" stroke-width="1.25"/>
+<path d="M 2231 2039 L 2240 2044 L 2231 2049" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2050" y="2036" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">TestPlan</text>
+<line x1="2250" y1="2074" x2="2428" y2="2074" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2435,2074 2427,2069.4 2427,2078.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="2342.5" y="2066" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">GetByPlanAsync(planId)</text>
+<line x1="2445" y1="2104" x2="3013" y2="2104" stroke="#000000" stroke-width="1.3"/>
+<polygon points="3020,2104 3012,2099.4 3012,2108.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="2732.5" y="2096" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">QueryAsync(SELECT … FROM Tests)</text>
+<line x1="3020" y1="2134" x2="2445" y2="2134" stroke="#000000" stroke-width="1.25"/>
+<path d="M 2454 2129 L 2445 2134 L 2454 2139" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2732.5" y="2126" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">List&lt;PlanTestItem&gt;</text>
+<line x1="2435" y1="2164" x2="2250" y2="2164" stroke="#000000" stroke-width="1.25"/>
+<path d="M 2259 2159 L 2250 2164 L 2259 2169" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2342.5" y="2156" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">список тестов</text>
+<line x1="2240" y1="2194" x2="105" y2="2194" stroke="#000000" stroke-width="1.25"/>
+<path d="M 114 2189 L 105 2194 L 114 2199" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1172.5" y="2186" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">результаты и прогресс</text>
+<line x1="105" y1="2224" x2="2233" y2="2224" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2240,2224 2232,2219.4 2232,2228.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="1172.5" y="2216" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">выбрать тест</text>
+<line x1="2250" y1="2254" x2="2623" y2="2254" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2630,2254 2622,2249.4 2622,2258.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="2440" y="2246" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">new TestResultWindow(plan, test)</text>
+<line x1="2630" y1="2284" x2="105" y2="2284" stroke="#000000" stroke-width="1.25"/>
+<path d="M 114 2279 L 105 2284 L 114 2289" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1367.5" y="2276" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">форма ввода результата</text>
+<line x1="105" y1="2314" x2="2623" y2="2314" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2630,2314 2622,2309.4 2622,2318.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="1367.5" y="2306" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">статусы шагов и комментарий</text>
+<line x1="2630" y1="2380" x2="105" y2="2380" stroke="#000000" stroke-width="1.25"/>
+<path d="M 114 2375 L 105 2380 L 114 2385" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1367.5" y="2372" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">«Укажите статус для каждого шага»</text>
+<line x1="105" y1="2440" x2="2623" y2="2440" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2630,2440 2622,2435.4 2622,2444.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="1367.5" y="2432" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">нажать «Сохранить»</text>
+<line x1="2640" y1="2470" x2="2818" y2="2470" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2825,2470 2817,2465.4 2817,2474.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="2732.5" y="2462" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">SaveAsync(testId, statusId, comment, …, userId)</text>
+<line x1="2835" y1="2500" x2="3013" y2="2500" stroke="#000000" stroke-width="1.3"/>
+<polygon points="3020,2500 3012,2495.4 3012,2504.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="2927.5" y="2492" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">ExecuteAsync(INSERT TestResults; UPDATE Tests)</text>
+<line x1="3020" y1="2530" x2="2835" y2="2530" stroke="#000000" stroke-width="1.25"/>
+<path d="M 2844 2525 L 2835 2530 L 2844 2535" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2927.5" y="2522" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">OK</text>
+<line x1="2825" y1="2560" x2="2640" y2="2560" stroke="#000000" stroke-width="1.25"/>
+<path d="M 2649 2555 L 2640 2560 L 2649 2565" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2732.5" y="2552" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">OK</text>
+<line x1="2630" y1="2590" x2="2250" y2="2590" stroke="#000000" stroke-width="1.25"/>
+<path d="M 2259 2585 L 2250 2590 L 2259 2595" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2440" y="2582" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">DialogResult = true</text>
+<line x1="2250" y1="2620" x2="2428" y2="2620" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2435,2620 2427,2615.4 2427,2624.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="2342.5" y="2612" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">GetByPlanAsync(planId)</text>
+<line x1="2445" y1="2650" x2="3013" y2="2650" stroke="#000000" stroke-width="1.3"/>
+<polygon points="3020,2650 3012,2645.4 3012,2654.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="2732.5" y="2642" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">QueryAsync(SELECT … FROM Tests)</text>
+<line x1="3020" y1="2680" x2="2445" y2="2680" stroke="#000000" stroke-width="1.25"/>
+<path d="M 2454 2675 L 2445 2680 L 2454 2685" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2732.5" y="2672" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">обновлённые тесты</text>
+<line x1="2435" y1="2710" x2="2250" y2="2710" stroke="#000000" stroke-width="1.25"/>
+<path d="M 2259 2705 L 2250 2710 L 2259 2715" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2342.5" y="2702" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">список тестов</text>
+<line x1="2240" y1="2740" x2="105" y2="2740" stroke="#000000" stroke-width="1.25"/>
+<path d="M 114 2735 L 105 2740 L 114 2745" fill="none" stroke="#000000" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1172.5" y="2732" font-size="12.2" fill="#000000" font-weight="500" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round">обновлённый прогресс</text>
+<circle cx="100" cy="46" r="6" fill="none" stroke="#000000" stroke-width="1.6"/>
+<line x1="100" y1="52" x2="100" y2="71" stroke="#000000" stroke-width="1.6"/>
+<line x1="91" y1="59" x2="109" y2="59" stroke="#000000" stroke-width="1.6"/>
+<line x1="100" y1="71" x2="93" y2="82" stroke="#000000" stroke-width="1.6"/>
+<line x1="100" y1="71" x2="107" y2="82" stroke="#000000" stroke-width="1.6"/>
+<text x="100" y="98" font-size="12.4" fill="#000000" font-weight="700" text-anchor="middle">Пользователь</text>
+<rect x="207" y="40" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="295" y="66" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">LoginWindow</text>
+<rect x="402" y="40" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="490" y="66" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">UsersRepository</text>
+<rect x="597" y="40" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="685" y="66" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">PasswordHasher</text>
+<rect x="792" y="40" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="880" y="66" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">MainViewModel</text>
+<rect x="987" y="40" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="1075" y="66" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">ProjectsViewModel</text>
+<rect x="1182" y="40" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="1270" y="66" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">ProjectsRepository</text>
+<rect x="1377" y="40" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="1465" y="66" font-size="11.5" fill="#000000" font-weight="700" text-anchor="middle">ProjectEditorWindow</text>
+<rect x="1572" y="40" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="1660" y="66" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">PlansViewModel</text>
+<rect x="1767" y="40" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="1855" y="66" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">PlansRepository</text>
+<rect x="1962" y="40" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="2050" y="66" font-size="11.5" fill="#000000" font-weight="700" text-anchor="middle">TestPlanEditorWindow</text>
+<rect x="2157" y="40" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="2245" y="66" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">PlanResultsWindow</text>
+<rect x="2352" y="40" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="2440" y="66" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">TestsRepository</text>
+<rect x="2547" y="40" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="2635" y="66" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">TestResultWindow</text>
+<rect x="2742" y="40" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="2830" y="66" font-size="11.5" fill="#000000" font-weight="700" text-anchor="middle">TestResultsRepository</text>
+<rect x="2937" y="40" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="3025" y="66" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">Db</text>
+<circle cx="100" cy="2806" r="6" fill="none" stroke="#000000" stroke-width="1.6"/>
+<line x1="100" y1="2812" x2="100" y2="2831" stroke="#000000" stroke-width="1.6"/>
+<line x1="91" y1="2819" x2="109" y2="2819" stroke="#000000" stroke-width="1.6"/>
+<line x1="100" y1="2831" x2="93" y2="2842" stroke="#000000" stroke-width="1.6"/>
+<line x1="100" y1="2831" x2="107" y2="2842" stroke="#000000" stroke-width="1.6"/>
+<text x="100" y="2858" font-size="12.4" fill="#000000" font-weight="700" text-anchor="middle">Пользователь</text>
+<rect x="207" y="2800" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="295" y="2826" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">LoginWindow</text>
+<rect x="402" y="2800" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="490" y="2826" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">UsersRepository</text>
+<rect x="597" y="2800" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="685" y="2826" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">PasswordHasher</text>
+<rect x="792" y="2800" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="880" y="2826" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">MainViewModel</text>
+<rect x="987" y="2800" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="1075" y="2826" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">ProjectsViewModel</text>
+<rect x="1182" y="2800" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="1270" y="2826" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">ProjectsRepository</text>
+<rect x="1377" y="2800" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="1465" y="2826" font-size="11.5" fill="#000000" font-weight="700" text-anchor="middle">ProjectEditorWindow</text>
+<rect x="1572" y="2800" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="1660" y="2826" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">PlansViewModel</text>
+<rect x="1767" y="2800" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="1855" y="2826" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">PlansRepository</text>
+<rect x="1962" y="2800" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="2050" y="2826" font-size="11.5" fill="#000000" font-weight="700" text-anchor="middle">TestPlanEditorWindow</text>
+<rect x="2157" y="2800" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="2245" y="2826" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">PlanResultsWindow</text>
+<rect x="2352" y="2800" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="2440" y="2826" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">TestsRepository</text>
+<rect x="2547" y="2800" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="2635" y="2826" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">TestResultWindow</text>
+<rect x="2742" y="2800" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="2830" y="2826" font-size="11.5" fill="#000000" font-weight="700" text-anchor="middle">TestResultsRepository</text>
+<rect x="2937" y="2800" width="176" height="42" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" filter="url(#headShadow)"/>
+<text x="3025" y="2826" font-size="12.2" fill="#000000" font-weight="700" text-anchor="middle">Db</text>
+</svg>

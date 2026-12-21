@@ -8,6 +8,7 @@
         Title="Тест Кейс"
         Height="820" Width="1160" MinHeight="640" MinWidth="920"
         WindowStartupLocation="CenterOwner"
+        Icon="/Assets/TestP.ico"
         Background="{DynamicResource WindowBackgroundKey}">
 
     <Grid>

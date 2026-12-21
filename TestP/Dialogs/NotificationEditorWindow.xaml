@@ -7,6 +7,7 @@
         Title="Уведомление"
         Height="420" Width="600" MinHeight="380" MinWidth="520"
         WindowStartupLocation="CenterOwner"
+        Icon="/Assets/TestP.ico"
         Background="{DynamicResource WindowBackgroundKey}">
 
     <Grid>

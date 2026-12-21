@@ -8,6 +8,7 @@
         Height="760" Width="1280" MinWidth="960" MinHeight="560"   
         WindowStartupLocation="CenterScreen"
         WindowState="Maximized"
+        Icon="/Assets/TestP.ico"
         Background="{DynamicResource WindowBackgroundKey}">
 
     <Grid>
