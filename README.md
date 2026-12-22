@@ -125,14 +125,14 @@ sqlcmd -S GamePC -E -C -f 65001 -i "C:\Users\Hank\source\repos\TestP\Database\01
 
 - Visual Studio 2022/2026 с рабочей нагрузкой **Разработка классических приложений .NET** (WPF).
 - .NET SDK 10.x.
-- SQL Server (у вас — локальный экземпляр `GamePC`, SQL Server (MSSQLSERVER)).
+- SQL Server или SQL Server Express LocalDB (по умолчанию приложение подключается к `(localdb)\MSSQLLocalDB`).
 
 ## Установка и запуск
 
 1. **Создать базу данных.** В SSMS открыть `Database/000_Setup_TestP_All.sql` и выполнить (F5) — один файл создаёт базу `TestP`, таблицы и демо-данные (объединяет скрипты `001`–`012`). Либо в командной строке:
 
    ```powershell
-   sqlcmd -S GamePC -E -C -f 65001 -i "C:\Users\Hank\source\repos\TestP\Database\000_Setup_TestP_All.sql"
+   sqlcmd -S "(localdb)\MSSQLLocalDB" -E -C -f 65001 -i "C:\Users\Hank\source\repos\TestP\Database\000_Setup_TestP_All.sql"
    ```
 
    Скрипт повторно выполним: создаёт недостающие таблицы и заполняет демо-данными только пустые таблицы. При необходимости отдельные миграции `001`–`012` можно запускать по одной.
@@ -142,12 +142,12 @@ sqlcmd -S GamePC -E -C -f 65001 -i "C:\Users\Hank\source\repos\TestP\Database\01
    ```json
    {
      "ConnectionStrings": {
-       "TestP": "Server=GamePC;Database=TestP;Integrated Security=True;TrustServerCertificate=True"
+       "TestP": "Server=(localdb)\\MSSQLLocalDB;Database=TestP;Integrated Security=True;TrustServerCertificate=True"
      }
    }
    ```
 
-   Если SQL Server на другом компьютере или используется именованный экземпляр — замените `Server=...` (например, `Server=GamePC\SQLEXPRESS`).
+   Если используется другой экземпляр SQL Server — замените `Server=...` (например, `Server=.\SQLEXPRESS`; в JSON обратный слэш удваивается: `Server=.\\SQLEXPRESS`).
 
 3. **Открыть решение** `TestP.slnx` в Visual Studio, собрать (`Ctrl+Shift+B`) и запустить (`F5`).
 

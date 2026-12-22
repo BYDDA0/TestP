@@ -7,7 +7,7 @@ namespace TestP.Data;
 public sealed class DatabaseSettings
 {
     private const string DefaultConnectionString =
-        "Server=GamePC;Database=TestP;Integrated Security=True;TrustServerCertificate=True";
+        "Server=(localdb)\\MSSQLLocalDB;Database=TestP;Integrated Security=True;TrustServerCertificate=True";
 
     public string ConnectionString { get; init; } = DefaultConnectionString;
     public string ApplicationName { get; init; } = "TestP — Тестовые планы";
